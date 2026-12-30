@@ -1,10 +1,12 @@
 """Two thermal nodes, one moisture reservoir, and irreversible setting."""
 
-from dataclasses import dataclass, astuple
+from dataclasses import astuple, dataclass
 from math import pi
+
 import numpy as np
 from scipy.integrate import solve_ivp
 from scipy.special import expit
+
 from .materials import HEATS
 
 LATENT = 2.257e6  # J/kg

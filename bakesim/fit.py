@@ -1,9 +1,11 @@
 """Identify a recipe independently, then transfer parameters between recipes."""
 
 from functools import lru_cache
+
 import numpy as np
 from scipy.optimize import least_squares
-from .model import START, LOW, HIGH, predict
+
+from .model import HIGH, LOW, START, predict
 
 
 @lru_cache(maxsize=128)

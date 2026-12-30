@@ -1,16 +1,17 @@
 """Rebuild the approximate experimental data from a user-supplied author PDF."""
 
 import csv
+import sys
 from hashlib import sha256
 from io import BytesIO
 from pathlib import Path
-import sys
+
 import fitz
 import numpy as np
 from PIL import Image
 
 SHA = "887b4d378f9152789cbc88493dce3bf23a817238a93ec585215e19db4fea801c"
-FLOURS = "wheat spelt rice oats lentil corn chickpea".split()
+FLOURS = ["wheat", "spelt", "rice", "oats", "lentil", "corn", "chickpea"]
 
 
 def read_panel(document, panel, temperature):

@@ -1,0 +1,128 @@
+"""Command line interface. The all-data calibration is for exploration only."""
+
+import argparse
+import csv
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+
+from .benchmark import benchmark, data
+from .fit import features, identify, transfer
+from .materials import LIBRARY, ROOT, mix, study_mix
+from .model import TIMES, Process, solve
+
+
+def calibrate():
+    obs, _ = data()
+    return {k: identify(study_mix(k), y).tolist() for k, y in obs.items()}
+
+
+def simulate(recipe, calibration=None):
+    """Accept ingredient weights in grams. Geometry and poured mass are independent."""
+    unknown = set(recipe) - {"grams", "process", "viscosity_Pa_s", "seconds"}
+    if unknown:
+        raise ValueError(f"Unknown fields {unknown}")
+    if calibration is None:
+        calibration = json.loads((ROOT / "exploration.json").read_text())
+    p = Process(**recipe.get("process", {}))
+    c = mix(recipe["grams"])
+    times = recipe.get("seconds", TIMES)
+    _, vis = data()
+    eta = recipe.get("viscosity_Pa_s")
+    x = np.array(
+        [
+            features(study_mix(k), vis[k] if eta is not None else None)
+            for k in calibration
+        ]
+    )
+    q = features(c, eta)
+    params = transfer(x, list(calibration.values()), q)
+    notes = []
+    reference = np.array([study_mix(k) for k in calibration])
+    if np.any(c < reference.min(axis=0) - 1e-8) or np.any(
+        c > reference.max(axis=0) + 1e-8
+    ):
+        notes.append("outside study composition range")
+    if np.any(q < x.min(axis=0) - 1e-8) or np.any(q > x.max(axis=0) + 1e-8):
+        notes.append("outside transfer feature range")
+    if not any(np.allclose(c, r) for r in reference):
+        notes.append("unvalidated formulation")
+    if p != Process() or max(times) > 240:
+        notes.append("unvalidated process")
+    states = solve(c, params, times, p)
+    if states[:, 1].max() > 100:
+        notes.append("surface above 100 C, check model validity")
+    return c, params, states, notes
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest="command", required=True)
+    b = sub.add_parser("benchmark")
+    b.add_argument("--out", default="results")
+    sub.add_parser("calibrate")
+    sub.add_parser("ingredients")
+    s = sub.add_parser("simulate")
+    s.add_argument("recipe", type=Path)
+    s.add_argument("--swap", nargs=2, metavar=("FROM", "TO"))
+    s.add_argument(
+        "--percent", type=float, nargs="+", help="percent of FROM replaced, by weight"
+    )
+    args = parser.parse_args()
+    if args.command == "benchmark":
+        benchmark(args.out)
+    elif args.command == "calibrate":
+        print(json.dumps(calibrate(), indent=2))
+    elif args.command == "ingredients":
+        print((ROOT / "ingredients.csv").read_text(), end="")
+    else:
+        recipe = json.loads(args.recipe.read_text())
+        if bool(args.swap) != bool(args.percent):
+            parser.error("Supply both --swap and --percent")
+        if args.swap:
+            a, b = args.swap
+            if a == b or a not in recipe["grams"] or b not in LIBRARY:
+                parser.error("Invalid ingredient substitution")
+            if "viscosity_Pa_s" in recipe:
+                parser.error("Measure viscosity separately for each recipe")
+        writer = csv.writer(sys.stdout, lineterminator="\n")
+        writer.writerow(
+            [
+                "replacement_pct",
+                "batter_protein_pct",
+                "seconds",
+                "surface_C",
+                "loss_pct",
+                "mass_g",
+                "setting_proxy",
+                "flags",
+            ]
+        )
+        for pct in args.percent or [0]:
+            candidate = dict(recipe, grams=recipe["grams"].copy())
+            if args.swap:
+                if not 0 <= pct <= 100:
+                    parser.error("Percent must be from 0 to 100")
+                g = candidate["grams"]
+                amount = g[a] * pct / 100
+                g[a] -= amount
+                g[b] = g.get(b, 0) + amount
+            c, _, states, notes = simulate(candidate)
+            mass = Process(**candidate.get("process", {})).mass_g
+            for t, (_, surface, lost, setting, _) in zip(
+                candidate.get("seconds", TIMES), states, strict=True
+            ):
+                writer.writerow(
+                    [
+                        pct,
+                        round(c[3] * 100, 3),
+                        t,
+                        round(surface, 3),
+                        round(lost * 1e5 / mass, 3),
+                        round(mass - lost * 1000, 3),
+                        round(setting, 4),
+                        " | ".join(notes),
+                    ]
+                )

@@ -1,0 +1,5 @@
+{
+  "grams": {"wheat": 26.77, "milk": 51.63, "egg": 21.03, "salt": 0.57},
+  "process": {"mass_g": 110, "diameter_mm": 180, "thickness_mm": 3, "plate_C": 230, "power_W": 947},
+  "seconds": [0, 30, 60, 90, 120, 150, 180, 210, 240]
+}

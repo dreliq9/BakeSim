@@ -1,0 +1,796 @@
+{
+  "loo": {
+    "mean": {
+      "rmse": {
+        "surface_C": 0.87186,
+        "loss_pp": 2.84594
+      },
+      "mae": {
+        "surface_C": 0.74167,
+        "loss_pp": 2.12929
+      },
+      "endpoint_mae": {
+        "surface_C": 0.63333,
+        "loss_pp": 3.37381
+      },
+      "by_flour": {
+        "wheat": {
+          "rmse": {
+            "surface_C": 0.84167,
+            "loss_pp": 1.30361
+          },
+          "mae": {
+            "surface_C": 0.725,
+            "loss_pp": 1.21146
+          },
+          "endpoint_mae": {
+            "surface_C": 0.58333,
+            "loss_pp": 2.02167
+          }
+        },
+        "spelt": {
+          "rmse": {
+            "surface_C": 1.10938,
+            "loss_pp": 1.37324
+          },
+          "mae": {
+            "surface_C": 1.01042,
+            "loss_pp": 1.2025
+          },
+          "endpoint_mae": {
+            "surface_C": 1.05,
+            "loss_pp": 1.78833
+          }
+        },
+        "rice": {
+          "rmse": {
+            "surface_C": 0.61922,
+            "loss_pp": 3.71996
+          },
+          "mae": {
+            "surface_C": 0.52708,
+            "loss_pp": 3.38437
+          },
+          "endpoint_mae": {
+            "surface_C": 0.58333,
+            "loss_pp": 4.75167
+          }
+        },
+        "oats": {
+          "rmse": {
+            "surface_C": 0.52281,
+            "loss_pp": 5.50647
+          },
+          "mae": {
+            "surface_C": 0.42083,
+            "loss_pp": 4.67729
+          },
+          "endpoint_mae": {
+            "surface_C": 0.0,
+            "loss_pp": 8.805
+          }
+        },
+        "lentil": {
+          "rmse": {
+            "surface_C": 0.83805,
+            "loss_pp": 1.8148
+          },
+          "mae": {
+            "surface_C": 0.67292,
+            "loss_pp": 1.68625
+          },
+          "endpoint_mae": {
+            "surface_C": 0.23333,
+            "loss_pp": 1.64167
+          }
+        },
+        "corn": {
+          "rmse": {
+            "surface_C": 0.74615,
+            "loss_pp": 2.06858
+          },
+          "mae": {
+            "surface_C": 0.65,
+            "loss_pp": 1.67229
+          },
+          "endpoint_mae": {
+            "surface_C": 0.7,
+            "loss_pp": 3.24667
+          }
+        },
+        "chickpea": {
+          "rmse": {
+            "surface_C": 1.21079,
+            "loss_pp": 1.17415
+          },
+          "mae": {
+            "surface_C": 1.18542,
+            "loss_pp": 1.07083
+          },
+          "endpoint_mae": {
+            "surface_C": 1.28333,
+            "loss_pp": 1.36167
+          }
+        }
+      }
+    },
+    "recipe_ridge": {
+      "rmse": {
+        "surface_C": 0.91813,
+        "loss_pp": 2.3222
+      },
+      "mae": {
+        "surface_C": 0.784,
+        "loss_pp": 1.70698
+      },
+      "endpoint_mae": {
+        "surface_C": 0.52145,
+        "loss_pp": 2.7822
+      },
+      "by_flour": {
+        "wheat": {
+          "rmse": {
+            "surface_C": 0.53646,
+            "loss_pp": 1.17704
+          },
+          "mae": {
+            "surface_C": 0.42998,
+            "loss_pp": 1.04267
+          },
+          "endpoint_mae": {
+            "surface_C": 0.09483,
+            "loss_pp": 1.29476
+          }
+        },
+        "spelt": {
+          "rmse": {
+            "surface_C": 1.03806,
+            "loss_pp": 1.19311
+          },
+          "mae": {
+            "surface_C": 0.95288,
+            "loss_pp": 1.06044
+          },
+          "endpoint_mae": {
+            "surface_C": 0.94269,
+            "loss_pp": 1.58363
+          }
+        },
+        "rice": {
+          "rmse": {
+            "surface_C": 0.5613,
+            "loss_pp": 1.41459
+          },
+          "mae": {
+            "surface_C": 0.50817,
+            "loss_pp": 1.31577
+          },
+          "endpoint_mae": {
+            "surface_C": 0.12964,
+            "loss_pp": 1.28797
+          }
+        },
+        "oats": {
+          "rmse": {
+            "surface_C": 0.95127,
+            "loss_pp": 4.83775
+          },
+          "mae": {
+            "surface_C": 0.82471,
+            "loss_pp": 4.05211
+          },
+          "endpoint_mae": {
+            "surface_C": 0.49835,
+            "loss_pp": 7.84989
+          }
+        },
+        "lentil": {
+          "rmse": {
+            "surface_C": 1.03213,
+            "loss_pp": 1.43558
+          },
+          "mae": {
+            "surface_C": 0.90686,
+            "loss_pp": 1.33883
+          },
+          "endpoint_mae": {
+            "surface_C": 0.24653,
+            "loss_pp": 1.48121
+          }
+        },
+        "corn": {
+          "rmse": {
+            "surface_C": 0.87131,
+            "loss_pp": 1.42423
+          },
+          "mae": {
+            "surface_C": 0.75109,
+            "loss_pp": 1.05166
+          },
+          "endpoint_mae": {
+            "surface_C": 0.86871,
+            "loss_pp": 2.40995
+          }
+        },
+        "chickpea": {
+          "rmse": {
+            "surface_C": 1.22104,
+            "loss_pp": 2.33347
+          },
+          "mae": {
+            "surface_C": 1.1143,
+            "loss_pp": 2.08737
+          },
+          "endpoint_mae": {
+            "surface_C": 0.86941,
+            "loss_pp": 3.56799
+          }
+        }
+      }
+    },
+    "recipe_physics": {
+      "rmse": {
+        "surface_C": 1.91975,
+        "loss_pp": 2.3841
+      },
+      "mae": {
+        "surface_C": 1.6209,
+        "loss_pp": 1.77591
+      },
+      "endpoint_mae": {
+        "surface_C": 1.88476,
+        "loss_pp": 2.967
+      },
+      "by_flour": {
+        "wheat": {
+          "rmse": {
+            "surface_C": 1.96656,
+            "loss_pp": 1.04267
+          },
+          "mae": {
+            "surface_C": 1.69332,
+            "loss_pp": 0.82547
+          },
+          "endpoint_mae": {
+            "surface_C": 2.11159,
+            "loss_pp": 1.79274
+          }
+        },
+        "spelt": {
+          "rmse": {
+            "surface_C": 1.88164,
+            "loss_pp": 1.59241
+          },
+          "mae": {
+            "surface_C": 1.57825,
+            "loss_pp": 1.38109
+          },
+          "endpoint_mae": {
+            "surface_C": 0.69501,
+            "loss_pp": 2.04263
+          }
+        },
+        "rice": {
+          "rmse": {
+            "surface_C": 1.85121,
+            "loss_pp": 1.48088
+          },
+          "mae": {
+            "surface_C": 1.66444,
+            "loss_pp": 1.37976
+          },
+          "endpoint_mae": {
+            "surface_C": 2.1433,
+            "loss_pp": 0.93032
+          }
+        },
+        "oats": {
+          "rmse": {
+            "surface_C": 2.13679,
+            "loss_pp": 4.75365
+          },
+          "mae": {
+            "surface_C": 1.80495,
+            "loss_pp": 4.02717
+          },
+          "endpoint_mae": {
+            "surface_C": 1.53688,
+            "loss_pp": 7.73445
+          }
+        },
+        "lentil": {
+          "rmse": {
+            "surface_C": 2.15643,
+            "loss_pp": 1.44078
+          },
+          "mae": {
+            "surface_C": 1.88886,
+            "loss_pp": 1.3399
+          },
+          "endpoint_mae": {
+            "surface_C": 1.78203,
+            "loss_pp": 1.35532
+          }
+        },
+        "corn": {
+          "rmse": {
+            "surface_C": 1.80651,
+            "loss_pp": 1.79038
+          },
+          "mae": {
+            "surface_C": 1.43149,
+            "loss_pp": 1.47842
+          },
+          "endpoint_mae": {
+            "surface_C": 2.62726,
+            "loss_pp": 2.64808
+          }
+        },
+        "chickpea": {
+          "rmse": {
+            "surface_C": 1.57599,
+            "loss_pp": 2.46844
+          },
+          "mae": {
+            "surface_C": 1.28501,
+            "loss_pp": 1.99956
+          },
+          "endpoint_mae": {
+            "surface_C": 2.29721,
+            "loss_pp": 4.26545
+          }
+        }
+      }
+    },
+    "viscosity_ridge": {
+      "rmse": {
+        "surface_C": 0.90118,
+        "loss_pp": 1.6414
+      },
+      "mae": {
+        "surface_C": 0.78494,
+        "loss_pp": 1.18555
+      },
+      "endpoint_mae": {
+        "surface_C": 0.70441,
+        "loss_pp": 1.82463
+      },
+      "by_flour": {
+        "wheat": {
+          "rmse": {
+            "surface_C": 0.84648,
+            "loss_pp": 0.37452
+          },
+          "mae": {
+            "surface_C": 0.74283,
+            "loss_pp": 0.35082
+          },
+          "endpoint_mae": {
+            "surface_C": 0.53156,
+            "loss_pp": 0.55256
+          }
+        },
+        "spelt": {
+          "rmse": {
+            "surface_C": 1.10935,
+            "loss_pp": 1.3573
+          },
+          "mae": {
+            "surface_C": 1.01046,
+            "loss_pp": 1.18976
+          },
+          "endpoint_mae": {
+            "surface_C": 1.0488,
+            "loss_pp": 1.76409
+          }
+        },
+        "rice": {
+          "rmse": {
+            "surface_C": 0.54109,
+            "loss_pp": 2.03105
+          },
+          "mae": {
+            "surface_C": 0.47101,
+            "loss_pp": 1.88566
+          },
+          "endpoint_mae": {
+            "surface_C": 0.51341,
+            "loss_pp": 1.99815
+          }
+        },
+        "oats": {
+          "rmse": {
+            "surface_C": 0.75392,
+            "loss_pp": 3.05585
+          },
+          "mae": {
+            "surface_C": 0.69252,
+            "loss_pp": 2.35922
+          },
+          "endpoint_mae": {
+            "surface_C": 0.54269,
+            "loss_pp": 5.56005
+          }
+        },
+        "lentil": {
+          "rmse": {
+            "surface_C": 0.82457,
+            "loss_pp": 1.47175
+          },
+          "mae": {
+            "surface_C": 0.66409,
+            "loss_pp": 1.36272
+          },
+          "endpoint_mae": {
+            "surface_C": 0.20638,
+            "loss_pp": 1.08221
+          }
+        },
+        "corn": {
+          "rmse": {
+            "surface_C": 0.80627,
+            "loss_pp": 1.03036
+          },
+          "mae": {
+            "surface_C": 0.70569,
+            "loss_pp": 0.75657
+          },
+          "endpoint_mae": {
+            "surface_C": 0.82934,
+            "loss_pp": 1.64609
+          }
+        },
+        "chickpea": {
+          "rmse": {
+            "surface_C": 1.24359,
+            "loss_pp": 0.43109
+          },
+          "mae": {
+            "surface_C": 1.20795,
+            "loss_pp": 0.39411
+          },
+          "endpoint_mae": {
+            "surface_C": 1.25871,
+            "loss_pp": 0.16929
+          }
+        }
+      }
+    },
+    "viscosity_physics": {
+      "rmse": {
+        "surface_C": 1.90897,
+        "loss_pp": 1.65943
+      },
+      "mae": {
+        "surface_C": 1.5697,
+        "loss_pp": 1.23914
+      },
+      "endpoint_mae": {
+        "surface_C": 1.74335,
+        "loss_pp": 1.80379
+      },
+      "by_flour": {
+        "wheat": {
+          "rmse": {
+            "surface_C": 1.88239,
+            "loss_pp": 0.61486
+          },
+          "mae": {
+            "surface_C": 1.56484,
+            "loss_pp": 0.60086
+          },
+          "endpoint_mae": {
+            "surface_C": 1.1101,
+            "loss_pp": 0.68886
+          }
+        },
+        "spelt": {
+          "rmse": {
+            "surface_C": 1.90203,
+            "loss_pp": 1.71755
+          },
+          "mae": {
+            "surface_C": 1.55986,
+            "loss_pp": 1.48555
+          },
+          "endpoint_mae": {
+            "surface_C": 0.57209,
+            "loss_pp": 2.25671
+          }
+        },
+        "rice": {
+          "rmse": {
+            "surface_C": 1.79992,
+            "loss_pp": 1.95298
+          },
+          "mae": {
+            "surface_C": 1.57194,
+            "loss_pp": 1.82048
+          },
+          "endpoint_mae": {
+            "surface_C": 1.64552,
+            "loss_pp": 1.83003
+          }
+        },
+        "oats": {
+          "rmse": {
+            "surface_C": 1.92274,
+            "loss_pp": 3.09062
+          },
+          "mae": {
+            "surface_C": 1.61634,
+            "loss_pp": 2.6244
+          },
+          "endpoint_mae": {
+            "surface_C": 1.14206,
+            "loss_pp": 5.04862
+          }
+        },
+        "lentil": {
+          "rmse": {
+            "surface_C": 2.06195,
+            "loss_pp": 1.03828
+          },
+          "mae": {
+            "surface_C": 1.59882,
+            "loss_pp": 0.95164
+          },
+          "endpoint_mae": {
+            "surface_C": 1.99967,
+            "loss_pp": 0.66292
+          }
+        },
+        "corn": {
+          "rmse": {
+            "surface_C": 1.85104,
+            "loss_pp": 1.20104
+          },
+          "mae": {
+            "surface_C": 1.51426,
+            "loss_pp": 0.97277
+          },
+          "endpoint_mae": {
+            "surface_C": 2.76192,
+            "loss_pp": 1.69965
+          }
+        },
+        "chickpea": {
+          "rmse": {
+            "surface_C": 1.9322,
+            "loss_pp": 0.24779
+          },
+          "mae": {
+            "surface_C": 1.56183,
+            "loss_pp": 0.21826
+          },
+          "endpoint_mae": {
+            "surface_C": 2.9721,
+            "loss_pp": 0.43974
+          }
+        }
+      }
+    }
+  },
+  "legumes": {
+    "mean": {
+      "rmse": {
+        "surface_C": 1.07583,
+        "loss_pp": 1.81102
+      },
+      "mae": {
+        "surface_C": 0.9275,
+        "loss_pp": 1.6465
+      },
+      "endpoint_mae": {
+        "surface_C": 0.91,
+        "loss_pp": 1.802
+      },
+      "by_flour": {
+        "lentil": {
+          "rmse": {
+            "surface_C": 0.87444,
+            "loss_pp": 2.06509
+          },
+          "mae": {
+            "surface_C": 0.6425,
+            "loss_pp": 1.9135
+          },
+          "endpoint_mae": {
+            "surface_C": 0.46,
+            "loss_pp": 1.922
+          }
+        },
+        "chickpea": {
+          "rmse": {
+            "surface_C": 1.24505,
+            "loss_pp": 1.51492
+          },
+          "mae": {
+            "surface_C": 1.2125,
+            "loss_pp": 1.3795
+          },
+          "endpoint_mae": {
+            "surface_C": 1.36,
+            "loss_pp": 1.682
+          }
+        }
+      }
+    },
+    "recipe_ridge": {
+      "rmse": {
+        "surface_C": 1.51722,
+        "loss_pp": 2.5136
+      },
+      "mae": {
+        "surface_C": 1.34511,
+        "loss_pp": 1.95568
+      },
+      "endpoint_mae": {
+        "surface_C": 1.06828,
+        "loss_pp": 4.04965
+      },
+      "by_flour": {
+        "lentil": {
+          "rmse": {
+            "surface_C": 1.44838,
+            "loss_pp": 1.47131
+          },
+          "mae": {
+            "surface_C": 1.33431,
+            "loss_pp": 1.09832
+          },
+          "endpoint_mae": {
+            "surface_C": 0.8521,
+            "loss_pp": 2.82053
+          }
+        },
+        "chickpea": {
+          "rmse": {
+            "surface_C": 1.58307,
+            "loss_pp": 3.23598
+          },
+          "mae": {
+            "surface_C": 1.35591,
+            "loss_pp": 2.81303
+          },
+          "endpoint_mae": {
+            "surface_C": 1.28445,
+            "loss_pp": 5.27877
+          }
+        }
+      }
+    },
+    "recipe_physics": {
+      "rmse": {
+        "surface_C": 2.04764,
+        "loss_pp": 2.57039
+      },
+      "mae": {
+        "surface_C": 1.45208,
+        "loss_pp": 1.91931
+      },
+      "endpoint_mae": {
+        "surface_C": 2.4239,
+        "loss_pp": 4.36152
+      },
+      "by_flour": {
+        "lentil": {
+          "rmse": {
+            "surface_C": 2.27042,
+            "loss_pp": 1.64183
+          },
+          "mae": {
+            "surface_C": 1.66225,
+            "loss_pp": 1.17511
+          },
+          "endpoint_mae": {
+            "surface_C": 2.36236,
+            "loss_pp": 3.20707
+          }
+        },
+        "chickpea": {
+          "rmse": {
+            "surface_C": 1.79745,
+            "loss_pp": 3.24318
+          },
+          "mae": {
+            "surface_C": 1.24191,
+            "loss_pp": 2.6635
+          },
+          "endpoint_mae": {
+            "surface_C": 2.48543,
+            "loss_pp": 5.51597
+          }
+        }
+      }
+    },
+    "viscosity_ridge": {
+      "rmse": {
+        "surface_C": 1.09245,
+        "loss_pp": 1.23048
+      },
+      "mae": {
+        "surface_C": 0.94389,
+        "loss_pp": 1.05541
+      },
+      "endpoint_mae": {
+        "surface_C": 0.89536,
+        "loss_pp": 0.74644
+      },
+      "by_flour": {
+        "lentil": {
+          "rmse": {
+            "surface_C": 0.86234,
+            "loss_pp": 1.5879
+          },
+          "mae": {
+            "surface_C": 0.64613,
+            "loss_pp": 1.4633
+          },
+          "endpoint_mae": {
+            "surface_C": 0.449,
+            "loss_pp": 1.12912
+          }
+        },
+        "chickpea": {
+          "rmse": {
+            "surface_C": 1.28189,
+            "loss_pp": 0.71186
+          },
+          "mae": {
+            "surface_C": 1.24164,
+            "loss_pp": 0.64753
+          },
+          "endpoint_mae": {
+            "surface_C": 1.34172,
+            "loss_pp": 0.36375
+          }
+        }
+      }
+    },
+    "viscosity_physics": {
+      "rmse": {
+        "surface_C": 2.05043,
+        "loss_pp": 0.73926
+      },
+      "mae": {
+        "surface_C": 1.58451,
+        "loss_pp": 0.55712
+      },
+      "endpoint_mae": {
+        "surface_C": 2.64551,
+        "loss_pp": 0.42258
+      },
+      "by_flour": {
+        "lentil": {
+          "rmse": {
+            "surface_C": 2.1064,
+            "loss_pp": 1.02415
+          },
+          "mae": {
+            "surface_C": 1.57651,
+            "loss_pp": 0.93849
+          },
+          "endpoint_mae": {
+            "surface_C": 2.21309,
+            "loss_pp": 0.66864
+          }
+        },
+        "chickpea": {
+          "rmse": {
+            "surface_C": 1.9929,
+            "loss_pp": 0.21006
+          },
+          "mae": {
+            "surface_C": 1.5925,
+            "loss_pp": 0.17575
+          },
+          "endpoint_mae": {
+            "surface_C": 3.07792,
+            "loss_pp": 0.17653
+          }
+        }
+      }
+    }
+  }
+}

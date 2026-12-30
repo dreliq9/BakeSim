@@ -3,7 +3,9 @@
 import csv
 import json
 from pathlib import Path
+
 import numpy as np
+
 from .fit import features, identify, ridge, transfer
 from .materials import ROOT, study_mix
 from .model import TIMES, predict
