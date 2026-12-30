@@ -1,0 +1,8 @@
+flour,viscosity_Pa_s,pasting_C,peak_viscosity_Pa_s,peak_C
+wheat,0.162,59.9,10.857,77.0
+spelt,0.259,62.6,8.896,77.3
+rice,0.108,67.1,12.423,81.0
+oats,0.984,63.3,13.645,75.3
+lentil,0.315,64.5,6.577,81.3
+corn,0.153,69.2,14.000,81.9
+chickpea,0.385,63.4,6.698,79.5

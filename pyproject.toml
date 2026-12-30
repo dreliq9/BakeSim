@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bakesim"
+version = "0.1.0"
+description = "Reduced-order food process simulation and formulation holdout experiments"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+license = {file = "LICENSE"}
+
+[project.optional-dependencies]
+extract = ["PyMuPDF>=1.24", "Pillow>=10"]
+plots = ["matplotlib>=3.8"]
+
+[project.scripts]
+bakesim = "bakesim.cli:main"
+
+[tool.setuptools]
+packages = ["bakesim"]
+
+[tool.setuptools.package-data]
+bakesim = ["*.csv", "*.json"]
