@@ -8,6 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
+from . import development, starch
 from .benchmark import benchmark, data
 from .fit import features, identify, transfer
 from .materials import LIBRARY, ROOT, mix, study_mix
@@ -62,6 +63,21 @@ def main():
     sub = parser.add_subparsers(dest="command", required=True)
     b = sub.add_parser("benchmark")
     b.add_argument("--out", default="results")
+    d = sub.add_parser("benchmark-v02")
+    d.add_argument("--out", default="results/v02")
+    sub.add_parser("calibrate-v2")
+    sv = sub.add_parser("simulate-v2")
+    sv.add_argument("recipe", type=Path)
+    st = sub.add_parser("starch-response")
+    st.add_argument("protein", choices=["gluten", "soy", "whey", "ovalbumin"])
+    st.add_argument("percent", type=float)
+    st.add_argument(
+        "--control",
+        nargs=3,
+        type=float,
+        required=True,
+        metavar=("PEAK_CP", "ENTHALPY_J_G", "ONSET_C"),
+    )
     sub.add_parser("calibrate")
     sub.add_parser("ingredients")
     s = sub.add_parser("simulate")
@@ -73,6 +89,29 @@ def main():
     args = parser.parse_args()
     if args.command == "benchmark":
         benchmark(args.out)
+    elif args.command == "benchmark-v02":
+        development.benchmark(args.out)
+    elif args.command == "calibrate-v2":
+        print(json.dumps(development.calibrate(), indent=2))
+    elif args.command == "simulate-v2":
+        print(
+            json.dumps(
+                development.simulate(json.loads(args.recipe.read_text())), indent=2
+            )
+        )
+    elif args.command == "starch-response":
+        result = starch.predict(
+            starch.records(), args.protein, args.percent, args.control
+        )
+        print(
+            json.dumps(
+                {
+                    "prediction": dict(zip(starch.TARGETS, result.tolist())),
+                    "warning": "Conditional on matched starch-only control; not a pancake texture model.",
+                },
+                indent=2,
+            )
+        )
     elif args.command == "calibrate":
         print(json.dumps(calibrate(), indent=2))
     elif args.command == "ingredients":

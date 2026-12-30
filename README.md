@@ -21,6 +21,23 @@ python -m unittest discover -s tests -v
 
 The sweep replaces a percentage of the original wheat weight. A 10% swap changes 26.77 g wheat to 24.093 g wheat and 2.677 g whey concentrate. All other weights stay fixed. The engine rescales each formula to the specified pour mass. Protein is reported on the wet batter basis. The flags column warns when a mixture is outside the study. See [a blended recipe](examples/blend.json) and the [model guide](docs/model.md) for inputs and assumptions.
 
+## Experimental development (v0.2)
+
+The original commands above remain unchanged. New commands expose a second
+solver and a separate protein-specific wheat-starch model.
+
+```sh
+python -m bakesim simulate-v2 examples/blend.json
+python -m bakesim starch-response whey 20 --control 1803 7.88 55.3
+python -m bakesim benchmark-v02 --out results/v02
+```
+
+Recipe-based viscosity, separate starch and protein setting proxies, and
+a second cooking-study transfer test are included. The v2 solver is
+experimental; it does not consistently beat the original solver or
+regression controls. See the [full v0.2 results and limitations](docs/development-v02.md),
+[protocol](docs/protocol-v02.md), and [prediction CSVs](results/v02/).
+
 ## Unseen flour results
 
 Each test excludes one entire flour from fitting. Errors are pooled over eight times per flour. Mass loss uses percentage points of initial mass. Smaller values are better.
