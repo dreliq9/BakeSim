@@ -7,7 +7,8 @@ from pathlib import Path
 
 import numpy as np
 
-from . import physics_v2 as v2, starch
+from . import physics_v2 as v2
+from . import starch
 from .benchmark import data, fold, score
 from .fit import features, identify, ridge, transfer
 from .materials import ROOT, mix, study_mix
@@ -21,7 +22,7 @@ def new_fold(train, query, train_vis, query_vis=None):
     c = study_mix(query)
     y = np.array(list(train.values()))
     comps = [study_mix(k) for k in train]
-    eta = estimate(comps, list(train_vis[k] for k in train), c)
+    eta = estimate(comps, [train_vis[k] for k in train], c)
     x = [features(cc, train_vis[k]) for cc, k in zip(comps, train, strict=True)]
     q = features(c, eta)
     out = {

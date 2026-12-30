@@ -16,6 +16,7 @@ FLOURS = {"wheat", "spelt", "rice", "oats", "lentil", "corn", "chickpea"}
 STARCH_FRACTION_OF_FLOUR_CARB = 0.9
 STARCH_HEAT = 7400.0  # J/kg proxy starch
 BIND_COEFFICIENTS = (0.3, 1.0, 0.3)  # kg/kg protein, fiber, converted starch
+DEFAULT_PROCESS = Process()
 
 
 def study_recipe(flour):
@@ -27,7 +28,7 @@ def profile(grams):
     total = sum(grams.values())
     starch = sum(
         grams[k] / total * LIBRARY[k][5] * STARCH_FRACTION_OF_FLOUR_CARB
-        for k in grams.keys() & FLOURS
+        for k in sorted(grams.keys() & FLOURS)
     )
     # Partition responsive protein into illustrative thermal classes.
     protein = np.zeros(3)
@@ -44,7 +45,7 @@ def profile(grams):
     return c, starch, protein
 
 
-def solve(grams, parameters, times=TIMES, process=Process(), *, rtol=1e-7):
+def solve(grams, parameters, times=TIMES, process=DEFAULT_PROCESS, *, rtol=1e-7):
     """Rows: bottom/top C, loss kg, starch/protein proxies, net heat J,
     integrated latent/reaction/sensible contributions J (energy ledger).
     """
@@ -144,7 +145,7 @@ def solve(grams, parameters, times=TIMES, process=Process(), *, rtol=1e-7):
     return solution.y.T
 
 
-def predict(grams, parameters, times=TIMES, process=Process()):
+def predict(grams, parameters, times=TIMES, process=DEFAULT_PROCESS):
     s = solve(grams, parameters, times, process)
     return np.column_stack([s[:, 1], s[:, 2] * 1e5 / process.mass_g])
 

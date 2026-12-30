@@ -25,3 +25,16 @@ python tools/plot.py
 * Room-temperature heat capacities use rounded constants informed by Choi and Okos (1986), reproduced in [ASHRAE, Thermal Properties of Foods, chapter 19](https://handbook.ashrae.org/Handbooks/R18/SI/r18_ch19/r18_ch19_si.aspx). Constant heat capacity and the effective transport model are approximations.
 
 These tables contain factual values with transformations documented here. Cite the original sources when using their data. MIT covers the project software and grants no additional rights to upstream publications.
+
+## v0.2 additional research datasets
+
+* `starch_protein.csv`: experimental means from Tables 1 and 4 of [Effect of Food Proteins on Wheat Starch Pasting and Thermal Properties](https://doi.org/10.3390/foods14223865) (Foods, 2025). Matched controls S90/S80/S70 and blends with gluten, soy protein, whey protein or ovalbumin. Percent is protein ingredient's share of dry starch–protein blend. Peak viscosity (cP), gelatinization enthalpy (J/g starch) and onset (°C) are kept separately with the matching controls. These are aqueous RVA and DSC tests, not pancake assays. The table uses study means only, not replicate observations. The reported precision and variability differ by measurement.
+* `transfer2017.csv`: vector digitization of Figs. 4 and 5 in Sanz-Serrano et al., [Modeling of pancake frying with non-uniform heating source applied to domestic cookers](https://doi.org/10.1016/j.jfoodeng.2016.09.027), [author manuscript](https://webdiis.unizar.es/~csagues/publicaciones/sideral/sideral_articulo-96679.pdf). The 66-segment paths in PDF pages 14–15 (one-indexed) are mapped by color, line style and axis endpoints; 30 s sampling intervals. From the normalized mass graph, loss = 100 × (1 − normalized mass). The disk temperature is retained for diagnostics, not treated as batter temperature or passed to the solver. No model-fit plots are used. Exact PDF checksum, mapping and extraction appear in `tools/extract2017.py`. Geometry and recipe conditions are from §3.1. The mass measured in the experiment is not reported.
+* Temperature-class assumptions are informed qualitatively by [Donovan, 1977](https://doi.org/10.1002/jsfa.2740280616) (thermal transitions in cake batter); they are deliberately broad fixed model choices rather than transferred measurements. See [development results](development-v02.md) for all assumptions, including the unmeasured hydration factors.
+
+Reconstruct the 2017 targets using the original PDF (not redistributed):
+
+```sh
+python tools/extract2017.py study2017.pdf > reconstructed2017.csv
+diff -u bakesim/transfer2017.csv reconstructed2017.csv
+```

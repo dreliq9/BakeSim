@@ -1,0 +1,10 @@
+split,held_out,train,actual_Pa_s,geomean_Pa_s,estimated_Pa_s
+loo,wheat,spelt|rice|oats|lentil|corn|chickpea,0.162,0.282725,0.149736
+loo,spelt,wheat|rice|oats|lentil|corn|chickpea,0.259,0.261456,0.247048
+loo,rice,wheat|spelt|oats|lentil|corn|chickpea,0.108,0.302491,0.153
+loo,oats,wheat|spelt|rice|lentil|corn|chickpea,0.984,0.209307,0.303916
+loo,lentil,wheat|spelt|rice|oats|corn|chickpea,0.315,0.253064,0.301941
+loo,corn,wheat|spelt|rice|oats|lentil|chickpea,0.153,0.285431,0.239955
+loo,chickpea,wheat|spelt|rice|oats|lentil|corn,0.385,0.244741,0.638568
+legumes,lentil,wheat|spelt|rice|oats|corn,0.315,0.232694,0.740315
+legumes,chickpea,wheat|spelt|rice|oats|corn,0.385,0.232694,0.984
