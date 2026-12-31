@@ -72,6 +72,13 @@ def main():
     b4.add_argument("--out", default="results/v04")
     b5 = sub.add_parser("benchmark-v05")
     b5.add_argument("--out", default="results/v05")
+    b6 = sub.add_parser("benchmark-v06")
+    b6.add_argument("--out", default="results/v06")
+    sub.add_parser("materials-v6")
+    m6 = sub.add_parser("simulate-v6")
+    m6.add_argument("recipe", type=Path)
+    m6.add_argument("--trace", action="store_true")
+    m6.add_argument("--disable", nargs="*", choices=["venting", "thermal"], default=[])
     sub.add_parser("materials-v5")
     m5 = sub.add_parser("simulate-v5")
     m5.add_argument("recipe", type=Path)
@@ -140,6 +147,49 @@ def main():
         from .benchmark_v5 import run
 
         run(args.out)
+    elif args.command == "benchmark-v06":
+        from .benchmark_v6 import run
+
+        run(args.out)
+    elif args.command == "materials-v6":
+        from dataclasses import asdict
+
+        from .formulations_v6 import CATALOG_V6
+
+        print(json.dumps({k: asdict(v) for k, v in CATALOG_V6.items()}, indent=2))
+    elif args.command == "simulate-v6":
+        from dataclasses import replace
+
+        from .closures_v6 import BatterAssays
+        from .formulations_v6 import CATALOG_V6
+        from .physics_v6 import ALL_V6, simulate_v6
+        from .thermal_v4 import Boundary
+
+        recipe = json.loads(args.recipe.read_text())
+        if set(recipe) - {
+            "grams",
+            "process",
+            "boundary",
+            "flip_s",
+            "whip_s",
+            "assays",
+            "cold_reaction_fraction",
+        }:
+            parser.error("Unknown v6 recipe fields")
+        s = simulate_v6(
+            recipe["grams"],
+            mechanics.Process(**recipe.get("process", {})),
+            boundary=Boundary(**recipe.get("boundary", {})),
+            modules=replace(ALL_V6, **{k: False for k in args.disable}),
+            assays=BatterAssays(**recipe.get("assays", {})),
+            catalog=CATALOG_V6,
+            flip_s=recipe.get("flip_s"),
+            whip_s=recipe.get("whip_s", 0.0),
+            cold_reaction_fraction=recipe.get("cold_reaction_fraction", 0.25),
+        )
+        if not args.trace:
+            s.pop("trace")
+        print(json.dumps(s, indent=2, allow_nan=False))
     elif args.command == "materials-v5":
         from dataclasses import asdict
 
