@@ -1,0 +1,61 @@
+{
+  "control_relative": {
+    "control_only": {
+      "predictions": 15,
+      "studies": {
+        "cricket": {
+          "cases": 3,
+          "mape_pct": 8.873725978692706,
+          "predictions": 15
+        }
+      },
+      "study_balanced_mape_pct": 8.873725978692706
+    },
+    "v4": {
+      "predictions": 15,
+      "studies": {
+        "cricket": {
+          "cases": 3,
+          "mape_pct": 7.358563606068478,
+          "predictions": 15
+        }
+      },
+      "study_balanced_mape_pct": 7.358563606068478
+    },
+    "v5": {
+      "predictions": 15,
+      "studies": {
+        "cricket": {
+          "cases": 3,
+          "mape_pct": 8.016318006116672,
+          "predictions": 15
+        }
+      },
+      "study_balanced_mape_pct": 8.016318006116672
+    }
+  },
+  "raw": {
+    "v4": {
+      "predictions": 20,
+      "studies": {
+        "cricket": {
+          "cases": 4,
+          "mape_pct": 133.8065162378005,
+          "predictions": 20
+        }
+      },
+      "study_balanced_mape_pct": 133.8065162378005
+    },
+    "v5": {
+      "predictions": 20,
+      "studies": {
+        "cricket": {
+          "cases": 4,
+          "mape_pct": 51.34792618079622,
+          "predictions": 20
+        }
+      },
+      "study_balanced_mape_pct": 51.34792618079622
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "grams": {"wheat": 100, "water": 100, "liquid_egg_white": 25, "baking_powder": 3},
+  "process": {"duration_s": 360, "mixing_s": 120, "pour_ml": 40},
+  "boundary": {"plate_C": 190, "air_C": 25, "contact_W_m2K": 100, "air_W_m2K": 12},
+  "flip_s": 180,
+  "whip_s": 120
+}

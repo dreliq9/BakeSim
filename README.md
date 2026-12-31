@@ -21,6 +21,25 @@ python -m unittest discover -s tests -v
 
 The sweep replaces a percentage of the original wheat weight. A 10% swap changes 26.77 g wheat to 24.093 g wheat and 2.677 g whey concentrate. All other weights stay fixed. The engine rescales each formula to the specified pour mass. Protein is reported on the wet batter basis. The flags column warns when a mixture is outside the study. See [a blended recipe](examples/blend.json) and the [model guide](docs/model.md) for inputs and assumptions.
 
+## Experimental development (v0.5)
+
+Four independently switchable physical modules: Herschel–Bulkley yield and
+spread, bubble population balance, finite-volume heat/moisture transport, and
+species-specific thermal setting. On 16 new published recipes, raw error
+falls 14.4% overall (pancake diameter error drops from 54.7% to 4.3%), but
+both muffin studies worsen and control-relative transfer fails. The main
+failure is excessive gas trapping with coupled yield arrest. v5 is opt-in,
+not a validated replacement for v4.
+
+```sh
+python -m bakesim materials-v5
+python -m bakesim simulate-v5 examples/spatial-batter-v5.json --trace
+python -m bakesim simulate-v5 examples/spatial-batter-v5.json --disable bubbles
+python -m bakesim benchmark-v05 --out results/v05
+```
+
+[Results and limitations](docs/development-v05.md) · [Frozen protocol](docs/protocol-v05.md) · [Data provenance](docs/data-v05.md)
+
 ## Experimental development (v0.4)
 
 Published flour-lot assays now inform hydration, gluten development, hot
