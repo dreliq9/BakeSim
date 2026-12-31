@@ -95,7 +95,7 @@ class TestMechanics(unittest.TestCase):
             self.assertTrue(0 <= row["protein_set"] <= 1)
             self.assertGreater(row["volume_ml"], 0)
         with self.assertRaises(ValueError):
-            m.simulate({"wheat": 1})
+            m.simulate({"sugar": 1})
         with self.assertRaises(ValueError):
             m.Process(mass_g=20)
 

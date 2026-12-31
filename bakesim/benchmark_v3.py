@@ -11,6 +11,7 @@ from pathlib import Path
 
 import numpy as np
 
+from . import transfer_v3
 from .fit import ridge
 from .formulations import load_cases
 from .mechanics import FULL, V2, simulate
@@ -255,4 +256,5 @@ def benchmark(out="results/v03"):
     (dest / "metrics.json").write_text(
         json.dumps(summary, indent=2, allow_nan=False) + "\n"
     )
+    transfer_v3.benchmark(dest)
     return summary

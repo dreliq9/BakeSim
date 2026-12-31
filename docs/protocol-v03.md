@@ -50,3 +50,17 @@ are engineering proxies, not absolutely calibrated. v0.2 has no volume or
 texture endpoint; comparison is to its general descriptor assumptions
 with the same readout, not claimed as a historical texture score.
 Retain v0.1/v0.2 regression/replay unchanged.
+
+## Supplementary zero-shot loss test (before scoring)
+
+The original v2 solver did not contain lot-specific pulse ingredients; expose
+its existing equations on a precomputed profile and transfer its unchanged
+2021 fit using recipe composition only. On the nine pulse-pancake substitutes
+and egg control compare raw v2 and raw v3 mass-loss estimates without any
+2025 outcome fitting. Assume 44 g pour (40 mL × 1.1 g/mL), 100 mm footprint,
+5.09 mm initial thickness from volume/area, 200°C plate, 300 s, area-scaled
+power. v2's one-sided boundary is an approximation to the flipped experiment;
+v3 uses the prescribed wet temperature ramp and the same fixed area/mass.
+Mass and area are assumed, not derived from observed finished dimensions.
+This tests uncalibrated transfer on the one common endpoint, not the ability
+of the new model to predict the measured temperature trace (no trace given).
