@@ -176,8 +176,10 @@ def benchmark(out="results/v03"):
     cases, targets = load_cases()
     desc = {k: describe(c) for k, c in cases.items()}
     rows = []
+    manifest = []
     errors = {}
     for study, split, group, train, test in splits(cases):
+        manifest.append([study, split, group, "|".join(train), "|".join(test)])
         for q in test:
             assert q not in train
             for target, actual in targets[q].items():
@@ -199,7 +201,6 @@ def benchmark(out="results/v03"):
                             split,
                             group,
                             q,
-                            "|".join(available),
                             target,
                             method,
                             actual,
@@ -214,7 +215,6 @@ def benchmark(out="results/v03"):
                 "split",
                 "group",
                 "held_out",
-                "training_cases",
                 "target",
                 "method",
                 "actual",
@@ -222,6 +222,10 @@ def benchmark(out="results/v03"):
             ]
         )
         w.writerows(rows)
+    with (dest / "splits.csv").open("w", newline="") as f:
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["study", "split", "group", "training_cases", "held_out_cases"])
+        w.writerows(manifest)
     summary = {}
     for (study, split, target, method), ee in errors.items():
         metrics = (
@@ -258,3 +262,52 @@ def benchmark(out="results/v03"):
     )
     transfer_v3.benchmark(dest)
     return summary
+
+
+def predict_endpoints(case, methods=("recipe_ridge", "assay_ridge", "v3_full")):
+    """All-data exploratory readout for a recipe under one study protocol.
+
+    Not used for scoring. Caller supplies formulation and replacement share,
+    never measured endpoint values. A novel recipe may be outside the data span.
+    """
+    if not 0 <= case.percent <= 100 or not methods or set(methods) - set(METHODS):
+        raise ValueError("Invalid replacement percentage or method")
+    cases, targets = load_cases()
+    train = [k for k, c in cases.items() if c.study == case.study]
+    if not train:
+        raise ValueError("Unknown calibration study")
+    x = {k: describe(cases[k]) for k in train}
+    q = describe(case)
+    outputs = {}
+    for target in FEATURES:
+        available = [k for k in train if target in targets[k]]
+        if len(available) < 2:
+            continue
+        outputs[target] = {
+            method: fold(
+                [x[k] for k in available],
+                [targets[k][target] for k in available],
+                q,
+                target,
+                method,
+            )
+            for method in methods
+        }
+    comp = np.array([x[k]["recipe_ridge"] for k in train])
+    query = q["recipe_ridge"]
+    return {
+        "study": case.study,
+        "calibration_cases": train,
+        "predictions": outputs,
+        "warnings": [
+            "All-data exploration; no claim of accuracy for novel recipes.",
+            "Instrument endpoints and process are study-specific. Use matching protocols.",
+            "Readouts are trained on small retrospective datasets; see held-out errors.",
+            "Recipe composition outside training range"
+            if (
+                np.any(query < comp.min(axis=0) - 1e-8)
+                or np.any(query > comp.max(axis=0) + 1e-8)
+            )
+            else "Composition inside marginal ranges does not establish validation.",
+        ],
+    }

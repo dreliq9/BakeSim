@@ -11,6 +11,7 @@ import numpy as np
 from . import benchmark_v3, development, mechanics, starch
 from .benchmark import benchmark, data
 from .fit import features, identify, transfer
+from .formulations import Case
 from .materials import LIBRARY, ROOT, mix, study_mix
 from .model import TIMES, Process, solve
 
@@ -72,6 +73,19 @@ def main():
     m3.add_argument("--trace", action="store_true")
     m3.add_argument("--swap", nargs=2, metavar=("FROM", "TO"))
     m3.add_argument("--percent", type=float, nargs="+")
+    pe = sub.add_parser("predict-endpoints-v3")
+    pe.add_argument("recipe", type=Path)
+    pe.add_argument(
+        "--study", required=True, choices=["pulse", "grain", "cake", "dough"]
+    )
+    pe.add_argument("--replacement", required=True, type=float)
+    rc = sub.add_parser("rheology-v3")
+    rc.add_argument("recipe", type=Path)
+    rc.add_argument("--shear", type=float, nargs="+", default=[10.0, 50.0, 200.0])
+    rc.add_argument(
+        "--temperature", type=float, nargs="+", default=[25.0, 50.0, 75.0, 90.0]
+    )
+    rc.add_argument("--omega", type=float, default=1.0)
     sub.add_parser("materials-v3")
     sub.add_parser("calibrate-v2")
     sv = sub.add_parser("simulate-v2")
@@ -106,6 +120,44 @@ def main():
 
         print(
             json.dumps({k: asdict(v) for k, v in mechanics.CATALOG.items()}, indent=2)
+        )
+    elif args.command == "predict-endpoints-v3":
+        recipe = json.loads(args.recipe.read_text())
+        if set(recipe) - {"grams", "process"} or "process" not in recipe:
+            parser.error(
+                "Endpoint prediction requires grams and explicit source-compatible process"
+            )
+        case = Case(
+            args.study,
+            "candidate",
+            "candidate",
+            args.replacement,
+            recipe["grams"],
+            mechanics.Process(**recipe["process"]),
+        )
+        print(
+            json.dumps(benchmark_v3.predict_endpoints(case), indent=2, allow_nan=False)
+        )
+    elif args.command == "rheology-v3":
+        recipe = json.loads(args.recipe.read_text())
+        if set(recipe) - {"grams", "process"}:
+            parser.error("v3 requires grams and optional mechanics process")
+        proc = mechanics.Process(**recipe.get("process", {}))
+        print(
+            json.dumps(
+                {
+                    "warning": "Engineering proxies, not calibrated rheometer data",
+                    "rows": mechanics.rheology_curve(
+                        recipe["grams"],
+                        proc,
+                        shear_rates=args.shear,
+                        temperatures=args.temperature,
+                        frequency_rad_s=args.omega,
+                    ),
+                },
+                indent=2,
+                allow_nan=False,
+            )
         )
     elif args.command == "simulate-v3":
         recipe = json.loads(args.recipe.read_text())

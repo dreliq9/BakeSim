@@ -99,6 +99,15 @@ class TestMechanics(unittest.TestCase):
         with self.assertRaises(ValueError):
             m.Process(mass_g=20)
 
+    def test_rheology_curve(self):
+        rows = m.rheology_curve(
+            self.recipe, shear_rates=(10.0, 200.0), temperatures=(25.0, 90.0)
+        )
+        self.assertEqual(len(rows), 4)
+        self.assertGreater(rows[0]["eta_proxy_Pa_s"], rows[1]["eta_proxy_Pa_s"])
+        with self.assertRaises(ValueError):
+            m.rheology_curve(self.recipe, temperatures=(110.0,))
+
     def test_dataset_families_and_leakage(self):
         cases, y = load_cases()
         self.assertEqual(len(cases), 53)

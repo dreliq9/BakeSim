@@ -570,3 +570,52 @@ def simulate(grams, process=DEFAULT, options=FULL, *, step_s=2.0, catalog=CATALO
         ]
         + p["warnings"],
     }
+
+
+def rheology_curve(
+    grams,
+    process=DEFAULT,
+    *,
+    shear_rates=(10.0, 50.0, 200.0),
+    frequency_rad_s=1.0,
+    temperatures=(25.0, 50.0, 75.0, 90.0),
+):
+    """Sample the evolving model at requested temperatures and shear rates.
+
+    Uses the first heating traversal; requested temperatures outside the
+    simulated range are rejected. These are not measured constitutive curves.
+    """
+    s = simulate(grams, process)
+    p = s["profile"]
+    trace = s["trace"]
+    ts = [r["temp_C"] for r in trace]
+    rows = []
+    for temp in temperatures:
+        if not isfinite(temp) or not ts[0] <= temp <= ts[-1]:
+            raise ValueError("Requested temperature outside simulated range")
+        state = {
+            k: float(np.interp(temp, ts, [r[k] for r in trace]))
+            for k in ("water_loss_g", "starch_set", "protein_set")
+        }
+        for rate in shear_rates:
+            r = rheology(
+                p,
+                p["water"] - state["water_loss_g"] / s["mass_g"],
+                state["starch_set"],
+                state["protein_set"],
+                s["gluten_network"],
+                temp,
+                shear_s=rate,
+                omega=frequency_rad_s,
+            )
+            rows.append(
+                {
+                    "temperature_C": temp,
+                    "shear_rate_s_inv": rate,
+                    "frequency_rad_s": frequency_rad_s,
+                    "eta_proxy_Pa_s": r["eta"],
+                    "G_storage_proxy_Pa": r["G_storage"],
+                    "G_loss_proxy_Pa": r["G_loss"],
+                }
+            )
+    return rows
