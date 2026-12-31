@@ -50,6 +50,29 @@ def solve(grams, parameters, times=TIMES, process=DEFAULT_PROCESS, *, rtol=1e-7)
     integrated latent/reaction/sensible contributions J (energy ledger).
     """
     c, starch, protein = profile(grams)
+    return solve_profile(c, starch, protein, parameters, times, process, rtol=rtol)
+
+
+def solve_profile(
+    c, starch, protein, parameters, times=TIMES, process=DEFAULT_PROCESS, *, rtol=1e-7
+):
+    """Same v2 ODE on a precomputed composition/thermal profile."""
+    c = np.asarray(c, float)
+    protein = np.asarray(protein, float)
+    if (
+        c.shape != (6,)
+        or not np.isfinite(c).all()
+        or c.min() < 0
+        or not np.isclose(c.sum(), 1)
+        or not np.isfinite(starch)
+        or starch < 0
+        or protein.shape != (3,)
+        or not np.isfinite(protein).all()
+        or protein.min() < 0
+        or protein.sum() > c[3] + 1e-8
+        or starch > c[5] + 1e-8
+    ):
+        raise ValueError("Invalid precomputed thermal profile")
     params = np.asarray(parameters, float)
     times = np.asarray(times, float)
     if not 0 < c[0] < 1:

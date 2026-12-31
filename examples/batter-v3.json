@@ -1,0 +1,4 @@
+{
+  "grams": {"wheat": 35.2, "water": 46.9, "egg": 3.9, "oil": 5.2, "sugar": 6.5, "salt": 1, "baking_powder": 1.2},
+  "process": {"duration_s": 300, "mixing_s": 120, "pour_ml": 40, "wet_peak_C": 98, "heating_tau_s": 60}
+}

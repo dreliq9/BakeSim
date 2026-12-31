@@ -21,6 +21,28 @@ python -m unittest discover -s tests -v
 
 The sweep replaces a percentage of the original wheat weight. A 10% swap changes 26.77 g wheat to 24.093 g wheat and 2.677 g whey concentrate. All other weights stay fixed. The engine rescales each formula to the specified pour mass. Protein is reported on the wet batter basis. The flags column warns when a mixture is outside the study. See [a blended recipe](examples/blend.json) and the [model guide](docs/model.md) for inputs and assumptions.
 
+## Experimental development (v0.3)
+
+A functional ingredient library, hydration and shear/temperature rheology,
+gluten network, and gas release/retention and expansion are available as
+experimental components. Four fresh published studies (53 formulation
+means) benchmark the new endpoint readout and ablations.
+
+```sh
+python -m bakesim materials-v3
+python -m bakesim simulate-v3 examples/batter-v3.json --swap wheat wpi90 --percent 0 10 20
+python -m bakesim rheology-v3 examples/batter-v3.json --shear 10 50 200
+python -m bakesim predict-endpoints-v3 examples/batter-v3.json --study pulse --replacement 0
+python -m bakesim benchmark-v03 --out results/v03
+```
+
+The endpoint prediction command fits all data in the selected study for
+exploration; only use it with a matching process. The endpoint readout improves interpolation of known proteins but not
+unseen flour groups; raw zero-shot moisture transfer degrades. The new
+solver uses prescribed wet-product temperatures and engineering priors,
+and remains opt-in. See [v0.3 results](docs/development-v03.md) and
+[the source/limitations ledger](docs/data.md).
+
 ## Experimental development (v0.2)
 
 The original commands above remain unchanged. New commands expose a second

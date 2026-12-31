@@ -1,0 +1,24 @@
+name,kind,water_pct,protein_pct,fat_pct,starch_pct,fiber_pct,whc_g_g,gel_peak_C,mgc_pct,foam_capacity_pct,foam_stability_pct,particle_um,source,assay_note
+grain_FWF,wheat,10.21,12.9,1.48,67.38,2.77,0.80,65.27,,,,,N25,T1 dry solids; T2 WHC/DSC
+grain_WWF,wheat,8.90,15.8,1.51,54.77,9.63,1.17,67.75,,,,,N25,T1 dry solids; T2 WHC/DSC
+grain_BKF,flour,8.61,10.03,3.17,60.33,19.77,1.60,73.04,,,,,N25,T1 dry solids; T2 WHC/DSC
+grain_QF,flour,7.24,8.96,6.30,60.10,11.53,1.16,72.79,,,,,N25,T1 dry solids; T2 WHC/DSC
+grain_PMF,flour,8.61,12.87,4.06,64.96,6.77,1.05,78.47,,,,,N25,T1 dry solids; T2 WHC/DSC
+pulse_EP,egg,,46.1,45.2,0,0,1.55,,14,286,71.3,,BS25,T1/T3/T4/T5
+pulse_CC,plant,,54.0,7.6,14.7,14.1,1.07,,12,62,61.3,,BS25,T1/T3/T4/T5
+pulse_BBC,plant,,54.8,4.0,14.5,12,1.13,,12,81,86.5,,BS25,T1/T3/T4/T5
+pulse_MBC,plant,,55.1,2.6,27.6,8.3,1.11,,10,190,83.0,,BS25,T1/T3/T4/T5
+pulse_LC,plant,,55.2,4.1,21.1,11.6,1.27,,12,150,87.4,,BS25,T1/T3/T4/T5
+pulse_PC,plant,,59.9,3.2,6.7,20,1.18,,12,137,87.6,,BS25,T1/T3/T4/T5
+pulse_SC,plant,,67.3,0.7,0.5,21.1,2.54,,14,266,68.3,,BS25,T1/T3/T4/T5
+pulse_CI,plant,,87.9,6.2,0.9,5.8,2.55,,16,276,76.8,,BS25,T1/T3/T4/T5
+pulse_BBI,plant,,86.5,7.3,0,5.7,2.62,,18,130,81.8,,BS25,T1/T3/T4/T5
+pulse_PI,plant,,78.6,7.8,6.8,1.9,3.45,,18,136,17.7,,BS25,T1/T3/T4/T5
+cake_rice,flour,12.83,8,,,,,,,,,85.4,S18,methods
+cake_R,plant,,79,,,,,,,,,95.2,S18,methods
+cake_P,plant,,78.13,,,,2.9,,,,,134,S18+A21,WHC alternate commercial PPI lot
+cake_E,egg,,81.66,,,,,,,,,30.7,S18,methods
+cake_W,whey,,92,,,,0,,,,,39.7,S18+A21,WHC alternate commercial WPI lot; no pellet
+dough_wheat,wheat,12.09,8.53,1.15,,,,,,,,,T17,dry protein and fat
+dough_W,whey,6.69,76.44,,,,0,,,,,,T17+A21,WHC WPI proxy not WPC lot
+dough_S,plant,6.81,86.58,,,,1.4,,,,,,T17+A21,WHC alternate commercial SPI lot

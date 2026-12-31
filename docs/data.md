@@ -38,3 +38,75 @@ Reconstruct the 2017 targets using the original PDF (not redistributed):
 python tools/extract2017.py study2017.pdf > reconstructed2017.csv
 diff -u bakesim/transfer2017.csv reconstructed2017.csv
 ```
+
+## v0.3 datasets and functional material records
+
+The new tables separate formulation inputs from recorded outcomes. Study-specific
+ingredient identifiers avoid treating assays of a particular powder as universal
+constants. Full articles/supplements are not redistributed.
+
+* **BS25** — Bianchi and Simonato, [Pulses Protein Concentrates and Isolates as
+  Stand-Alone Plant-Based Egg Replacers](https://doi.org/10.1007/s11947-025-03810-z)
+  (2025). Table 1: proximate means (protein, fat, starch, fiber). Table 3:
+  WHC g water/g sample after 30 min agitation, 1500g centrifugation at 25°C.
+  Table 4: minimum gelation concentration (percent w/v, 90°C/30 min then
+  cooled overnight). Table 5: foam capacity (volume increase %) and foam
+  stability (remaining foam volume ratio % after 30 min). These measured
+  input assays are independent of the cooked pancake outputs. `pulse_recipes_v3.csv`
+  transcribes the recipe amounts in supplementary Table S1, except LC,
+  which is omitted from S1: use Eq. 8, 3.9 × 46.1/55.2 = 3.2571 g,
+  preserve other EP controls and normalize recipe proportions in the solver.
+  Source [supplement](https://static-content.springer.com/esm/art%3A10.1007%2Fs11947-025-03810-z/MediaObjects/11947_2025_3810_MOESM1_ESM.docx).
+  Table 6 gives K (numerical values in milli-units, divide by 1000;
+  units printed in the article are inconsistent with power-law
+  dimensions, interpret as Pa·s^n), n; Tables 7–8 supply height (cm → mm),
+  diameter, volume, moisture, baking loss, hardness. Ten formulations.
+  No use of article correlation tables in the fit.
+* **N25** — Nalbandian et al., [Value-added pancakes](https://doi.org/10.1002/cche.10858)
+  (2025). Table 1 nonwater solids labeled dry basis; use reported water and
+  convert dry solids to wet basis. Table 2 WHC (1:1 mixture, 1000g centrifuge)
+  and DSC peak temperature (20% w/v, heating 5°C/min). Table 3 outcomes
+  are batter flow distance (cm, not Pa·s), baked diameter, height and
+  hardness. 17 ordinary-flour formulations. Omit PMG25 (partially
+  pregelatinized, no separately characterized ingredients). Common AACC
+  formulation and processing estimated from the [2019 AACC 10-80.01
+  implementation](https://pmc.ncbi.nlm.nih.gov/articles/PMC6423256/),
+  which uses 175 g flour, 22.5 g sugars, 7.46 g combined leavening
+  salts, 2.6 g salt, 11 g oil, 242 mL water per 210 g dry mixture,
+  44 mL pour and 90 s/side bake. This is a protocol approximation, not
+  a report that N25 weighed those exact ingredients.
+* **S18** — Sahagún et al., [Influence of protein source on the characteristics
+  of gluten-free layer cakes](https://doi.org/10.1016/j.lwt.2018.04.014),
+  [author manuscript](https://uvadoc.uva.es/handle/10324/29450) (2018).
+  Materials/methods supply powder protein and particle size, recipe and
+  mold, 185 g pour, 190°C oven, 25 min. Flour/protein blend adjusted to
+  13% moisture. Tables 1–2 supply density, viscosity (multiply mPa·s by
+  .001), specific volume, loss, hardness and springiness. 13 formulations.
+  The RVA uses 160 rpm/30°C; do not infer a shear rate from rpm.
+* **T17** — Tang, [Comparative Study of Partial Replacement of Wheat Flour
+  with Whey and Soy Protein](https://doi.org/10.1155/2017/2618020)
+  (2017). Methods specify wheat dry-basis protein/fat and powder
+  moisture/protein. Table 1 gives Mixolab water absorption, development
+  and stability minutes, minimum torque (not G′); Table 2 gives cookie
+  spread and three-point breaking force (grams-force as printed).
+  Thirteen formulations. Cookies and Mixolab samples use different
+  protocols. Cookie endpoint readout from a fixed-hydration dough
+  proxy is empirical, not a full cookie baking simulation. No measured
+  test water demand or dough torque is supplied to descriptors.
+* **A21** — [Effects of Aronia polyphenols on the physico-chemical properties
+  of whey, soy, and pea protein isolate dispersions](https://doi.org/10.1186/s43014-021-00074-w)
+  (2021), unmodified control powders: WPI 0 g/g detectable pellet WHC
+  (solubilized completely; not zero hydration), soy isolate about 1.4 g/g,
+  pea isolate about 2.9 g/g. Used as explicitly cross-lot proxies for
+  chemically similar ingredients when no matching assay is available.
+  WPI is a poor substitute for WPC lot characterization.
+
+Raw known measurements in `materials_v3.csv` are separate from the
+missing-field priors in `mechanics.py`; `materials-v3` reports both
+converted composition and the unresolved assay fields. For imperfect
+compositions, residual solids remain in an unspecified category; if
+reported fractions sum slightly above 100% they are normalized. The pulse
+study does not supply a moisture row in Table 1; assume the smaller of 5%
+and available residual. Unknown fat/fiber/starch are marked as priors;
+no unmeasured values are passed off as research. Temperature history,
+gas yield and mixing/gel kinetics are engineering assumptions, not assays.
