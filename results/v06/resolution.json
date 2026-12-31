@@ -1,0 +1,358 @@
+{
+  "resolution": {
+    "chickpea:NP": {
+      "2s-7cells": {
+        "volume_ml": 62.92082787576308,
+        "height_mm": 22.253690621915588,
+        "diameter_cm": 6.0,
+        "loss_g": 7.188046552989605,
+        "thermal_residual_J": 7.09405867382884e-11
+      },
+      "1s-7cells": {
+        "volume_ml": 62.9524372064049,
+        "height_mm": 22.264870135736636,
+        "diameter_cm": 6.0,
+        "loss_g": 7.20232822813723,
+        "thermal_residual_J": -5.638867150992155e-11
+      },
+      "0.5s-7cells": {
+        "volume_ml": 62.96794084915048,
+        "height_mm": 22.270353427689724,
+        "diameter_cm": 6.0,
+        "loss_g": 7.209676487857247,
+        "thermal_residual_J": 6.548361852765083e-11
+      },
+      "1s-13cells": {
+        "volume_ml": 62.56505510870281,
+        "height_mm": 22.12786174525976,
+        "diameter_cm": 6.0,
+        "loss_g": 7.516364725927621,
+        "thermal_residual_J": 9.458744898438454e-11
+      }
+    },
+    "egg:WL": {
+      "2s-7cells": {
+        "volume_ml": 48.57632308356944,
+        "height_mm": 20.446048095151117,
+        "diameter_cm": 5.5,
+        "loss_g": 4.445544566403496,
+        "thermal_residual_J": -1.546140993013978e-11
+      },
+      "1s-7cells": {
+        "volume_ml": 48.58631426826344,
+        "height_mm": 20.450253441085383,
+        "diameter_cm": 5.5,
+        "loss_g": 4.4521944420788335,
+        "thermal_residual_J": -3.637978807091713e-11
+      },
+      "0.5s-7cells": {
+        "volume_ml": 48.59094390869801,
+        "height_mm": 20.452202082830574,
+        "diameter_cm": 5.5,
+        "loss_g": 4.455747130641605,
+        "thermal_residual_J": 5.093170329928398e-11
+      },
+      "1s-13cells": {
+        "volume_ml": 48.44430592355556,
+        "height_mm": 20.390481328634323,
+        "diameter_cm": 5.5,
+        "loss_g": 4.598168283473945,
+        "thermal_residual_J": -4.4565240386873484e-11
+      }
+    },
+    "blackrice:Control": {
+      "2s-7cells": {
+        "volume_ml": 34.0300544396925,
+        "height_mm": 17.331364408842752,
+        "diameter_cm": 5.0,
+        "loss_g": 4.284829642002088,
+        "thermal_residual_J": -1.2732925824820995e-11
+      },
+      "1s-7cells": {
+        "volume_ml": 34.03389535069351,
+        "height_mm": 17.33332056875247,
+        "diameter_cm": 5.0,
+        "loss_g": 4.298051640642418,
+        "thermal_residual_J": -2.8194335754960775e-11
+      },
+      "0.5s-7cells": {
+        "volume_ml": 34.03562777137474,
+        "height_mm": 17.334202883360255,
+        "diameter_cm": 5.0,
+        "loss_g": 4.3048936262039454,
+        "thermal_residual_J": -1.8189894035458565e-12
+      },
+      "1s-13cells": {
+        "volume_ml": 33.935730520330765,
+        "height_mm": 17.283325631184443,
+        "diameter_cm": 5.0,
+        "loss_g": 4.437911686526372,
+        "thermal_residual_J": 5.547917680814862e-11
+      }
+    },
+    "sorghum:normal_spb": {
+      "2s-7cells": {
+        "volume_ml": 47.80662323046972,
+        "height_mm": 3.608050148976463,
+        "diameter_cm": 12.988614018975852,
+        "loss_g": 11.49561513282009,
+        "thermal_residual_J": 2.7284841053187847e-11
+      },
+      "1s-7cells": {
+        "volume_ml": 56.72516077010971,
+        "height_mm": 4.289316868919863,
+        "diameter_cm": 12.976239773626574,
+        "loss_g": 11.511723088264509,
+        "thermal_residual_J": 2.637534635141492e-11
+      },
+      "0.5s-7cells": {
+        "volume_ml": 56.73130355782392,
+        "height_mm": 4.292594050622699,
+        "diameter_cm": 12.971987785088357,
+        "loss_g": 11.884643927134734,
+        "thermal_residual_J": 3.8198777474462986e-11
+      },
+      "1s-13cells": {
+        "volume_ml": 56.72786197263541,
+        "height_mm": 4.310940344376377,
+        "diameter_cm": 12.943962933741204,
+        "loss_g": 11.76891002399799,
+        "thermal_residual_J": -6.366462912410498e-12
+      }
+    }
+  },
+  "pancake_half_s": {
+    "sorghum:normal_spb": {
+      "v4": {
+        "height_mm": {
+          "prediction": 3.0424248260558113,
+          "observed": 9.07
+        },
+        "diameter_cm": {
+          "prediction": 15.19505034291476,
+          "observed": 8.7
+        },
+        "moisture_pct": {
+          "prediction": 44.70568947193878,
+          "observed": 55.3
+        }
+      },
+      "v5": {
+        "height_mm": {
+          "prediction": 5.706803659540421,
+          "observed": 9.07
+        },
+        "diameter_cm": {
+          "prediction": 13.046509520333396,
+          "observed": 8.7
+        },
+        "moisture_pct": {
+          "prediction": 47.85359612629331,
+          "observed": 55.3
+        }
+      },
+      "v5_minus_bubbles": {
+        "height_mm": {
+          "prediction": 4.33538615665611,
+          "observed": 9.07
+        },
+        "diameter_cm": {
+          "prediction": 13.137525925246035,
+          "observed": 8.7
+        },
+        "moisture_pct": {
+          "prediction": 47.085988893448956,
+          "observed": 55.3
+        }
+      },
+      "v6": {
+        "height_mm": {
+          "prediction": 4.292594050622699,
+          "observed": 9.07
+        },
+        "diameter_cm": {
+          "prediction": 12.971987785088357,
+          "observed": 8.7
+        },
+        "moisture_pct": {
+          "prediction": 46.91376275700594,
+          "observed": 55.3
+        }
+      }
+    },
+    "sorghum:normal_mpb": {
+      "v4": {
+        "height_mm": {
+          "prediction": 3.036037951762825,
+          "observed": 8.17
+        },
+        "diameter_cm": {
+          "prediction": 15.200642584464802,
+          "observed": 9.71
+        },
+        "moisture_pct": {
+          "prediction": 44.69074042789397,
+          "observed": 56.5
+        }
+      },
+      "v5": {
+        "height_mm": {
+          "prediction": 5.703033027985587,
+          "observed": 8.17
+        },
+        "diameter_cm": {
+          "prediction": 13.048598059706556,
+          "observed": 9.71
+        },
+        "moisture_pct": {
+          "prediction": 47.85208589762427,
+          "observed": 56.5
+        }
+      },
+      "v5_minus_bubbles": {
+        "height_mm": {
+          "prediction": 4.330929235757801,
+          "observed": 8.17
+        },
+        "diameter_cm": {
+          "prediction": 13.139714315249892,
+          "observed": 9.71
+        },
+        "moisture_pct": {
+          "prediction": 47.082797174577976,
+          "observed": 56.5
+        }
+      },
+      "v6": {
+        "height_mm": {
+          "prediction": 4.277129336098433,
+          "observed": 8.17
+        },
+        "diameter_cm": {
+          "prediction": 12.976301901748114,
+          "observed": 9.71
+        },
+        "moisture_pct": {
+          "prediction": 46.8953260883396,
+          "observed": 56.5
+        }
+      }
+    },
+    "sorghum:waxy_spb": {
+      "v4": {
+        "height_mm": {
+          "prediction": 3.0400757372131353,
+          "observed": 7.39
+        },
+        "diameter_cm": {
+          "prediction": 15.196969648096223,
+          "observed": 8.75
+        },
+        "moisture_pct": {
+          "prediction": 44.700363024253356,
+          "observed": 55.3
+        }
+      },
+      "v5": {
+        "height_mm": {
+          "prediction": 5.705491429642979,
+          "observed": 7.39
+        },
+        "diameter_cm": {
+          "prediction": 13.047218069014399,
+          "observed": 8.75
+        },
+        "moisture_pct": {
+          "prediction": 47.85307560131614,
+          "observed": 55.3
+        }
+      },
+      "v5_minus_bubbles": {
+        "height_mm": {
+          "prediction": 4.333827009695127,
+          "observed": 7.39
+        },
+        "diameter_cm": {
+          "prediction": 13.13826548579588,
+          "observed": 8.75
+        },
+        "moisture_pct": {
+          "prediction": 47.08489651901441,
+          "observed": 55.3
+        }
+      },
+      "v6": {
+        "height_mm": {
+          "prediction": 4.286860213846003,
+          "observed": 7.39
+        },
+        "diameter_cm": {
+          "prediction": 12.973451769296334,
+          "observed": 8.75
+        },
+        "moisture_pct": {
+          "prediction": 46.90737705906026,
+          "observed": 55.3
+        }
+      }
+    },
+    "sorghum:heterowaxy_mpb": {
+      "v4": {
+        "height_mm": {
+          "prediction": 3.0348478500280103,
+          "observed": 5.77
+        },
+        "diameter_cm": {
+          "prediction": 15.201831223746169,
+          "observed": 10.19
+        },
+        "moisture_pct": {
+          "prediction": 44.68778131407207,
+          "observed": 57.0
+        }
+      },
+      "v5": {
+        "height_mm": {
+          "prediction": 5.702252258922968,
+          "observed": 5.77
+        },
+        "diameter_cm": {
+          "prediction": 13.049051559555483,
+          "observed": 10.19
+        },
+        "moisture_pct": {
+          "prediction": 47.851767947025785,
+          "observed": 57.0
+        }
+      },
+      "v5_minus_bubbles": {
+        "height_mm": {
+          "prediction": 4.330016523386952,
+          "observed": 5.77
+        },
+        "diameter_cm": {
+          "prediction": 13.14019205330562,
+          "observed": 10.19
+        },
+        "moisture_pct": {
+          "prediction": 47.08211828914172,
+          "observed": 57.0
+        }
+      },
+      "v6": {
+        "height_mm": {
+          "prediction": 4.2742978477925435,
+          "observed": 5.77
+        },
+        "diameter_cm": {
+          "prediction": 12.977238576121003,
+          "observed": 10.19
+        },
+        "moisture_pct": {
+          "prediction": 46.89147144430614,
+          "observed": 57.0
+        }
+      }
+    }
+  }
+}

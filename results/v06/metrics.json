@@ -1,0 +1,1982 @@
+{
+  "influence": {
+    "control_relative": {
+      "v5": {
+        "case_wins": 13,
+        "cases": 17,
+        "leave_one_gain_range_pct": [
+          79.53711071037132,
+          81.30877038789
+        ]
+      },
+      "v5_minus_bubbles": {
+        "case_wins": 4,
+        "cases": 17,
+        "leave_one_gain_range_pct": [
+          -8.617101967611784,
+          4.973256783836999
+        ]
+      }
+    },
+    "raw": {
+      "v5": {
+        "case_wins": 19,
+        "cases": 23,
+        "leave_one_gain_range_pct": [
+          49.6825298478351,
+          51.2871336861767
+        ]
+      },
+      "v5_minus_bubbles": {
+        "case_wins": 19,
+        "cases": 23,
+        "leave_one_gain_range_pct": [
+          46.61611622873426,
+          48.0828615344827
+        ]
+      }
+    }
+  },
+  "ledger": {
+    "blackrice:BRF100": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 6.313980520644691e-07,
+        "volume_ml": 29.68079813059201,
+        "warning": [],
+        "water_loss_g": 1.2326454464170935
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 1.4551915228366852e-11,
+        "volume_ml": 51.92084376217882,
+        "warning": [],
+        "water_loss_g": 1.0567802074858013
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -5.4569682106375694e-12,
+        "volume_ml": 29.634501116395104,
+        "warning": [],
+        "water_loss_g": 1.1088928935526228
+      },
+      "v6": {
+        "open_pore_ml": 5.486468659328852,
+        "thermal_residual_J": -4.092726157978177e-11,
+        "volume_ml": 34.1706272777973,
+        "warning": [],
+        "water_loss_g": 4.244923565717936
+      },
+      "v6_assays": {
+        "open_pore_ml": 5.595433495234392,
+        "thermal_residual_J": 1.4551915228366852e-11,
+        "volume_ml": 34.14067833369142,
+        "warning": [],
+        "water_loss_g": 4.239677324161482
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 1.6587617032238964,
+        "thermal_residual_J": -9.094947017729282e-13,
+        "volume_ml": 36.08805390642539,
+        "warning": [],
+        "water_loss_g": 1.0897993270128687
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 9.094947017729282e-12,
+        "volume_ml": 54.21905465662836,
+        "warning": [],
+        "water_loss_g": 3.911165126578686
+      }
+    },
+    "blackrice:BRF25": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.0685729396063834e-07,
+        "volume_ml": 29.747445889570344,
+        "warning": [],
+        "water_loss_g": 1.2350788006802413
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -8.185452315956354e-12,
+        "volume_ml": 52.11933576862017,
+        "warning": [],
+        "water_loss_g": 1.0585156818611139
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.6370904631912708e-11,
+        "volume_ml": 29.712662856889363,
+        "warning": [],
+        "water_loss_g": 1.1108170109888298
+      },
+      "v6": {
+        "open_pore_ml": 5.371641668471181,
+        "thermal_residual_J": 0.0,
+        "volume_ml": 33.896261986403346,
+        "warning": [],
+        "water_loss_g": 4.255981211204683
+      },
+      "v6_assays": {
+        "open_pore_ml": 5.411317295224746,
+        "thermal_residual_J": -2.7284841053187847e-12,
+        "volume_ml": 33.88149016902983,
+        "warning": [],
+        "water_loss_g": 4.254257659463134
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 1.7096588014103926,
+        "thermal_residual_J": 2.7284841053187847e-12,
+        "volume_ml": 35.992924787835996,
+        "warning": [],
+        "water_loss_g": 1.0924552356795167
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 1.8189894035458565e-11,
+        "volume_ml": 54.199689243330454,
+        "warning": [],
+        "water_loss_g": 3.9203460822812493
+      }
+    },
+    "blackrice:BRF50": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 1.2663031156989746e-06,
+        "volume_ml": 29.72407055200818,
+        "warning": [],
+        "water_loss_g": 1.2342865238434542
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 6.366462912410498e-12,
+        "volume_ml": 52.04362564836188,
+        "warning": [],
+        "water_loss_g": 1.057946860966493
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -9.094947017729282e-13,
+        "volume_ml": 29.683566328425023,
+        "warning": [],
+        "water_loss_g": 1.110185327427786
+      },
+      "v6": {
+        "open_pore_ml": 5.274012170070915,
+        "thermal_residual_J": 1.0913936421275139e-11,
+        "volume_ml": 33.88476461615136,
+        "warning": [],
+        "water_loss_g": 4.253217225058241
+      },
+      "v6_assays": {
+        "open_pore_ml": 5.346065357411928,
+        "thermal_residual_J": 1.000444171950221e-11,
+        "volume_ml": 33.859785070096905,
+        "warning": [],
+        "water_loss_g": 4.2498133191380125
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 1.6827736903328294,
+        "thermal_residual_J": -1.0913936421275139e-11,
+        "volume_ml": 36.012868339055444,
+        "warning": [],
+        "water_loss_g": 1.0915787149391958
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.7284841053187847e-12,
+        "volume_ml": 54.172085435405585,
+        "warning": [],
+        "water_loss_g": 3.917589749991889
+      }
+    },
+    "blackrice:BRF75": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -7.104054020601325e-07,
+        "volume_ml": 29.701891123444046,
+        "warning": [],
+        "water_loss_g": 1.2334747586381904
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 1.3642420526593924e-11,
+        "volume_ml": 51.97760814411747,
+        "warning": [],
+        "water_loss_g": 1.0573681127098427
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 6.366462912410498e-12,
+        "volume_ml": 29.657551879339472,
+        "warning": [],
+        "water_loss_g": 1.109543747164942
+      },
+      "v6": {
+        "open_pore_ml": 5.313102586564046,
+        "thermal_residual_J": 2.637534635141492e-11,
+        "volume_ml": 33.9766610343791,
+        "warning": [],
+        "water_loss_g": 4.24952180539824
+      },
+      "v6_assays": {
+        "open_pore_ml": 5.402487302736868,
+        "thermal_residual_J": -7.275957614183426e-12,
+        "volume_ml": 33.94794827195301,
+        "warning": [],
+        "water_loss_g": 4.245212897085123
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 1.6659367317081517,
+        "thermal_residual_J": -5.4569682106375694e-12,
+        "volume_ml": 36.04469058726076,
+        "warning": [],
+        "water_loss_g": 1.0906932607839173
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -9.094947017729282e-13,
+        "volume_ml": 54.17924452816205,
+        "warning": [],
+        "water_loss_g": 3.914521637011082
+      }
+    },
+    "blackrice:Control": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.8561158867669292e-06,
+        "volume_ml": 29.772142114722303,
+        "warning": [],
+        "water_loss_g": 1.235849370404222
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.0913936421275139e-11,
+        "volume_ml": 52.205249186317126,
+        "warning": [],
+        "water_loss_g": 1.0590736942570587
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -7.275957614183426e-12,
+        "volume_ml": 29.744966537906347,
+        "warning": [],
+        "water_loss_g": 1.1114380834208304
+      },
+      "v6": {
+        "open_pore_ml": 5.629121224957437,
+        "thermal_residual_J": -1.2732925824820995e-11,
+        "volume_ml": 34.0300544396925,
+        "warning": [],
+        "water_loss_g": 4.257708315888776
+      },
+      "v6_assays": {
+        "open_pore_ml": 5.632182123782233,
+        "thermal_residual_J": 6.366462912410498e-12,
+        "volume_ml": 34.02890655055589,
+        "warning": [],
+        "water_loss_g": 4.257589766661754
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 1.747209697132697,
+        "thermal_residual_J": -2.2737367544323206e-11,
+        "volume_ml": 35.98541485138632,
+        "warning": [],
+        "water_loss_g": 1.0933222729701975
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -4.547473508864641e-12,
+        "volume_ml": 54.26572845522456,
+        "warning": [],
+        "water_loss_g": 3.9227708895191187
+      }
+    },
+    "chickpea:CCPI10": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -2.706201485125348e-07,
+        "volume_ml": 50.989186010284484,
+        "warning": [],
+        "water_loss_g": 2.4231263412716926
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.4556356947869062e-11,
+        "volume_ml": 205.16615659967087,
+        "warning": [],
+        "water_loss_g": 2.0661282136339305
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 3.637978807091713e-12,
+        "volume_ml": 52.273594963017835,
+        "warning": [],
+        "water_loss_g": 2.212990075268068
+      },
+      "v6": {
+        "open_pore_ml": 12.964212962751278,
+        "thermal_residual_J": -2.546585164964199e-11,
+        "volume_ml": 58.051092327709526,
+        "warning": [],
+        "water_loss_g": 7.126728288392489
+      },
+      "v6_assays": {
+        "open_pore_ml": 12.895409000886312,
+        "thermal_residual_J": 9.094947017729282e-12,
+        "volume_ml": 57.98963151362797,
+        "warning": [],
+        "water_loss_g": 7.1220382710678845
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.787740417023062,
+        "thermal_residual_J": 2.3646862246096134e-11,
+        "volume_ml": 59.503426364788815,
+        "warning": [],
+        "water_loss_g": 2.2484315073605066
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 9.094947017729282e-12,
+        "volume_ml": 262.8885270882341,
+        "warning": [],
+        "water_loss_g": 4.480013448860863
+      }
+    },
+    "chickpea:CCPI15": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 1.9612452888395637e-06,
+        "volume_ml": 50.947789538304505,
+        "warning": [],
+        "water_loss_g": 2.408728794761873
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -2.9103830456733704e-11,
+        "volume_ml": 205.8958565909927,
+        "warning": [],
+        "water_loss_g": 2.0586185298206785
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 1.8189894035458565e-11,
+        "volume_ml": 52.024813207622195,
+        "warning": [],
+        "water_loss_g": 2.2077928872500583
+      },
+      "v6": {
+        "open_pore_ml": 12.668763507327,
+        "thermal_residual_J": 5.4569682106375694e-11,
+        "volume_ml": 58.10709316177302,
+        "warning": [],
+        "water_loss_g": 7.124891399992417
+      },
+      "v6_assays": {
+        "open_pore_ml": 12.597966245496748,
+        "thermal_residual_J": -7.639755494892597e-11,
+        "volume_ml": 58.057240551205,
+        "warning": [],
+        "water_loss_g": 7.118805663833036
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.1992248028043315,
+        "thermal_residual_J": 1.6370904631912708e-11,
+        "volume_ml": 58.84977202406125,
+        "warning": [],
+        "water_loss_g": 2.2415522913666748
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -2.3646862246096134e-11,
+        "volume_ml": 262.6670932305665,
+        "warning": [],
+        "water_loss_g": 4.468449278740055
+      }
+    },
+    "chickpea:CCPI5": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.830006112868432e-06,
+        "volume_ml": 50.93568773914553,
+        "warning": [],
+        "water_loss_g": 2.4397544684044354
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 5.4569682106375694e-12,
+        "volume_ml": 201.2673566129953,
+        "warning": [],
+        "water_loss_g": 2.0745026961142554
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -5.4569682106375694e-12,
+        "volume_ml": 52.36087987568766,
+        "warning": [],
+        "water_loss_g": 2.2196627592810243
+      },
+      "v6": {
+        "open_pore_ml": 14.727629909395928,
+        "thermal_residual_J": 1.8189894035458565e-12,
+        "volume_ml": 59.199710497906565,
+        "warning": [],
+        "water_loss_g": 7.115959955655053
+      },
+      "v6_assays": {
+        "open_pore_ml": 14.659179948238567,
+        "thermal_residual_J": -1.2732925824820995e-11,
+        "volume_ml": 59.12274796337267,
+        "warning": [],
+        "water_loss_g": 7.113254441943268
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.4625550146184025,
+        "thermal_residual_J": 5.4569682106375694e-12,
+        "volume_ml": 59.516378262764476,
+        "warning": [],
+        "water_loss_g": 2.2643730621599474
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -3.456079866737127e-11,
+        "volume_ml": 263.41094558333697,
+        "warning": [],
+        "water_loss_g": 4.493261525862744
+      }
+    },
+    "chickpea:CPLCPI10": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 3.8869984564371407e-07,
+        "volume_ml": 50.986637502733764,
+        "warning": [],
+        "water_loss_g": 2.4229199580734946
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.2732925824820995e-11,
+        "volume_ml": 205.21488921014566,
+        "warning": [],
+        "water_loss_g": 2.066026286501658
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.637534635141492e-11,
+        "volume_ml": 52.27251225655544,
+        "warning": [],
+        "water_loss_g": 2.212856668966031
+      },
+      "v6": {
+        "open_pore_ml": 12.953277019177186,
+        "thermal_residual_J": 5.820766091346741e-11,
+        "volume_ml": 58.03531918969031,
+        "warning": [],
+        "water_loss_g": 7.126885791238982
+      },
+      "v6_assays": {
+        "open_pore_ml": 12.952640437802376,
+        "thermal_residual_J": -3.092281986027956e-11,
+        "volume_ml": 58.03445400923336,
+        "warning": [],
+        "water_loss_g": 7.12685247281848
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.7923420738252185,
+        "thermal_residual_J": -2.3646862246096134e-11,
+        "volume_ml": 59.49757643586989,
+        "warning": [],
+        "water_loss_g": 2.248297243677283
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.7284841053187847e-11,
+        "volume_ml": 262.8937899639763,
+        "warning": [],
+        "water_loss_g": 4.479851146648062
+      }
+    },
+    "chickpea:CPLCPI15": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.5224790078937076e-06,
+        "volume_ml": 50.94323751864285,
+        "warning": [],
+        "water_loss_g": 2.4084136818830864
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.546140993013978e-11,
+        "volume_ml": 205.9536051383463,
+        "warning": [],
+        "water_loss_g": 2.058461878832681
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -7.275957614183426e-12,
+        "volume_ml": 52.02217688866457,
+        "warning": [],
+        "water_loss_g": 2.2075990237977496
+      },
+      "v6": {
+        "open_pore_ml": 12.643416653102697,
+        "thermal_residual_J": -1.4551915228366852e-11,
+        "volume_ml": 58.07710693555023,
+        "warning": [],
+        "water_loss_g": 7.125211860453522
+      },
+      "v6_assays": {
+        "open_pore_ml": 12.60813151535359,
+        "thermal_residual_J": 5.275069270282984e-11,
+        "volume_ml": 58.04069425016129,
+        "warning": [],
+        "water_loss_g": 7.122500797151276
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.200704765738177,
+        "thermal_residual_J": -3.637978807091713e-11,
+        "volume_ml": 58.837431018311705,
+        "warning": [],
+        "water_loss_g": 2.241374601333706
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.1827872842550278e-11,
+        "volume_ml": 262.6649952663107,
+        "warning": [],
+        "water_loss_g": 4.46822030453313
+      }
+    },
+    "chickpea:CPLCPI5": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.7340798876830377e-06,
+        "volume_ml": 50.93434050472106,
+        "warning": [],
+        "water_loss_g": 2.4396606335617896
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 1.6370904631912708e-11,
+        "volume_ml": 201.29346494498506,
+        "warning": [],
+        "water_loss_g": 2.0744543363909913
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 4.547473508864641e-12,
+        "volume_ml": 52.360185306952914,
+        "warning": [],
+        "water_loss_g": 2.219598458729391
+      },
+      "v6": {
+        "open_pore_ml": 14.727984750866813,
+        "thermal_residual_J": -3.637978807091713e-11,
+        "volume_ml": 59.19646360174694,
+        "warning": [],
+        "water_loss_g": 7.115984607170351
+      },
+      "v6_assays": {
+        "open_pore_ml": 14.706478483104156,
+        "thermal_residual_J": -1.0186340659856796e-10,
+        "volume_ml": 59.1686699166727,
+        "warning": [],
+        "water_loss_g": 7.115282135706235
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.4749562723369554,
+        "thermal_residual_J": -2.7284841053187847e-11,
+        "volume_ml": 59.524535514686356,
+        "warning": [],
+        "water_loss_g": 2.2642292048626578
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 7.275957614183426e-12,
+        "volume_ml": 263.41756215921845,
+        "warning": [],
+        "water_loss_g": 4.493179460993538
+      }
+    },
+    "chickpea:LCPI10": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -2.5635408746893518e-06,
+        "volume_ml": 50.991779964824076,
+        "warning": [],
+        "water_loss_g": 2.423326296862722
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 1.000444171950221e-11,
+        "volume_ml": 205.11744244418324,
+        "warning": [],
+        "water_loss_g": 2.066226734421403
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 9.094947017729282e-12,
+        "volume_ml": 52.274565940616355,
+        "warning": [],
+        "water_loss_g": 2.2131221891880695
+      },
+      "v6": {
+        "open_pore_ml": 12.974735609097241,
+        "thermal_residual_J": -3.637978807091713e-11,
+        "volume_ml": 58.06689100982244,
+        "warning": [],
+        "water_loss_g": 7.12656970482492
+      },
+      "v6_assays": {
+        "open_pore_ml": 12.960802131863941,
+        "thermal_residual_J": -2.000888343900442e-11,
+        "volume_ml": 58.04898458698633,
+        "warning": [],
+        "water_loss_g": 7.125810989724997
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.782604865581866,
+        "thermal_residual_J": 1.6370904631912708e-11,
+        "volume_ml": 59.50888237935655,
+        "warning": [],
+        "water_loss_g": 2.2485633582370395
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.9103830456733704e-11,
+        "volume_ml": 262.8828433696994,
+        "warning": [],
+        "water_loss_g": 4.480170606201813
+      }
+    },
+    "chickpea:LCPI15": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 4.955199983669445e-08,
+        "volume_ml": 50.95236113503869,
+        "warning": [],
+        "water_loss_g": 2.4090358378303853
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 1.8189894035458565e-12,
+        "volume_ml": 205.8368711027092,
+        "warning": [],
+        "water_loss_g": 2.058770910889608
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 5.4569682106375694e-12,
+        "volume_ml": 52.02718154131985,
+        "warning": [],
+        "water_loss_g": 2.2079858171450035
+      },
+      "v6": {
+        "open_pore_ml": 12.694909601703351,
+        "thermal_residual_J": -9.094947017729282e-12,
+        "volume_ml": 58.138233156705915,
+        "warning": [],
+        "water_loss_g": 7.124556881167004
+      },
+      "v6_assays": {
+        "open_pore_ml": 12.679829736855513,
+        "thermal_residual_J": 1.4551915228366852e-11,
+        "volume_ml": 58.11999107933436,
+        "warning": [],
+        "water_loss_g": 7.12348783907415
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.197075426176838,
+        "thermal_residual_J": -9.094947017729282e-12,
+        "volume_ml": 58.86172956925501,
+        "warning": [],
+        "water_loss_g": 2.2417272537697297
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -3.2741809263825417e-11,
+        "volume_ml": 262.6691367297948,
+        "warning": [],
+        "water_loss_g": 4.468671098672338
+      }
+    },
+    "chickpea:LCPI5": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -5.003721526009031e-07,
+        "volume_ml": 50.937115614737266,
+        "warning": [],
+        "water_loss_g": 2.4398436491824134
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.8189894035458565e-12,
+        "volume_ml": 201.243473420263,
+        "warning": [],
+        "water_loss_g": 2.07454886002343
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -2.091837814077735e-11,
+        "volume_ml": 52.36160655558555,
+        "warning": [],
+        "water_loss_g": 2.219725611123671
+      },
+      "v6": {
+        "open_pore_ml": 14.726283516389627,
+        "thermal_residual_J": 6.548361852765083e-11,
+        "volume_ml": 59.20231264510017,
+        "warning": [],
+        "water_loss_g": 7.115941587857566
+      },
+      "v6_assays": {
+        "open_pore_ml": 14.698968545553287,
+        "thermal_residual_J": 2.1827872842550278e-11,
+        "volume_ml": 59.16747493384249,
+        "warning": [],
+        "water_loss_g": 7.115032352218519
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.451386653525914,
+        "thermal_residual_J": -7.275957614183426e-12,
+        "volume_ml": 59.50940776891769,
+        "warning": [],
+        "water_loss_g": 2.2645028789273214
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -9.094947017729282e-12,
+        "volume_ml": 263.4040313985628,
+        "warning": [],
+        "water_loss_g": 4.493339810350407
+      }
+    },
+    "chickpea:NP": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 7.085855031618848e-07,
+        "volume_ml": 50.56209154176336,
+        "warning": [],
+        "water_loss_g": 2.4633618625411295
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.7280399333685637e-11,
+        "volume_ml": 45.4634864476255,
+        "warning": [],
+        "water_loss_g": 2.3747469078749908
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -2.7284841053187847e-11,
+        "volume_ml": 52.00466486075781,
+        "warning": [],
+        "water_loss_g": 2.230318672245546
+      },
+      "v6": {
+        "open_pore_ml": 19.357594597919245,
+        "thermal_residual_J": 7.09405867382884e-11,
+        "volume_ml": 62.92082787576308,
+        "warning": [],
+        "water_loss_g": 7.080831915766305
+      },
+      "v6_assays": {
+        "open_pore_ml": 19.304222683609837,
+        "thermal_residual_J": 3.092281986027956e-11,
+        "volume_ml": 62.853685396828595,
+        "warning": [],
+        "water_loss_g": 7.08040058469255
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.6580470693344263e-06,
+        "thermal_residual_J": 2.8194335754960775e-11,
+        "volume_ml": 46.878070305452205,
+        "warning": [],
+        "water_loss_g": 2.367831985941635
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 3.8198777474462986e-11,
+        "volume_ml": 261.8090332062816,
+        "warning": [],
+        "water_loss_g": 4.519519620623927
+      }
+    },
+    "egg:EL": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -9.707764547783881e-08,
+        "volume_ml": 40.518870569839194,
+        "warning": [],
+        "water_loss_g": 1.284359792021912
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -4.547473508864641e-12,
+        "volume_ml": 61.62619806207421,
+        "warning": [],
+        "water_loss_g": 1.1490935926010242
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -5.4569682106375694e-12,
+        "volume_ml": 40.148566798618454,
+        "warning": [],
+        "water_loss_g": 1.183205019611994
+      },
+      "v6": {
+        "open_pore_ml": 4.4034617048915,
+        "thermal_residual_J": 1.3642420526593924e-11,
+        "volume_ml": 49.00938438448386,
+        "warning": [],
+        "water_loss_g": 4.308840702831823
+      },
+      "v6_assays": {
+        "open_pore_ml": 1.9050293714484932e-12,
+        "thermal_residual_J": -1.4551915228366852e-11,
+        "volume_ml": 34.19412482774518,
+        "warning": [
+          "Measured density exceeds additive condensed-volume estimate; zero-air bound used, degassed measurement needed."
+        ],
+        "water_loss_g": 4.546651535113159
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 0.9837998039850377,
+        "thermal_residual_J": 6.366462912410498e-12,
+        "volume_ml": 49.87089126448271,
+        "warning": [],
+        "water_loss_g": 1.1639232201911491
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -2.1827872842550278e-11,
+        "volume_ml": 64.37758442149973,
+        "warning": [],
+        "water_loss_g": 4.031938602175398
+      }
+    },
+    "egg:EP": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -7.726866897428408e-07,
+        "volume_ml": 40.52230072901161,
+        "warning": [],
+        "water_loss_g": 1.2770757835526698
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.637534635141492e-11,
+        "volume_ml": 61.61295449569483,
+        "warning": [],
+        "water_loss_g": 1.1407911936856303
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 0.0,
+        "volume_ml": 40.13554290776977,
+        "warning": [],
+        "water_loss_g": 1.174681854181384
+      },
+      "v6": {
+        "open_pore_ml": 4.456347407378016,
+        "thermal_residual_J": 1.1823431123048067e-11,
+        "volume_ml": 49.00512342061675,
+        "warning": [],
+        "water_loss_g": 4.294176852142015
+      },
+      "v6_assays": {
+        "open_pore_ml": 2.5050880612439713e-12,
+        "thermal_residual_J": 1.6370904631912708e-11,
+        "volume_ml": 35.73704283381282,
+        "warning": [
+          "Measured density exceeds additive condensed-volume estimate; zero-air bound used, degassed measurement needed."
+        ],
+        "water_loss_g": 4.5655083904342275
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 0.990489990804465,
+        "thermal_residual_J": 2.4556356947869062e-11,
+        "volume_ml": 49.82788097463516,
+        "warning": [],
+        "water_loss_g": 1.1556218938787703
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 9.094947017729282e-12,
+        "volume_ml": 64.36774145734026,
+        "warning": [],
+        "water_loss_g": 4.012062229963655
+      }
+    },
+    "egg:WL": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.0772922653122805e-06,
+        "volume_ml": 40.501353178884685,
+        "warning": [],
+        "water_loss_g": 1.329252514354019
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -6.366462912410498e-12,
+        "volume_ml": 61.78820659567302,
+        "warning": [],
+        "water_loss_g": 1.1954505147626013
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.4551915228366852e-11,
+        "volume_ml": 40.245629389705734,
+        "warning": [],
+        "water_loss_g": 1.2313247658105442
+      },
+      "v6": {
+        "open_pore_ml": 4.173699468450653,
+        "thermal_residual_J": -1.546140993013978e-11,
+        "volume_ml": 48.57632308356944,
+        "warning": [],
+        "water_loss_g": 4.426992991118764
+      },
+      "v6_assays": {
+        "open_pore_ml": 4.451100427927178,
+        "thermal_residual_J": -1.4551915228366852e-11,
+        "volume_ml": 48.75580645594037,
+        "warning": [],
+        "water_loss_g": 4.414638927364229
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 0.9630834896189373,
+        "thermal_residual_J": -8.185452315956354e-12,
+        "volume_ml": 49.705271250937166,
+        "warning": [],
+        "water_loss_g": 1.2115352856952606
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.2732925824820995e-11,
+        "volume_ml": 64.02951912883124,
+        "warning": [],
+        "water_loss_g": 4.189279459175292
+      }
+    },
+    "egg:WP": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 1.6519798009539954e-06,
+        "volume_ml": 40.414376249883745,
+        "warning": [],
+        "water_loss_g": 1.3362459474741821
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -4.547473508864641e-12,
+        "volume_ml": 60.56070492325594,
+        "warning": [],
+        "water_loss_g": 1.2002460620695183
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -9.094947017729282e-13,
+        "volume_ml": 40.21766046455562,
+        "warning": [],
+        "water_loss_g": 1.2345825981799272
+      },
+      "v6": {
+        "open_pore_ml": 4.148575776384927,
+        "thermal_residual_J": -2.1827872842550278e-11,
+        "volume_ml": 48.542398282731774,
+        "warning": [],
+        "water_loss_g": 4.439017861003912
+      },
+      "v6_assays": {
+        "open_pore_ml": 3.6679713023845166,
+        "thermal_residual_J": 1.8189894035458565e-12,
+        "volume_ml": 48.31226275999295,
+        "warning": [],
+        "water_loss_g": 4.454649319414649
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 0.9781761173659762,
+        "thermal_residual_J": -7.275957614183426e-12,
+        "volume_ml": 49.69305002466428,
+        "warning": [],
+        "water_loss_g": 1.2145974852130308
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -2.091837814077735e-11,
+        "volume_ml": 63.265154302818694,
+        "warning": [],
+        "water_loss_g": 4.215107768382596
+      }
+    },
+    "sorghum:heterowaxy_mpb": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 3.2088628358906135e-06,
+        "volume_ml": 54.68970758410824,
+        "warning": [],
+        "water_loss_g": 13.272527995956843
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -5.4569682106375694e-12,
+        "volume_ml": 75.61282919403506,
+        "warning": [],
+        "water_loss_g": 10.777928699512247
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -5.4569682106375694e-12,
+        "volume_ml": 58.96964287579334,
+        "warning": [],
+        "water_loss_g": 11.154907613727248
+      },
+      "v6": {
+        "open_pore_ml": 0.2756941493349617,
+        "thermal_residual_J": 3.637978807091713e-12,
+        "volume_ml": 32.734799930893,
+        "warning": [],
+        "water_loss_g": 11.912356224462236
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 2.5439688681507897e-05,
+        "thermal_residual_J": 3.8198777474462986e-11,
+        "volume_ml": 27.313460532299537,
+        "warning": [],
+        "water_loss_g": 11.704177381188279
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.1827872842550278e-11,
+        "volume_ml": 73.38136367520842,
+        "warning": [],
+        "water_loss_g": 10.360284889313224
+      }
+    },
+    "sorghum:normal_mpb": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.7890691853826866e-06,
+        "volume_ml": 54.70261179412372,
+        "warning": [],
+        "water_loss_g": 13.270916164419772
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.2737367544323206e-11,
+        "volume_ml": 75.62183463392921,
+        "warning": [],
+        "water_loss_g": 10.777610396907823
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -1.3642420526593924e-11,
+        "volume_ml": 58.977872115357286,
+        "warning": [],
+        "water_loss_g": 11.154513354743694
+      },
+      "v6": {
+        "open_pore_ml": 1.6177655514631195,
+        "thermal_residual_J": -2.7284841053187847e-12,
+        "volume_ml": 39.553512259177296,
+        "warning": [],
+        "water_loss_g": 11.738075009342923
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 2.6953525973412273e-05,
+        "thermal_residual_J": -1.1823431123048067e-11,
+        "volume_ml": 27.306873545330113,
+        "warning": [],
+        "water_loss_g": 11.702925032247933
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -2.9103830456733704e-11,
+        "volume_ml": 73.38090746296402,
+        "warning": [],
+        "water_loss_g": 10.358872756505402
+      }
+    },
+    "sorghum:normal_spb": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.1460991774802096e-06,
+        "volume_ml": 54.777324553943345,
+        "warning": [],
+        "water_loss_g": 13.262728537980959
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.7284841053187847e-12,
+        "volume_ml": 75.66580462079048,
+        "warning": [],
+        "water_loss_g": 10.776190108996438
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 3.54702933691442e-11,
+        "volume_ml": 59.01910430600985,
+        "warning": [],
+        "water_loss_g": 11.152753196108597
+      },
+      "v6": {
+        "open_pore_ml": 7.35665494037205,
+        "thermal_residual_J": 2.7284841053187847e-11,
+        "volume_ml": 47.80662323046972,
+        "warning": [],
+        "water_loss_g": 11.45427186926325
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.657110485990163e-05,
+        "thermal_residual_J": 5.4569682106375694e-12,
+        "volume_ml": 27.276665708297212,
+        "warning": [],
+        "water_loss_g": 11.697074578132321
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 1.1823431123048067e-11,
+        "volume_ml": 73.381099267901,
+        "warning": [],
+        "water_loss_g": 10.35235564544176
+      }
+    },
+    "sorghum:waxy_spb": {
+      "v4": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 2.0131501514697447e-06,
+        "volume_ml": 54.74889356894803,
+        "warning": [],
+        "water_loss_g": 13.265653889864675
+      },
+      "v5": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -3.728928277269006e-11,
+        "volume_ml": 75.6504150399607,
+        "warning": [],
+        "water_loss_g": 10.776662442609556
+      },
+      "v5_minus_bubbles": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": -2.000888343900442e-11,
+        "volume_ml": 59.00449101947479,
+        "warning": [],
+        "water_loss_g": 11.15333677108479
+      },
+      "v6": {
+        "open_pore_ml": 5.809582897679345,
+        "thermal_residual_J": 5.4569682106375694e-12,
+        "volume_ml": 46.26455478477668,
+        "warning": [],
+        "water_loss_g": 11.514931828699323
+      },
+      "v6_minus_thermal": {
+        "open_pore_ml": 3.2606783109993037e-05,
+        "thermal_residual_J": 1.6370904631912708e-11,
+        "volume_ml": 27.286885153688406,
+        "warning": [],
+        "water_loss_g": 11.699082893961428
+      },
+      "v6_minus_vent": {
+        "open_pore_ml": 0.0,
+        "thermal_residual_J": 5.4569682106375694e-12,
+        "volume_ml": 73.3806056141012,
+        "warning": [],
+        "water_loss_g": 10.354569540561823
+      }
+    }
+  },
+  "metrics": {
+    "assay_relative": {
+      "control_only": {
+        "predictions": 30,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.436546012007513,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 6.72408138126669,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 8.191023001321101,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 9.450550131531768
+      },
+      "v4": {
+        "predictions": 30,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.230041382773866,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 5.938204384979744,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 8.102800028322491,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 9.090348598692033
+      },
+      "v5": {
+        "predictions": 30,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.137238002839785,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 169.54747152301687,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 7.526420177795869,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 63.4037099012175
+      },
+      "v5_minus_bubbles": {
+        "predictions": 30,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.211019097070926,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 6.312151122484784,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 8.020798427724515,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 9.181322882426741
+      },
+      "v6": {
+        "predictions": 30,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.261347372763746,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 9.792174279915528,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 8.136912004126016,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 10.396811218935097
+      },
+      "v6_assays": {
+        "predictions": 30,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.172084557388471,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 9.758877488144861,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 9.493999749862828,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 10.808320598465388
+      },
+      "v6_minus_thermal": {
+        "predictions": 30,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.417767924536689,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 11.820979089922304,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 8.013281706006318,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 11.084009573488437
+      },
+      "v6_minus_vent": {
+        "predictions": 30,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.250019605400556,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 6.226877513548798,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 7.874696953567609,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 9.11719802417232
+      }
+    },
+    "assay_subset": {
+      "v4": {
+        "predictions": 38,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 56.156544328273924,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 48.9744671336822,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 68.97302055355998,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 58.03467733850537
+      },
+      "v5": {
+        "predictions": 38,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 42.2619813564366,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 94.63021735072543,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 60.64890247229562,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 65.84703372648589
+      },
+      "v5_minus_bubbles": {
+        "predictions": 38,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 57.734484727695964,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 49.90899396845781,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 70.05264714143918,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 59.23204194586432
+      },
+      "v6": {
+        "predictions": 38,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 13.962772429237551,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 22.70248730091519,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 36.237694336628934,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 24.300984688927226
+      },
+      "v6_assays": {
+        "predictions": 38,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 13.979303755293964,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 22.709152782988728,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 39.22079832335113,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 25.303084953877942
+      },
+      "v6_minus_thermal": {
+        "predictions": 38,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 51.9708908983788,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 48.215078586479834,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 65.86876560617367,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 55.351578363677426
+      },
+      "v6_minus_vent": {
+        "predictions": 38,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 12.780966024395578,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 115.49501953787338,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 31.164060088710304,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 53.146681883659745
+      }
+    },
+    "control_relative": {
+      "control_only": {
+        "predictions": 36,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.436546012007513,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 6.72408138126669,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 8.191023001321101,
+            "predictions": 4
+          },
+          "sorghum": {
+            "cases": 2,
+            "mape_pct": 11.455277929219726,
+            "predictions": 6
+          }
+        },
+        "study_balanced_mape_pct": 9.951732080953757
+      },
+      "v4": {
+        "predictions": 36,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.230041382773866,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 5.938204384979744,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 8.102800028322491,
+            "predictions": 4
+          },
+          "sorghum": {
+            "cases": 2,
+            "mape_pct": 11.380648273233023,
+            "predictions": 6
+          }
+        },
+        "study_balanced_mape_pct": 9.66292351732728
+      },
+      "v5": {
+        "predictions": 36,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.137238002839785,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 169.54747152301687,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 7.526420177795869,
+            "predictions": 4
+          },
+          "sorghum": {
+            "cases": 2,
+            "mape_pct": 11.420066687051552,
+            "predictions": 6
+          }
+        },
+        "study_balanced_mape_pct": 50.40779909767602
+      },
+      "v5_minus_bubbles": {
+        "predictions": 36,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.211019097070926,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 6.312151122484784,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 8.020798427724515,
+            "predictions": 4
+          },
+          "sorghum": {
+            "cases": 2,
+            "mape_pct": 11.415438891880179,
+            "predictions": 6
+          }
+        },
+        "study_balanced_mape_pct": 9.7398518847901
+      },
+      "v6": {
+        "predictions": 36,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.261347372763746,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 9.792174279915528,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 8.136912004126016,
+            "predictions": 4
+          },
+          "sorghum": {
+            "cases": 2,
+            "mape_pct": 8.233576262816802,
+            "predictions": 6
+          }
+        },
+        "study_balanced_mape_pct": 9.856002479905523
+      },
+      "v6_minus_thermal": {
+        "predictions": 36,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.417767924536689,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 11.820979089922304,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 8.013281706006318,
+            "predictions": 4
+          },
+          "sorghum": {
+            "cases": 2,
+            "mape_pct": 11.468732251361965,
+            "predictions": 6
+          }
+        },
+        "study_balanced_mape_pct": 11.180190242956819
+      },
+      "v6_minus_vent": {
+        "predictions": 36,
+        "studies": {
+          "blackrice": {
+            "cases": 4,
+            "mape_pct": 13.250019605400556,
+            "predictions": 8
+          },
+          "chickpea": {
+            "cases": 9,
+            "mape_pct": 6.226877513548798,
+            "predictions": 18
+          },
+          "egg": {
+            "cases": 2,
+            "mape_pct": 7.874696953567609,
+            "predictions": 4
+          },
+          "sorghum": {
+            "cases": 2,
+            "mape_pct": 11.427570977938114,
+            "predictions": 6
+          }
+        },
+        "study_balanced_mape_pct": 9.69479126261377
+      }
+    },
+    "diagnostic": {
+      "v4": {
+        "predictions": 43,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 3.557420061310089,
+            "predictions": 5
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 78.17784649245472,
+            "predictions": 30
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 34.10841874298543,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 38.61456176558341
+      },
+      "v5": {
+        "predictions": 43,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 3.557420061310089,
+            "predictions": 5
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 53.63519824313669,
+            "predictions": 30
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 24.013149435425007,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 27.06858924662393
+      },
+      "v5_minus_bubbles": {
+        "predictions": 43,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 3.557420061310089,
+            "predictions": 5
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 42.65423356317999,
+            "predictions": 30
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 34.25671303141086,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 26.822788885300316
+      },
+      "v6": {
+        "predictions": 43,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 3.5630217368363777,
+            "predictions": 5
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 40.6248079580663,
+            "predictions": 30
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 30.906118987147558,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 25.03131622735008
+      },
+      "v6_minus_thermal": {
+        "predictions": 43,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 3.5630217368363777,
+            "predictions": 5
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 40.84417168609885,
+            "predictions": 30
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 30.43260544657412,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 24.946599623169785
+      },
+      "v6_minus_vent": {
+        "predictions": 43,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 3.5630217368363777,
+            "predictions": 5
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 71.8649591218881,
+            "predictions": 30
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 23.553646696616358,
+            "predictions": 8
+          }
+        },
+        "study_balanced_mape_pct": 32.99387585178028
+      }
+    },
+    "raw": {
+      "v4": {
+        "predictions": 50,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 56.156544328273924,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 48.9744671336822,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 68.97302055355998,
+            "predictions": 8
+          },
+          "sorghum": {
+            "cases": 4,
+            "mape_pct": 48.1068013319078,
+            "predictions": 12
+          }
+        },
+        "study_balanced_mape_pct": 55.55270833685598
+      },
+      "v5": {
+        "predictions": 50,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 42.2619813564366,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 94.63021735072543,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 60.64890247229562,
+            "predictions": 8
+          },
+          "sorghum": {
+            "cases": 4,
+            "mape_pct": 25.884708048435872,
+            "predictions": 12
+          }
+        },
+        "study_balanced_mape_pct": 55.85645230697338
+      },
+      "v5_minus_bubbles": {
+        "predictions": 50,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 57.734484727695964,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 49.90899396845781,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 70.05264714143918,
+            "predictions": 8
+          },
+          "sorghum": {
+            "cases": 4,
+            "mape_pct": 32.40818152254326,
+            "predictions": 12
+          }
+        },
+        "study_balanced_mape_pct": 52.52607684003405
+      },
+      "v6": {
+        "predictions": 50,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 13.962772429237551,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 22.70248730091519,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 36.237694336628934,
+            "predictions": 8
+          },
+          "sorghum": {
+            "cases": 4,
+            "mape_pct": 37.97892299273657,
+            "predictions": 12
+          }
+        },
+        "study_balanced_mape_pct": 27.72046926487956
+      },
+      "v6_minus_thermal": {
+        "predictions": 50,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 51.9708908983788,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 48.215078586479834,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 65.86876560617367,
+            "predictions": 8
+          },
+          "sorghum": {
+            "cases": 4,
+            "mape_pct": 42.6380915663171,
+            "predictions": 12
+          }
+        },
+        "study_balanced_mape_pct": 52.17320666433734
+      },
+      "v6_minus_vent": {
+        "predictions": 50,
+        "studies": {
+          "blackrice": {
+            "cases": 5,
+            "mape_pct": 12.780966024395578,
+            "predictions": 10
+          },
+          "chickpea": {
+            "cases": 10,
+            "mape_pct": 115.49501953787338,
+            "predictions": 20
+          },
+          "egg": {
+            "cases": 4,
+            "mape_pct": 31.164060088710304,
+            "predictions": 8
+          },
+          "sorghum": {
+            "cases": 4,
+            "mape_pct": 25.79647587631934,
+            "predictions": 12
+          }
+        },
+        "study_balanced_mape_pct": 46.309130381824644
+      }
+    }
+  }
+}

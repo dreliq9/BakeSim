@@ -21,6 +21,28 @@ python -m unittest discover -s tests -v
 
 The sweep replaces a percentage of the original wheat weight. A 10% swap changes 26.77 g wheat to 24.093 g wheat and 2.677 g whey concentrate. All other weights stay fixed. The engine rescales each formula to the specified pour mass. Protein is reported on the wet batter basis. The flags column warns when a mixture is outside the study. See [a blended recipe](examples/blend.json) and the [model guide](docs/model.md) for inputs and assumptions.
 
+## Experimental development (v0.6)
+
+Vented gas populations preserve open pores after setting. The oven solver
+adds radiation, mold conduction, porosity and crust resistance;
+optional measured batter density and temperature-dependent rheology
+can be supplied. On 23 fresh-formulation means from four published
+studies, absolute cooked endpoint MAPE falls from 55.9% to 27.7%.
+However, control-relative error (9.86%) is not reliably better than
+the no-change control (9.95%); pancake accuracy regresses, even with
+a smaller timestep. The measured-batter arm does not improve accuracy.
+These are retrospective, not blinded results; v6 remains experimental.
+
+```sh
+python -m bakesim materials-v6
+python -m bakesim simulate-v6 examples/vented-batter-v6.json --trace
+python -m bakesim simulate-v6 examples/vented-batter-v6.json --disable venting
+python -m bakesim benchmark-v06 --out results/v06
+```
+
+[Full results and numerical diagnostics](docs/development-v06.md) ·
+[Protocol](docs/protocol-v06.md) · [Data provenance](docs/data-v06.md)
+
 ## Experimental development (v0.5)
 
 Four independently switchable physical modules: Herschel–Bulkley yield and
