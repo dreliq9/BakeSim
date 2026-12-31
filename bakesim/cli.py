@@ -70,6 +70,18 @@ def main():
     b3.add_argument("--out", default="results/v03")
     b4 = sub.add_parser("benchmark-v04")
     b4.add_argument("--out", default="results/v04")
+    b5 = sub.add_parser("benchmark-v05")
+    b5.add_argument("--out", default="results/v05")
+    sub.add_parser("materials-v5")
+    m5 = sub.add_parser("simulate-v5")
+    m5.add_argument("recipe", type=Path)
+    m5.add_argument("--trace", action="store_true")
+    m5.add_argument(
+        "--disable",
+        nargs="*",
+        choices=["rheology", "bubbles", "spatial", "proteins"],
+        default=[],
+    )
     sub.add_parser("materials-v4")
     m4 = sub.add_parser("simulate-v4")
     m4.add_argument("recipe", type=Path)
@@ -124,6 +136,38 @@ def main():
         benchmark_v3.benchmark(args.out)
     elif args.command == "benchmark-v04":
         benchmark_v4.benchmark(args.out)
+    elif args.command == "benchmark-v05":
+        from .benchmark_v5 import run
+
+        run(args.out)
+    elif args.command == "materials-v5":
+        from dataclasses import asdict
+
+        from .formulations_v5 import CATALOG_V5
+
+        print(json.dumps({k: asdict(v) for k, v in CATALOG_V5.items()}, indent=2))
+    elif args.command == "simulate-v5":
+        from dataclasses import replace
+
+        from .formulations_v5 import CATALOG_V5
+        from .physics_v5 import ALL, simulate_v5
+        from .thermal_v4 import Boundary
+
+        recipe = json.loads(args.recipe.read_text())
+        if set(recipe) - {"grams", "process", "boundary", "flip_s", "whip_s"}:
+            parser.error("Unknown v5 recipe fields")
+        s = simulate_v5(
+            recipe["grams"],
+            mechanics.Process(**recipe.get("process", {})),
+            boundary=Boundary(**recipe.get("boundary", {})),
+            modules=replace(ALL, **{k: False for k in args.disable}),
+            catalog=CATALOG_V5,
+            flip_s=recipe.get("flip_s"),
+            whip_s=recipe.get("whip_s", 0.0),
+        )
+        if not args.trace:
+            s.pop("trace")
+        print(json.dumps(s, indent=2, allow_nan=False))
     elif args.command == "materials-v4":
         from dataclasses import asdict
 

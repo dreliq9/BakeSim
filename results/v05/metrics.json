@@ -1,0 +1,1175 @@
+{
+  "influence": {
+    "control_relative": {
+      "case_wins": 2,
+      "cases": 13,
+      "leave_one_gain_range_pct": [
+        -788.2367820686079,
+        -628.2682570868988
+      ],
+      "per_case_gain_fraction": {
+        "cricket:AP10": -0.0037196698096910036,
+        "cricket:AP20": -0.008883784113359793,
+        "cricket:AP30": -0.014811484762717653,
+        "maize:C": -2.135714732341121,
+        "maize:EWP": -1.6218764487091546,
+        "maize:SPI": -2.1034600218521327,
+        "maize:WPI": -2.004645629504392,
+        "maize:Wheat-EWP": -1.5840283673578115,
+        "rice:C": 0.00248757189593439,
+        "rice:EWP": 0.013869860497039893,
+        "rice:PPI": -0.023420807821135828,
+        "rice:SPI": -0.02480568366714385,
+        "rice:VWG": -0.03812934190032724
+      }
+    },
+    "heldout_readout": {
+      "case_wins": 3,
+      "cases": 13,
+      "leave_one_gain_range_pct": [
+        -1.9388501407406,
+        3.084614156451526
+      ],
+      "per_case_gain_fraction": {
+        "cricket:AP10": -0.005693342888819439,
+        "cricket:AP20": -0.006496684387524154,
+        "cricket:AP30": -0.01922157777151612,
+        "maize:C": -0.017553338776257213,
+        "maize:EWP": 0.04907239243009018,
+        "maize:SPI": -0.03162829573620292,
+        "maize:WPI": -0.011294471805756379,
+        "maize:Wheat-EWP": 0.1071025604826443,
+        "rice:C": -0.0005705025905425598,
+        "rice:EWP": -0.0008573305199124359,
+        "rice:PPI": -0.00013115824071921467,
+        "rice:SPI": -0.0030051229732699775,
+        "rice:VWG": 0.008226829516691347
+      }
+    },
+    "raw": {
+      "case_wins": 6,
+      "cases": 16,
+      "leave_one_gain_range_pct": [
+        12.387358156770622,
+        15.997786887964626
+      ],
+      "per_case_gain_fraction": {
+        "cricket:AP10": 0.903488255754459,
+        "cricket:AP20": 0.9297577249785928,
+        "cricket:AP30": 0.6696601087679996,
+        "cricket:CP": 0.8831036847335145,
+        "maize:C": -0.19677152443356138,
+        "maize:EWP": 0.039473585825664737,
+        "maize:QPM": -0.11875283905450362,
+        "maize:SPI": -0.1734810566219006,
+        "maize:WPI": -0.0902221913968888,
+        "maize:Wheat-EWP": 0.050732262551042795,
+        "rice:C": -0.40245901013166885,
+        "rice:EWP": -0.18003142488840895,
+        "rice:No-Protein": -0.38912624064449475,
+        "rice:PPI": -0.5179007300316141,
+        "rice:SPI": -0.5392303369194937,
+        "rice:VWG": -0.5282620298738199
+      }
+    }
+  },
+  "ledger": {
+    "cricket:AP10": {
+      "minus_bubbles": {
+        "heat_residual_J": -1.546140993013978e-11,
+        "height_mm": 10.152608414826496,
+        "temperature_C": 83.87230437313326
+      },
+      "minus_proteins": {
+        "heat_residual_J": 1.1823431123048067e-11,
+        "height_mm": 14.003805726497015,
+        "temperature_C": 82.56706251627068
+      },
+      "minus_rheology": {
+        "heat_residual_J": -2.546585164964199e-11,
+        "height_mm": 2.8570359237721132,
+        "temperature_C": 96.95101959247377
+      },
+      "minus_spatial": {
+        "heat_residual_J": -1.8947866919916123e-07,
+        "height_mm": 12.968998309216733,
+        "temperature_C": 81.9560110094244
+      },
+      "v4": {
+        "heat_residual_J": 2.1682481019524857e-06,
+        "height_mm": 3.7705871341456496,
+        "temperature_C": 99.9999999994543
+      },
+      "v5": {
+        "heat_residual_J": 6.366462912410498e-12,
+        "height_mm": 13.937584300366256,
+        "temperature_C": 82.59109348597907
+      }
+    },
+    "cricket:AP20": {
+      "minus_bubbles": {
+        "heat_residual_J": 1.0913936421275139e-11,
+        "height_mm": 9.71132355804477,
+        "temperature_C": 84.46015867426497
+      },
+      "minus_proteins": {
+        "heat_residual_J": -9.094947017729282e-13,
+        "height_mm": 13.524105925601589,
+        "temperature_C": 83.12256388626676
+      },
+      "minus_rheology": {
+        "heat_residual_J": 1.1823431123048067e-11,
+        "height_mm": 2.5627455737395426,
+        "temperature_C": 97.20985895734682
+      },
+      "minus_spatial": {
+        "heat_residual_J": 1.091757440008223e-07,
+        "height_mm": 12.267522243730658,
+        "temperature_C": 83.36047559878352
+      },
+      "v4": {
+        "heat_residual_J": 2.723563738982193e-06,
+        "height_mm": 3.754562813550772,
+        "temperature_C": 99.9999999994543
+      },
+      "v5": {
+        "heat_residual_J": 1.546140993013978e-11,
+        "height_mm": 13.435459145244808,
+        "temperature_C": 83.15811235870116
+      }
+    },
+    "cricket:AP30": {
+      "minus_bubbles": {
+        "heat_residual_J": 1.8189894035458565e-12,
+        "height_mm": 9.431160001821999,
+        "temperature_C": 84.82011019921035
+      },
+      "minus_proteins": {
+        "heat_residual_J": 9.094947017729282e-12,
+        "height_mm": 13.2320053781614,
+        "temperature_C": 83.41239171822633
+      },
+      "minus_rheology": {
+        "heat_residual_J": -2.000888343900442e-11,
+        "height_mm": 2.3634988095366825,
+        "temperature_C": 97.41833106478228
+      },
+      "minus_spatial": {
+        "heat_residual_J": -9.007781045511365e-07,
+        "height_mm": 11.778154012956257,
+        "temperature_C": 84.26905675678427
+      },
+      "v4": {
+        "heat_residual_J": 3.0161272661644034e-06,
+        "height_mm": 3.745249697991254,
+        "temperature_C": 99.9999999994543
+      },
+      "v5": {
+        "heat_residual_J": -2.8194335754960775e-11,
+        "height_mm": 13.12610771344458,
+        "temperature_C": 83.45805563598206
+      }
+    },
+    "cricket:CP": {
+      "minus_bubbles": {
+        "heat_residual_J": 2.546585164964199e-11,
+        "height_mm": 10.72480851232873,
+        "temperature_C": 83.10277861794361
+      },
+      "minus_proteins": {
+        "heat_residual_J": 3.637978807091713e-11,
+        "height_mm": 14.657832381714911,
+        "temperature_C": 81.81839645629803
+      },
+      "minus_rheology": {
+        "heat_residual_J": 2.637534635141492e-11,
+        "height_mm": 3.234176691593297,
+        "temperature_C": 96.66979131470241
+      },
+      "minus_spatial": {
+        "heat_residual_J": -1.4126544556347653e-06,
+        "height_mm": 13.808886614557052,
+        "temperature_C": 80.26441808742675
+      },
+      "v4": {
+        "heat_residual_J": 2.436311660858337e-06,
+        "height_mm": 3.7916721003510805,
+        "temperature_C": 99.9999999994543
+      },
+      "v5": {
+        "heat_residual_J": 0.0,
+        "height_mm": 14.616630573461686,
+        "temperature_C": 81.83172569161626
+      }
+    },
+    "maize:C": {
+      "minus_bubbles": {
+        "heat_residual_J": -1.0459189070388675e-11,
+        "height_mm": 18.325367912520374,
+        "temperature_C": 76.50431844327184
+      },
+      "minus_proteins": {
+        "heat_residual_J": 1.4551915228366852e-11,
+        "height_mm": 52.023963173555366,
+        "temperature_C": 73.64496236053067
+      },
+      "minus_rheology": {
+        "heat_residual_J": -2.0463630789890885e-11,
+        "height_mm": 11.727120603178903,
+        "temperature_C": 76.7455543800743
+      },
+      "minus_spatial": {
+        "heat_residual_J": -1.279054231417831e-06,
+        "height_mm": 36.18814269411786,
+        "temperature_C": 59.60352779020468
+      },
+      "v4": {
+        "heat_residual_J": 5.957645043963566e-07,
+        "height_mm": 17.560549595626956,
+        "temperature_C": 62.6050029457474
+      },
+      "v5": {
+        "heat_residual_J": 5.9117155615240335e-12,
+        "height_mm": 51.784725216909266,
+        "temperature_C": 73.66359198766
+      }
+    },
+    "maize:EWP": {
+      "minus_bubbles": {
+        "heat_residual_J": 3.637978807091713e-12,
+        "height_mm": 17.958473085287995,
+        "temperature_C": 76.4772817622993
+      },
+      "minus_proteins": {
+        "heat_residual_J": 4.547473508864641e-12,
+        "height_mm": 55.3505183413679,
+        "temperature_C": 73.01375920313286
+      },
+      "minus_rheology": {
+        "heat_residual_J": 4.092726157978177e-12,
+        "height_mm": 11.803320589326201,
+        "temperature_C": 76.36783470675286
+      },
+      "minus_spatial": {
+        "heat_residual_J": -2.002170731429942e-07,
+        "height_mm": 48.74744327091803,
+        "temperature_C": 56.65861068318918
+      },
+      "v4": {
+        "heat_residual_J": -4.122862264921423e-07,
+        "height_mm": 17.75964341735086,
+        "temperature_C": 62.43248221962858
+      },
+      "v5": {
+        "heat_residual_J": -4.547473508864641e-13,
+        "height_mm": 54.525000465270125,
+        "temperature_C": 73.06627793732761
+      }
+    },
+    "maize:QPM": {
+      "minus_bubbles": {
+        "heat_residual_J": -3.637978807091713e-12,
+        "height_mm": 18.121656586226432,
+        "temperature_C": 76.14342232267123
+      },
+      "minus_proteins": {
+        "heat_residual_J": -4.092726157978177e-12,
+        "height_mm": 11.782051138412614,
+        "temperature_C": 76.43925371643877
+      },
+      "minus_rheology": {
+        "heat_residual_J": -1.7280399333685637e-11,
+        "height_mm": 11.78172903532516,
+        "temperature_C": 76.4587484350644
+      },
+      "minus_spatial": {
+        "heat_residual_J": -2.1029336494393647e-08,
+        "height_mm": 11.719997679722253,
+        "temperature_C": 65.6051551204655
+      },
+      "v4": {
+        "heat_residual_J": -4.1081011659116484e-07,
+        "height_mm": 17.15441024240187,
+        "temperature_C": 62.6023157599775
+      },
+      "v5": {
+        "heat_residual_J": -5.002220859751105e-12,
+        "height_mm": 11.782044688171624,
+        "temperature_C": 76.43956135953947
+      }
+    },
+    "maize:SPI": {
+      "minus_bubbles": {
+        "heat_residual_J": 4.547473508864641e-12,
+        "height_mm": 18.195234820561808,
+        "temperature_C": 76.77293770450751
+      },
+      "minus_proteins": {
+        "heat_residual_J": 3.637978807091713e-12,
+        "height_mm": 53.75350946387206,
+        "temperature_C": 73.55663020379575
+      },
+      "minus_rheology": {
+        "heat_residual_J": 1.1368683772161603e-11,
+        "height_mm": 11.737627989611804,
+        "temperature_C": 77.00093988524797
+      },
+      "minus_spatial": {
+        "heat_residual_J": -1.3094086170895025e-07,
+        "height_mm": 43.94190750820331,
+        "temperature_C": 58.33995260527445
+      },
+      "v4": {
+        "heat_residual_J": -1.432129465683829e-06,
+        "height_mm": 17.690505979250464,
+        "temperature_C": 63.06254681749124
+      },
+      "v5": {
+        "heat_residual_J": -5.4569682106375694e-12,
+        "height_mm": 53.40682165037709,
+        "temperature_C": 73.58176472622868
+      }
+    },
+    "maize:WPI": {
+      "minus_bubbles": {
+        "heat_residual_J": 2.7284841053187847e-12,
+        "height_mm": 17.922991994157638,
+        "temperature_C": 76.50072521479467
+      },
+      "minus_proteins": {
+        "heat_residual_J": -1.4097167877480388e-11,
+        "height_mm": 54.94506575905946,
+        "temperature_C": 73.09161907945439
+      },
+      "minus_rheology": {
+        "heat_residual_J": -5.4569682106375694e-12,
+        "height_mm": 11.736912718299536,
+        "temperature_C": 76.42095248170497
+      },
+      "minus_spatial": {
+        "heat_residual_J": -5.8008481573779136e-08,
+        "height_mm": 47.92620787448531,
+        "temperature_C": 56.86318819225562
+      },
+      "v4": {
+        "heat_residual_J": 5.387219061958604e-07,
+        "height_mm": 17.49636153296293,
+        "temperature_C": 62.53624631626735
+      },
+      "v5": {
+        "heat_residual_J": -6.366462912410498e-12,
+        "height_mm": 54.38717607890313,
+        "temperature_C": 73.12847309567658
+      }
+    },
+    "maize:Wheat-EWP": {
+      "minus_bubbles": {
+        "heat_residual_J": 4.092726157978177e-12,
+        "height_mm": 18.05671513964508,
+        "temperature_C": 74.91638380491067
+      },
+      "minus_proteins": {
+        "heat_residual_J": 0.0,
+        "height_mm": 57.824947517329015,
+        "temperature_C": 71.48528424900536
+      },
+      "minus_rheology": {
+        "heat_residual_J": 1.1823431123048067e-11,
+        "height_mm": 11.78747190705722,
+        "temperature_C": 74.75460713881125
+      },
+      "minus_spatial": {
+        "heat_residual_J": 1.368116954836296e-06,
+        "height_mm": 53.35521845853425,
+        "temperature_C": 53.99021019238717
+      },
+      "v4": {
+        "heat_residual_J": 6.786335688957479e-07,
+        "height_mm": 16.84135996917335,
+        "temperature_C": 60.760975827906805
+      },
+      "v5": {
+        "heat_residual_J": -1.1823431123048067e-11,
+        "height_mm": 57.09386844448461,
+        "temperature_C": 71.52036424136753
+      }
+    },
+    "rice:C": {
+      "minus_bubbles": {
+        "heat_residual_J": -8.185452315956354e-12,
+        "height_mm": 25.023821042779705,
+        "temperature_C": 64.49231027889803
+      },
+      "minus_proteins": {
+        "heat_residual_J": 7.275957614183426e-12,
+        "height_mm": 80.81302610326755,
+        "temperature_C": 59.91396068573037
+      },
+      "minus_rheology": {
+        "heat_residual_J": -2.8194335754960775e-11,
+        "height_mm": 17.623846041949975,
+        "temperature_C": 65.78089114355333
+      },
+      "minus_spatial": {
+        "heat_residual_J": -1.4309262041933835e-07,
+        "height_mm": 59.51222627799359,
+        "temperature_C": 49.122104439629766
+      },
+      "v4": {
+        "heat_residual_J": -2.2640369934379123e-06,
+        "height_mm": 25.208667813682624,
+        "temperature_C": 53.18160858387273
+      },
+      "v5": {
+        "heat_residual_J": 2.546585164964199e-11,
+        "height_mm": 80.65851397975077,
+        "temperature_C": 59.919881863952696
+      }
+    },
+    "rice:EWP": {
+      "minus_bubbles": {
+        "heat_residual_J": -1.9099388737231493e-11,
+        "height_mm": 24.6987079824417,
+        "temperature_C": 64.42151676876763
+      },
+      "minus_proteins": {
+        "heat_residual_J": -2.7284841053187847e-12,
+        "height_mm": 82.913066123447,
+        "temperature_C": 59.55178860682845
+      },
+      "minus_rheology": {
+        "heat_residual_J": -1.9099388737231493e-11,
+        "height_mm": 21.04767794133441,
+        "temperature_C": 63.60631645438109
+      },
+      "minus_spatial": {
+        "heat_residual_J": 6.181039680086542e-07,
+        "height_mm": 74.56048211847009,
+        "temperature_C": 46.81849677090213
+      },
+      "v4": {
+        "heat_residual_J": 5.984475137665868e-08,
+        "height_mm": 25.8754336638474,
+        "temperature_C": 52.87769770457089
+      },
+      "v5": {
+        "heat_residual_J": 2.000888343900442e-11,
+        "height_mm": 82.35709730532672,
+        "temperature_C": 59.56691269003334
+      }
+    },
+    "rice:No-Protein": {
+      "minus_bubbles": {
+        "heat_residual_J": 2.8194335754960775e-11,
+        "height_mm": 24.72089274792161,
+        "temperature_C": 64.26668129810609
+      },
+      "minus_proteins": {
+        "heat_residual_J": 0.0,
+        "height_mm": 75.34357042181601,
+        "temperature_C": 60.41058770644996
+      },
+      "minus_rheology": {
+        "heat_residual_J": -9.094947017729282e-13,
+        "height_mm": 17.713915507170444,
+        "temperature_C": 65.89043672618762
+      },
+      "minus_spatial": {
+        "heat_residual_J": -2.495653461664915e-09,
+        "height_mm": 17.720072186005652,
+        "temperature_C": 56.76923784612882
+      },
+      "v4": {
+        "heat_residual_J": 2.994447640958242e-07,
+        "height_mm": 24.536482830632423,
+        "temperature_C": 53.261515544545546
+      },
+      "v5": {
+        "heat_residual_J": -4.547473508864641e-12,
+        "height_mm": 75.31538193136939,
+        "temperature_C": 60.41326896788846
+      }
+    },
+    "rice:PPI": {
+      "minus_bubbles": {
+        "heat_residual_J": -1.2732925824820995e-11,
+        "height_mm": 24.9307351156603,
+        "temperature_C": 64.7817614728642
+      },
+      "minus_proteins": {
+        "heat_residual_J": 2.000888343900442e-11,
+        "height_mm": 82.09966023076873,
+        "temperature_C": 60.012809426002796
+      },
+      "minus_rheology": {
+        "heat_residual_J": -8.185452315956354e-12,
+        "height_mm": 17.63552900837973,
+        "temperature_C": 65.76734628836279
+      },
+      "minus_spatial": {
+        "heat_residual_J": -1.1470160643511917e-06,
+        "height_mm": 70.03578311606375,
+        "temperature_C": 48.05222457925993
+      },
+      "v4": {
+        "heat_residual_J": -8.831548257148825e-07,
+        "height_mm": 25.58447970890652,
+        "temperature_C": 53.56771555652813
+      },
+      "v5": {
+        "heat_residual_J": 8.185452315956354e-12,
+        "height_mm": 81.92247886913853,
+        "temperature_C": 60.0189408279939
+      }
+    },
+    "rice:SPI": {
+      "minus_bubbles": {
+        "heat_residual_J": 1.7280399333685637e-11,
+        "height_mm": 24.906302012729235,
+        "temperature_C": 64.69271991587219
+      },
+      "minus_proteins": {
+        "heat_residual_J": -9.094947017729282e-12,
+        "height_mm": 81.93854004304603,
+        "temperature_C": 59.94880093516679
+      },
+      "minus_rheology": {
+        "heat_residual_J": -6.366462912410498e-12,
+        "height_mm": 17.650992337829784,
+        "temperature_C": 65.69375478128133
+      },
+      "minus_spatial": {
+        "heat_residual_J": 1.7747115634847432e-06,
+        "height_mm": 69.0885437278997,
+        "temperature_C": 48.12923745212174
+      },
+      "v4": {
+        "heat_residual_J": -5.771280484623276e-07,
+        "height_mm": 25.488095437032914,
+        "temperature_C": 53.52587387624226
+      },
+      "v5": {
+        "heat_residual_J": 1.546140993013978e-11,
+        "height_mm": 81.74698016574786,
+        "temperature_C": 59.955244662520876
+      }
+    },
+    "rice:VWG": {
+      "minus_bubbles": {
+        "heat_residual_J": -2.1827872842550278e-11,
+        "height_mm": 25.75527841411511,
+        "temperature_C": 64.33913585892984
+      },
+      "minus_proteins": {
+        "heat_residual_J": 4.547473508864641e-12,
+        "height_mm": 84.84962603621389,
+        "temperature_C": 59.62143107446642
+      },
+      "minus_rheology": {
+        "heat_residual_J": -5.4569682106375694e-12,
+        "height_mm": 17.641336112354292,
+        "temperature_C": 66.01306345520162
+      },
+      "minus_spatial": {
+        "heat_residual_J": 2.4858231881808024e-06,
+        "height_mm": 79.2180985362526,
+        "temperature_C": 46.63286444319965
+      },
+      "v4": {
+        "heat_residual_J": 2.298480467288755e-06,
+        "height_mm": 25.932011808567633,
+        "temperature_C": 53.136216628445254
+      },
+      "v5": {
+        "heat_residual_J": -1.2732925824820995e-11,
+        "height_mm": 84.80324242214829,
+        "temperature_C": 59.62200122910091
+      }
+    }
+  },
+  "metrics": {
+    "control_relative": {
+      "control_only": {
+        "predictions": 50,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 8.873725978692706,
+            "predictions": 15
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 15.099743049907815,
+            "predictions": 15
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 4.5605680588767665,
+            "predictions": 20
+          }
+        },
+        "study_balanced_mape_pct": 9.511345695825762
+      },
+      "minus_bubbles": {
+        "predictions": 50,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 8.577686417409032,
+            "predictions": 15
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 15.07130917576664,
+            "predictions": 15
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 5.79010056073198,
+            "predictions": 20
+          }
+        },
+        "study_balanced_mape_pct": 9.81303205130255
+      },
+      "minus_proteins": {
+        "predictions": 50,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 8.273006910363243,
+            "predictions": 15
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 205.5859250766133,
+            "predictions": 15
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 7.930394695384655,
+            "predictions": 20
+          }
+        },
+        "study_balanced_mape_pct": 73.92977556078706
+      },
+      "minus_rheology": {
+        "predictions": 50,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 11.3635036594805,
+            "predictions": 15
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 14.50459401033404,
+            "predictions": 15
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 4.367319149096021,
+            "predictions": 20
+          }
+        },
+        "study_balanced_mape_pct": 10.078472272970187
+      },
+      "minus_spatial": {
+        "predictions": 50,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 8.835117767937712,
+            "predictions": 15
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 163.1931795526294,
+            "predictions": 15
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 148.62898978881017,
+            "predictions": 20
+          }
+        },
+        "study_balanced_mape_pct": 106.88576236979243
+      },
+      "v4": {
+        "predictions": 50,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 7.42249904060359,
+            "predictions": 15
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 13.979476493642887,
+            "predictions": 15
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 6.526592993253493,
+            "predictions": 20
+          }
+        },
+        "study_balanced_mape_pct": 9.30952284249999
+      },
+      "v5": {
+        "predictions": 50,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 8.336330330129204,
+            "predictions": 15
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 202.97398048893518,
+            "predictions": 15
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 7.926561013166145,
+            "predictions": 20
+          }
+        },
+        "study_balanced_mape_pct": 73.07895727741018
+      }
+    },
+    "heldout_readout": {
+      "mean": {
+        "predictions": 99,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 11.32765468386268,
+            "predictions": 24
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 21.530954723334293,
+            "predictions": 30
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 37.57004880987755,
+            "predictions": 45
+          }
+        },
+        "study_balanced_mape_pct": 23.476219405691506
+      },
+      "minus_bubbles": {
+        "predictions": 99,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 8.286019044421964,
+            "predictions": 24
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 14.78320196687178,
+            "predictions": 30
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 42.25543071909995,
+            "predictions": 45
+          }
+        },
+        "study_balanced_mape_pct": 21.774883910131233
+      },
+      "minus_proteins": {
+        "predictions": 99,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 9.04562487192722,
+            "predictions": 24
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 20.06807452046174,
+            "predictions": 30
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 41.73216205137818,
+            "predictions": 45
+          }
+        },
+        "study_balanced_mape_pct": 23.615287147922384
+      },
+      "minus_rheology": {
+        "predictions": 99,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 8.47192923840981,
+            "predictions": 24
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 23.44127776895002,
+            "predictions": 30
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 42.293085790943366,
+            "predictions": 45
+          }
+        },
+        "study_balanced_mape_pct": 24.73543093276773
+      },
+      "minus_spatial": {
+        "predictions": 99,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 9.710740749771524,
+            "predictions": 24
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 15.299003081623773,
+            "predictions": 30
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 41.732068340485036,
+            "predictions": 45
+          }
+        },
+        "study_balanced_mape_pct": 22.24727072396011
+      },
+      "recipe_assay_ridge": {
+        "predictions": 99,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 7.813688429882809,
+            "predictions": 24
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 15.376991448895888,
+            "predictions": 30
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 75.30679768614857,
+            "predictions": 45
+          }
+        },
+        "study_balanced_mape_pct": 32.83249252164242
+      },
+      "v4": {
+        "predictions": 99,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 8.428664264220227,
+            "predictions": 24
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 18.81797822292742,
+            "predictions": 30
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 41.53040191934579,
+            "predictions": 45
+          }
+        },
+        "study_balanced_mape_pct": 22.925681468831147
+      },
+      "v5": {
+        "predictions": 99,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 9.475717765815551,
+            "predictions": 24
+          },
+          "maize": {
+            "cases": 5,
+            "mape_pct": 16.90400129103706,
+            "predictions": 30
+          },
+          "rice": {
+            "cases": 5,
+            "mape_pct": 41.45714761550085,
+            "predictions": 45
+          }
+        },
+        "study_balanced_mape_pct": 22.612288890784487
+      }
+    },
+    "pore_proxy_raw": {
+      "minus_bubbles": {
+        "predictions": 4,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 530.9255189381137,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 530.9255189381137
+      },
+      "minus_proteins": {
+        "predictions": 4,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 824.9237997823634,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 824.9237997823634
+      },
+      "minus_rheology": {
+        "predictions": 4,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 439.5494903926519,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 439.5494903926519
+      },
+      "minus_spatial": {
+        "predictions": 4,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 801.1682561569456,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 801.1682561569456
+      },
+      "v4": {
+        "predictions": 4,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 637.019191656506,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 637.019191656506
+      },
+      "v5": {
+        "predictions": 4,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 821.7776727616057,
+            "predictions": 4
+          }
+        },
+        "study_balanced_mape_pct": 821.7776727616057
+      }
+    },
+    "pore_proxy_relative": {
+      "minus_bubbles": {
+        "predictions": 3,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 37.00846305333897,
+            "predictions": 3
+          }
+        },
+        "study_balanced_mape_pct": 37.00846305333897
+      },
+      "minus_proteins": {
+        "predictions": 3,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 39.215859944824594,
+            "predictions": 3
+          }
+        },
+        "study_balanced_mape_pct": 39.215859944824594
+      },
+      "minus_rheology": {
+        "predictions": 3,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 5.054146964708464,
+            "predictions": 3
+          }
+        },
+        "study_balanced_mape_pct": 5.054146964708464
+      },
+      "minus_spatial": {
+        "predictions": 3,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 38.54298551321825,
+            "predictions": 3
+          }
+        },
+        "study_balanced_mape_pct": 38.54298551321825
+      },
+      "v4": {
+        "predictions": 3,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 37.87419234608018,
+            "predictions": 3
+          }
+        },
+        "study_balanced_mape_pct": 37.87419234608018
+      },
+      "v5": {
+        "predictions": 3,
+        "studies": {
+          "cricket": {
+            "cases": 3,
+            "mape_pct": 38.91848600497436,
+            "predictions": 3
+          }
+        },
+        "study_balanced_mape_pct": 38.91848600497436
+      }
+    },
+    "raw": {
+      "minus_bubbles": {
+        "predictions": 62,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 51.38487632514177,
+            "predictions": 20
+          },
+          "maize": {
+            "cases": 6,
+            "mape_pct": 56.78389691903353,
+            "predictions": 18
+          },
+          "rice": {
+            "cases": 6,
+            "mape_pct": 39.1673099374765,
+            "predictions": 24
+          }
+        },
+        "study_balanced_mape_pct": 49.112027727217274
+      },
+      "minus_proteins": {
+        "predictions": 62,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 53.51957978803126,
+            "predictions": 20
+          },
+          "maize": {
+            "cases": 6,
+            "mape_pct": 66.5614850695521,
+            "predictions": 18
+          },
+          "rice": {
+            "cases": 6,
+            "mape_pct": 81.9554011121296,
+            "predictions": 24
+          }
+        },
+        "study_balanced_mape_pct": 67.34548865657099
+      },
+      "minus_rheology": {
+        "predictions": 62,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 140.39531791221626,
+            "predictions": 20
+          },
+          "maize": {
+            "cases": 6,
+            "mape_pct": 68.83510873404872,
+            "predictions": 18
+          },
+          "rice": {
+            "cases": 6,
+            "mape_pct": 48.20998544563441,
+            "predictions": 24
+          }
+        },
+        "study_balanced_mape_pct": 85.81347069729979
+      },
+      "minus_spatial": {
+        "predictions": 62,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 52.34780429097145,
+            "predictions": 20
+          },
+          "maize": {
+            "cases": 6,
+            "mape_pct": 51.5584410393156,
+            "predictions": 18
+          },
+          "rice": {
+            "cases": 6,
+            "mape_pct": 64.0002302440617,
+            "predictions": 24
+          }
+        },
+        "study_balanced_mape_pct": 55.96882519144958
+      },
+      "v4": {
+        "predictions": 62,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 138.0351772177443,
+            "predictions": 20
+          },
+          "maize": {
+            "cases": 6,
+            "mape_pct": 57.564321985322444,
+            "predictions": 18
+          },
+          "rice": {
+            "cases": 6,
+            "mape_pct": 39.097305398310404,
+            "predictions": 24
+          }
+        },
+        "study_balanced_mape_pct": 78.23226820045905
+      },
+      "v5": {
+        "predictions": 62,
+        "studies": {
+          "cricket": {
+            "cases": 4,
+            "mape_pct": 53.38493286188015,
+            "predictions": 20
+          },
+          "maize": {
+            "cases": 6,
+            "mape_pct": 65.71468470415823,
+            "predictions": 18
+          },
+          "rice": {
+            "cases": 6,
+            "mape_pct": 81.71413493980208,
+            "predictions": 24
+          }
+        },
+        "study_balanced_mape_pct": 66.93791750194681
+      }
+    }
+  }
+}
