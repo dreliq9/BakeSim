@@ -1,0 +1,4 @@
+{
+  "grams": {"cho_Baekjoong": 175, "sugar": 22.5, "baking_powder": 7.46, "oil": 11, "salt": 2.6, "water": 251.851},
+  "process": {"duration_s": 180, "mixing_s": 20, "pour_ml": 44, "heating_tau_s": 45, "co2_yield_g_per_g": 0.2219}
+}

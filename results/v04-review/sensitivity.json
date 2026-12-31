@@ -1,0 +1,149 @@
+{
+  "warning": "Post hoc; no refit, fixed normalizers, bootstrap ignores fold dependence.",
+  "cho": {
+    "excluded": "cho:Joongmo2008",
+    "cases": [
+      "cho:Baekjoong",
+      "cho:Goso",
+      "cho:Hojoong",
+      "cho:Joa",
+      "cho:Jojoong",
+      "cho:Jokyung",
+      "cho:Joongmo2008",
+      "cho:Joongmo2012",
+      "cho:Jopoom",
+      "cho:Keumkang",
+      "cho:Suan",
+      "cho:Uri",
+      "cho:Younbeak"
+    ],
+    "normalizers": {
+      "cohesiveness": 0.036487819155789004,
+      "diameter_mm": 4.522071709336186,
+      "hardness_N": 0.6042649209366339,
+      "springiness": 0.04912247704950647,
+      "stack_height_mm": 6.294674371545122
+    },
+    "scores": {
+      "mean": {
+        "all": 1.08333334,
+        "without_case": 1.08842358
+      },
+      "recipe_ridge": {
+        "all": 1.16442926,
+        "without_case": 1.00762902
+      },
+      "v3_physics": {
+        "all": 1.34557957,
+        "without_case": 0.9859339
+      },
+      "assay_ridge": {
+        "all": 1.14472333,
+        "without_case": 0.92135453
+      },
+      "v4_measured": {
+        "all": 1.03655214,
+        "without_case": 1.00313538
+      },
+      "v4_thermal": {
+        "all": 1.05611567,
+        "without_case": 1.01278362
+      }
+    },
+    "paired_bootstrap": {
+      "resamples": 10000,
+      "seed": 0,
+      "v4_minus_comparator_95pct": {
+        "mean": [
+          -0.14975957999218212,
+          0.04822060428831067
+        ],
+        "v3_physics": [
+          -0.8097683477106964,
+          0.08297334323224304
+        ],
+        "assay_ridge": [
+          -0.4514895327972379,
+          0.1602456627028506
+        ]
+      }
+    }
+  },
+  "pea": {
+    "excluded": "pea:20",
+    "cases": [
+      "pea:1",
+      "pea:10",
+      "pea:2",
+      "pea:20",
+      "pea:5"
+    ],
+    "normalizers": {
+      "diameter_mm": 3.038157336281317,
+      "hardness_gf": 218.81901197108078,
+      "specific_volume_ml_g": 0.0278567765543683,
+      "stack_height_mm": 1.2483589227461795,
+      "stack_mass_g": 0.9444575162494032
+    },
+    "scores": {
+      "mean": {
+        "all": 1.24113201,
+        "without_case": 1.10543522
+      },
+      "recipe_ridge": {
+        "all": 1.66750777,
+        "without_case": 1.10424367
+      },
+      "v3_physics": {
+        "all": 1.26203126,
+        "without_case": 1.12276013
+      },
+      "assay_ridge": {
+        "all": 1.68159882,
+        "without_case": 1.10647724
+      },
+      "v4_measured": {
+        "all": 1.54709232,
+        "without_case": 1.12590982
+      },
+      "v4_thermal": {
+        "all": 1.63094303,
+        "without_case": 1.13450803
+      }
+    }
+  },
+  "raw_pea_stack_mass_g": {
+    "raw_v3_physics": {
+      "rmse": 12.154834358157505,
+      "bias": 12.13046000800001,
+      "correlation": 0.6210607908395178
+    },
+    "raw_v4_measured": {
+      "rmse": 12.33714297711087,
+      "bias": 12.306004943999994,
+      "correlation": 0.4069079016116856
+    },
+    "raw_v4_thermal": {
+      "rmse": 7.474958874989371,
+      "bias": 7.4130511799999965,
+      "correlation": 0.042089698429333175
+    }
+  },
+  "raw_cho_diameter_mm": {
+    "raw_v3_physics": {
+      "rmse": 63.58148688698285,
+      "bias": 63.40692522384615,
+      "correlation": -0.4727819569648126
+    },
+    "raw_v4_measured": {
+      "rmse": 63.6162018469927,
+      "bias": 63.451284215384625,
+      "correlation": 0.05197726474874055
+    },
+    "raw_v4_thermal": {
+      "rmse": 67.0512612187209,
+      "bias": 66.89742133384615,
+      "correlation": 0.06968048714831565
+    }
+  }
+}

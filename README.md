@@ -21,6 +21,31 @@ python -m unittest discover -s tests -v
 
 The sweep replaces a percentage of the original wheat weight. A 10% swap changes 26.77 g wheat to 24.093 g wheat and 2.677 g whey concentrate. All other weights stay fixed. The engine rescales each formula to the specified pour mass. Protein is reported on the wet batter basis. The flags column warns when a mixture is outside the study. See [a blended recipe](examples/blend.json) and the [model guide](docs/model.md) for inputs and assumptions.
 
+## Experimental development (v0.4)
+
+Published flour-lot assays now inform hydration, gluten development, hot
+starch rheology and cooling stiffness. An optional wet-core enthalpy/
+evaporation model uses composition-dependent food thermal properties.
+
+```sh
+python -m bakesim materials-v4
+python -m bakesim simulate-v4 examples/measured-pancake-v4.json
+python -m bakesim simulate-v4 examples/measured-pancake-v4.json --thermal --trace
+python -m bakesim benchmark-v04 --out results/v04
+```
+
+On the fresh 20-holdout benchmark, v4 shows no reliable advantage. With a
+fitted endpoint readout, its error on 13 Korean cultivars is 23% lower than
+v3's, but that gap depends on a single high-protein cultivar (Joongmo2008);
+on the other 12, v4 is slightly worse than v3. Its 4% edge over simply
+predicting the training mean is within noise. v4 is worse than v3 on US
+cultivar transfer and pea flour substitution. The thermal branch lowers the
+average bias in raw pea mass but does not track differences between blends,
+and it worsens raw spread. Neither solver is validated for absolute pancake
+quality without calibration. See
+[full results](docs/development-v04.md), [protocol](docs/protocol-v04.md)
+and [data sources](docs/data.md).
+
 ## Experimental development (v0.3)
 
 A functional ingredient library, hydration and shear/temperature rheology,
