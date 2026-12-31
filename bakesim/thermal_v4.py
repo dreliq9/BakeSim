@@ -38,6 +38,12 @@ LATENT = 2.257e6  # J/kg at atmospheric boiling point
 
 @dataclass(frozen=True)
 class Boundary:
+    """Heat exchange on both faces of the batter.
+
+    With oven=True both faces see air at air_C through air_W_m2K, and
+    plate_C and contact_W_m2K are unused.
+    """
+
     plate_C: float = 190.0
     air_C: float = 25.0
     contact_W_m2K: float = 100.0
@@ -164,9 +170,10 @@ class HeatState:
         area = area_cm2 * 1e-4
         half = max(0.0005, height_mm / 2000)
         contact = boundary.air_W_m2K if boundary.oven else boundary.contact_W_m2K
+        lower_C = boundary.air_C if boundary.oven else boundary.plate_C
         h = 1 / (1 / contact + half / k)
         upper = 1 / (1 / boundary.air_W_m2K + half / k)
-        q = dt * area * (h * (boundary.plate_C - t) + upper * (boundary.air_C - t))
+        q = dt * area * (h * (lower_C - t) + upper * (boundary.air_C - t))
         old_energy = self.sensible_J
         saturation = vapor_density(t)
         # For a hot oven, ambient humidity means room-temperature inlet

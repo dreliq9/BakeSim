@@ -141,14 +141,28 @@ def main():
             parser.error(
                 "v4 requires grams; process optional; boundary requires --thermal"
             )
-        proc = mechanics.Process(**recipe.get("process", {}))
+        process = recipe.get("process", {})
+        proc = mechanics.Process(**process)
+        thermal = None
+        if args.thermal:
+            given = recipe.get("boundary", {})
+            thermal = Boundary(**given)
+            if thermal.oven and "plate_C" in given and thermal.plate_C != thermal.air_C:
+                parser.error("oven mode heats both faces at air_C; omit plate_C")
         s = mechanics.simulate(
             recipe["grams"],
             proc,
             benchmark_v4.MEASURED,
             catalog=CATALOG_V4,
-            thermal=Boundary(**recipe.get("boundary", {})) if args.thermal else None,
+            thermal=thermal,
         )
+        ignored = [k for k in ("heating_tau_s", "wet_peak_C") if k in process]
+        if thermal is not None and ignored:
+            s["warnings"].append(
+                "Ignored in thermal mode: "
+                + ", ".join(ignored)
+                + "; set heating through boundary instead."
+            )
         if not args.trace:
             s.pop("trace")
         print(json.dumps(s, indent=2, allow_nan=False))

@@ -330,7 +330,9 @@ def profile(grams, options=FULL, catalog=CATALOG):
             rva_peak += x * m.starch * ((m.rva_peak_rvu or 250.0) / 250.0)
             rva_hold += x * m.starch * ((m.rva_hold_rvu or 150.0) / 150.0)
             rva_final += x * m.starch * ((m.rva_final_rvu or 280.0) / 280.0)
-            amylose += x * m.starch * ((m.amylose_pct or 28.0) / 28.0)
+            # Zero amylose is a valid measurement; only None takes the default.
+            amylose_pct = 28.0 if m.amylose_pct is None else m.amylose_pct
+            amylose += x * m.starch * (amylose_pct / 28.0)
         other_protein += max(0.0, x * m.protein - g)
         props = (m.whc, m.peak_C, m.mgc, m.foam, m.foam_stability, m.particle_um)
         defaults = fallback(m, name)

@@ -34,11 +34,15 @@ python -m bakesim simulate-v4 examples/measured-pancake-v4.json --thermal --trac
 python -m bakesim benchmark-v04 --out results/v04
 ```
 
-The fresh 20-holdout benchmark improves Korean cultivar prediction by
-23% relative to v3 with a fitted endpoint readout, but degrades US cultivar
-transfer and pea flour substitution. The thermal branch improves raw pea
-mass prediction while worsening raw spread. Neither solver is validated
-for absolute pancake quality without calibration. See
+On the fresh 20-holdout benchmark, v4 shows no reliable advantage. With a
+fitted endpoint readout, its error on 13 Korean cultivars is 23% lower than
+v3's, but that gap depends on a single high-protein cultivar (Joongmo2008);
+on the other 12, v4 is slightly worse than v3. Its 4% edge over simply
+predicting the training mean is within noise. v4 is worse than v3 on US
+cultivar transfer and pea flour substitution. The thermal branch lowers the
+average bias in raw pea mass but does not track differences between blends,
+and it worsens raw spread. Neither solver is validated for absolute pancake
+quality without calibration. See
 [full results](docs/development-v04.md), [protocol](docs/protocol-v04.md)
 and [data sources](docs/data.md).
 

@@ -42,7 +42,12 @@ preserves old solver paths and adds opt-in measured material properties.
    and gelatinization heat are neglected in this ledger. Energy closure
    is a numerical test of this approximate model, not empirical accuracy.
    The thermal option is separate so it cannot be silently promoted.
-   No thermal parameters tuned to these endpoints.
+   No thermal parameters tuned to these endpoints. In this branch
+   `heating_tau_s` and `wet_peak_C` are unused; the CLI adds a warning
+   when a recipe supplies either. With `oven` set, both faces exchange
+   heat with air at `air_C` using `air_W_m2K`; `plate_C` and
+   `contact_W_m2K` are unused, and the CLI rejects a `plate_C` that
+   differs from `air_C`.
 
 ## Fresh formulations
 
@@ -85,6 +90,49 @@ US transfer n=2 and pea n=5 make these estimates fragile.
 | Springiness (ratio) | 0.070 | 0.048 |
 | Cohesiveness (ratio) | 0.057 | 0.042 |
 
+### Post hoc sensitivity checks
+
+These checks were made after the results were seen. They qualify the
+scores above; they were not used to retune the model, and the frozen
+results in `results/v04` are unchanged. Reproduce with
+`python tools/sensitivity_v4.py`; see
+[the supplemental diagnostics](../results/v04-review/sensitivity.json).
+
+**One cultivar drives the Korean gain.** Joongmo2008 has 15.84% protein;
+no other Korean cultivar exceeds 10.88%. v3's features all follow protein,
+so its readout extrapolates far for this case (predicted diameter 74.3 mm,
+observed 93.7 mm). The table rescores the same predictions without that
+case, keeping the original normalization.
+
+| Arm | All 13 cultivars | Without Joongmo2008 |
+| --- | ---: | ---: |
+| Training mean | 1.083 | 1.088 |
+| Composition ridge | 1.164 | 1.008 |
+| v3 mechanics + ridge | 1.346 | 0.986 |
+| Assays directly + ridge | 1.145 | 0.921 |
+| v4 measured + ridge | 1.037 | 1.003 |
+| v4 measured + thermal + ridge | 1.056 | 1.013 |
+
+**The margin over the mean is within noise.** A paired bootstrap over the
+13 cultivars (10,000 resamples, seed 0, fixed normalization) gives 95%
+intervals for v4 measured minus each comparison: training mean −0.15 to
++0.05, v3 −0.81 to +0.08, direct assay ridge −0.45 to +0.16. All include
+zero. Resampling fixed leave-one-out errors ignores dependence between
+folds, so treat these intervals as rough.
+
+**Pea differences sit at the 20% extrapolation.** Without that case the
+six arms fall between 1.10 and 1.14. The thesis reports no significant
+difference from the control for mass, stack height or specific volume.
+Its control SDs (2.77 g, 0.07 mL/g) exceed the spread across the five
+scored levels (0.94 g, 0.028 mL/g), which is the normalizer used here.
+In the Cho data, Korean hardness spans 1.94 N against a reported least
+significant difference of 1.79 N.
+
+**The pea assay control is not independent.** Its three extra features
+are constant multiples of the substitution level, which composition ridge
+already has. After standardization they only reduce effective shrinkage.
+The arm is kept as specified in the protocol.
+
 ### Raw forward reality check
 
 The original spreading/gas/stiffness machinery is still an approximate
@@ -94,6 +142,10 @@ improvement above comes from the held-out **trained readout**, not from
 an accurate zero-calibration bake prediction. For pea, direct four-pancake
 mass RMSE improves from 12.2 g v3 to 7.5 g thermal and raw specific-volume
 RMSE from 0.037 to 0.032 mL/g; raw diameter worsens from 34.6 mm to 41.4 mm.
+The mass gain is a shift in level: mean bias falls from +12.1 g to +7.4 g,
+while the correlation with observed mass across the five levels drops from
+0.62 to 0.04. Raw Korean diameter from v4 measured correlates 0.05 with
+observations.
 Small study variance makes normalized raw errors especially large.
 Energy ledger closure maximum absolute residual 1.25e-6 J across 21
 formulations; numerical correctness alone does not validate boundary

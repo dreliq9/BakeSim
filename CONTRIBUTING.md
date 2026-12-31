@@ -13,6 +13,12 @@ Fork the repository, make a branch and open a pull request. Include the hypothes
 
 Save the input recipes, code version and predictions before inspecting the new outcomes. Keep all time points and replicates of a formulation together. For prediction without batter testing, exclude all mixed-batter measurements from features. Preserve raw replicate rows and keep missing values blank. Record total poured mass and measurement time for each weight. Use [the collection template](examples/measurements.csv). Do not commit identifying information or third-party papers.
 
+Before scoring a new holdout, push the protocol together with the exact
+model code and coefficients (or their commit hash) to a public branch, so
+that others can confirm what was fixed in advance. Report how much each
+headline result depends on its most influential case, and compare against
+the training mean as well as the previous model.
+
 ## Check a change
 
 ```sh
