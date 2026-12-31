@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import development, starch
+from . import benchmark_v3, development, mechanics, starch
 from .benchmark import benchmark, data
 from .fit import features, identify, transfer
 from .materials import LIBRARY, ROOT, mix, study_mix
@@ -65,6 +65,14 @@ def main():
     b.add_argument("--out", default="results")
     d = sub.add_parser("benchmark-v02")
     d.add_argument("--out", default="results/v02")
+    b3 = sub.add_parser("benchmark-v03")
+    b3.add_argument("--out", default="results/v03")
+    m3 = sub.add_parser("simulate-v3")
+    m3.add_argument("recipe", type=Path)
+    m3.add_argument("--trace", action="store_true")
+    m3.add_argument("--swap", nargs=2, metavar=("FROM", "TO"))
+    m3.add_argument("--percent", type=float, nargs="+")
+    sub.add_parser("materials-v3")
     sub.add_parser("calibrate-v2")
     sv = sub.add_parser("simulate-v2")
     sv.add_argument("recipe", type=Path)
@@ -91,6 +99,43 @@ def main():
         benchmark(args.out)
     elif args.command == "benchmark-v02":
         development.benchmark(args.out)
+    elif args.command == "benchmark-v03":
+        benchmark_v3.benchmark(args.out)
+    elif args.command == "materials-v3":
+        from dataclasses import asdict
+
+        print(
+            json.dumps({k: asdict(v) for k, v in mechanics.CATALOG.items()}, indent=2)
+        )
+    elif args.command == "simulate-v3":
+        recipe = json.loads(args.recipe.read_text())
+        if set(recipe) - {"grams", "process"}:
+            parser.error("v3 requires grams and optional mechanics process")
+        if bool(args.swap) != bool(args.percent):
+            parser.error("Supply both --swap and --percent")
+        proc = mechanics.Process(**recipe.get("process", {}))
+        if args.swap:
+            a, b = args.swap
+            if a == b or a not in recipe["grams"] or b not in mechanics.CATALOG:
+                parser.error("Invalid substitution")
+        results = []
+        for pct in args.percent or [0]:
+            g = recipe["grams"].copy()
+            if args.swap:
+                if not 0 <= pct <= 100:
+                    parser.error("Percent must be 0–100")
+                delta = g[a] * pct / 100
+                g[a] -= delta
+                g[b] = g.get(b, 0) + delta
+            result = mechanics.simulate(g, proc)
+            if not args.trace:
+                result.pop("trace")
+            result["replacement_pct"] = pct
+            result["grams"] = g
+            results.append(result)
+        print(
+            json.dumps(results if args.swap else results[0], indent=2, allow_nan=False)
+        )
     elif args.command == "calibrate-v2":
         print(json.dumps(development.calibrate(), indent=2))
     elif args.command == "simulate-v2":
