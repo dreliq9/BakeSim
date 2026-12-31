@@ -14,7 +14,7 @@ retain unfavorable arms.
   hardness, springiness and cohesiveness. The printed specific volume
   (near 100 mL/g) is dimensionally implausible; archive but do not score.
   Published source does not tabulate numerical Bostwick readings.
-* Paladugula thesis (2019), Chapter 2, Table 2.1 and Figs. 2.1–2.5:
+* Paladugula thesis (2020), Chapter 2, Table 2.1 and Figs. 2.1–2.5:
   untreated pea flour blends 1/2/5/10/20%, with control always training.
   Endpoint means digitized from vector bar heights, rounded according to
   chart resolution. Water was adjusted by authors to match batter viscosity;

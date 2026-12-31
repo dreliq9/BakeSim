@@ -1,0 +1,1619 @@
+{
+  "scores": [
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "cohesiveness",
+      "method": "assay_ridge",
+      "n": 13,
+      "rmse": 0.04985756,
+      "mae": 0.03476382,
+      "bias": -0.00738341,
+      "normalized_rmse": 1.36641648
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "cohesiveness",
+      "method": "mean",
+      "n": 13,
+      "rmse": 0.03952847,
+      "mae": 0.03320513,
+      "bias": 0.0,
+      "normalized_rmse": 1.08333333
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "cohesiveness",
+      "method": "recipe_ridge",
+      "n": 13,
+      "rmse": 0.04742646,
+      "mae": 0.03822217,
+      "bias": -0.00811224,
+      "normalized_rmse": 1.2997888
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "cohesiveness",
+      "method": "v3_physics",
+      "n": 13,
+      "rmse": 0.05652121,
+      "mae": 0.04073167,
+      "bias": -0.01103975,
+      "normalized_rmse": 1.54904331
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "cohesiveness",
+      "method": "v4_measured",
+      "n": 13,
+      "rmse": 0.04155799,
+      "mae": 0.03364672,
+      "bias": -0.00524048,
+      "normalized_rmse": 1.13895522
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "cohesiveness",
+      "method": "v4_thermal",
+      "n": 13,
+      "rmse": 0.04305504,
+      "mae": 0.0346016,
+      "bias": -0.00628303,
+      "normalized_rmse": 1.17998392
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "diameter_mm",
+      "method": "assay_ridge",
+      "n": 13,
+      "rmse": 5.54537412,
+      "mae": 3.5955395,
+      "bias": -0.94009114,
+      "normalized_rmse": 1.22629062
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "diameter_mm",
+      "method": "mean",
+      "n": 13,
+      "rmse": 4.89891102,
+      "mae": 3.54384615,
+      "bias": 0.0,
+      "normalized_rmse": 1.08333333
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "diameter_mm",
+      "method": "raw_v3_physics",
+      "n": 13,
+      "rmse": 63.58148689,
+      "mae": 63.40692522,
+      "bias": 63.40692522,
+      "normalized_rmse": 14.06025622
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "diameter_mm",
+      "method": "raw_v4_measured",
+      "n": 13,
+      "rmse": 63.61620185,
+      "mae": 63.45128422,
+      "bias": 63.45128422,
+      "normalized_rmse": 14.067933
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "diameter_mm",
+      "method": "raw_v4_thermal",
+      "n": 13,
+      "rmse": 67.05126122,
+      "mae": 66.89742133,
+      "bias": 66.89742133,
+      "normalized_rmse": 14.82755372
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "diameter_mm",
+      "method": "recipe_ridge",
+      "n": 13,
+      "rmse": 5.66713777,
+      "mae": 4.04468512,
+      "bias": -0.96050895,
+      "normalized_rmse": 1.25321714
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "diameter_mm",
+      "method": "v3_physics",
+      "n": 13,
+      "rmse": 6.87703445,
+      "mae": 4.52571076,
+      "bias": -1.35556536,
+      "normalized_rmse": 1.52077076
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "diameter_mm",
+      "method": "v4_measured",
+      "n": 13,
+      "rmse": 4.71698343,
+      "mae": 3.3538515,
+      "bias": -0.60744058,
+      "normalized_rmse": 1.04310231
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "diameter_mm",
+      "method": "v4_thermal",
+      "n": 13,
+      "rmse": 4.79747611,
+      "mae": 3.40265522,
+      "bias": -0.60955602,
+      "normalized_rmse": 1.06090226
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "hardness_N",
+      "method": "assay_ridge",
+      "n": 13,
+      "rmse": 0.6341839,
+      "mae": 0.53356823,
+      "bias": 0.04947344,
+      "normalized_rmse": 1.04951301
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "hardness_N",
+      "method": "mean",
+      "n": 13,
+      "rmse": 0.65462033,
+      "mae": 0.56461538,
+      "bias": 0.0,
+      "normalized_rmse": 1.08333333
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "hardness_N",
+      "method": "recipe_ridge",
+      "n": 13,
+      "rmse": 0.65869216,
+      "mae": 0.56781756,
+      "bias": 0.01115958,
+      "normalized_rmse": 1.09007181
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "hardness_N",
+      "method": "v3_physics",
+      "n": 13,
+      "rmse": 0.66367672,
+      "mae": 0.57913081,
+      "bias": 0.01491353,
+      "normalized_rmse": 1.09832079
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "hardness_N",
+      "method": "v4_measured",
+      "n": 13,
+      "rmse": 0.69111759,
+      "mae": 0.60261851,
+      "bias": 0.0384484,
+      "normalized_rmse": 1.14373276
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "hardness_N",
+      "method": "v4_thermal",
+      "n": 13,
+      "rmse": 0.69298886,
+      "mae": 0.59927281,
+      "bias": 0.03833753,
+      "normalized_rmse": 1.14682954
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "springiness",
+      "method": "assay_ridge",
+      "n": 13,
+      "rmse": 0.05803988,
+      "mae": 0.0459401,
+      "bias": -0.00759127,
+      "normalized_rmse": 1.18153411
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "springiness",
+      "method": "mean",
+      "n": 13,
+      "rmse": 0.05321602,
+      "mae": 0.04205128,
+      "bias": -0.0,
+      "normalized_rmse": 1.08333333
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "springiness",
+      "method": "recipe_ridge",
+      "n": 13,
+      "rmse": 0.0589277,
+      "mae": 0.04561764,
+      "bias": -0.01028058,
+      "normalized_rmse": 1.19960777
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "springiness",
+      "method": "v3_physics",
+      "n": 13,
+      "rmse": 0.07040848,
+      "mae": 0.04876538,
+      "bias": -0.01390043,
+      "normalized_rmse": 1.43332509
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "springiness",
+      "method": "v4_measured",
+      "n": 13,
+      "rmse": 0.04755575,
+      "mae": 0.03893092,
+      "bias": -0.004829,
+      "normalized_rmse": 0.96810572
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "springiness",
+      "method": "v4_thermal",
+      "n": 13,
+      "rmse": 0.04885718,
+      "mae": 0.03985332,
+      "bias": -0.00618754,
+      "normalized_rmse": 0.99459919
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "stack_height_mm",
+      "method": "assay_ridge",
+      "n": 13,
+      "rmse": 5.66434108,
+      "mae": 4.04595118,
+      "bias": 1.04937891,
+      "normalized_rmse": 0.89986245
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "stack_height_mm",
+      "method": "mean",
+      "n": 13,
+      "rmse": 6.81923057,
+      "mae": 5.31141026,
+      "bias": 0.0,
+      "normalized_rmse": 1.08333333
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "stack_height_mm",
+      "method": "raw_v3_physics",
+      "n": 13,
+      "rmse": 27.0115132,
+      "mae": 26.21041076,
+      "bias": -26.21041076,
+      "normalized_rmse": 4.29116927
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "stack_height_mm",
+      "method": "raw_v4_measured",
+      "n": 13,
+      "rmse": 27.0486747,
+      "mae": 26.28782608,
+      "bias": -26.28782608,
+      "normalized_rmse": 4.29707291
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "stack_height_mm",
+      "method": "raw_v4_thermal",
+      "n": 13,
+      "rmse": 28.28011399,
+      "mae": 27.56267164,
+      "bias": -27.56267164,
+      "normalized_rmse": 4.49270484
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "stack_height_mm",
+      "method": "recipe_ridge",
+      "n": 13,
+      "rmse": 6.16538647,
+      "mae": 5.06971638,
+      "bias": 0.79121623,
+      "normalized_rmse": 0.97946075
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "stack_height_mm",
+      "method": "v3_physics",
+      "n": 13,
+      "rmse": 7.09055936,
+      "mae": 5.61338459,
+      "bias": 1.15850409,
+      "normalized_rmse": 1.12643783
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "stack_height_mm",
+      "method": "v4_measured",
+      "n": 13,
+      "rmse": 5.59511399,
+      "mae": 4.00550686,
+      "bias": 0.77179065,
+      "normalized_rmse": 0.88886472
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "target": "stack_height_mm",
+      "method": "v4_thermal",
+      "n": 13,
+      "rmse": 5.65427565,
+      "mae": 4.05080261,
+      "bias": 0.77329559,
+      "normalized_rmse": 0.89826341
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "cohesiveness",
+      "method": "assay_ridge",
+      "n": 2,
+      "rmse": 0.03476369,
+      "mae": 0.03385433,
+      "bias": -0.03385433,
+      "normalized_rmse": 0.95274783
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "cohesiveness",
+      "method": "mean",
+      "n": 2,
+      "rmse": 0.07650656,
+      "mae": 0.07384615,
+      "bias": -0.07384615,
+      "normalized_rmse": 2.09677
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "cohesiveness",
+      "method": "recipe_ridge",
+      "n": 2,
+      "rmse": 0.06043638,
+      "mae": 0.05832048,
+      "bias": -0.05832048,
+      "normalized_rmse": 1.65634403
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "cohesiveness",
+      "method": "v3_physics",
+      "n": 2,
+      "rmse": 0.05310166,
+      "mae": 0.05112224,
+      "bias": -0.05112224,
+      "normalized_rmse": 1.45532556
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "cohesiveness",
+      "method": "v4_measured",
+      "n": 2,
+      "rmse": 0.06377417,
+      "mae": 0.06376285,
+      "bias": -0.06376285,
+      "normalized_rmse": 1.74782092
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "cohesiveness",
+      "method": "v4_thermal",
+      "n": 2,
+      "rmse": 0.0679434,
+      "mae": 0.0679409,
+      "bias": -0.0679409,
+      "normalized_rmse": 1.8620845
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "diameter_mm",
+      "method": "assay_ridge",
+      "n": 2,
+      "rmse": 8.25102431,
+      "mae": 8.18826821,
+      "bias": -8.18826821,
+      "normalized_rmse": 1.82461156
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "diameter_mm",
+      "method": "mean",
+      "n": 2,
+      "rmse": 13.36287201,
+      "mae": 13.35961538,
+      "bias": -13.35961538,
+      "normalized_rmse": 2.95503319
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "diameter_mm",
+      "method": "raw_v3_physics",
+      "n": 2,
+      "rmse": 49.69930964,
+      "mae": 49.69795017,
+      "bias": 49.69795017,
+      "normalized_rmse": 10.99038512
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "diameter_mm",
+      "method": "raw_v4_measured",
+      "n": 2,
+      "rmse": 51.0705451,
+      "mae": 51.05757991,
+      "bias": 51.05757991,
+      "normalized_rmse": 11.29361682
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "diameter_mm",
+      "method": "raw_v4_thermal",
+      "n": 2,
+      "rmse": 54.38578096,
+      "mae": 54.37656049,
+      "bias": 54.37656049,
+      "normalized_rmse": 12.02674005
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "diameter_mm",
+      "method": "recipe_ridge",
+      "n": 2,
+      "rmse": 11.3335545,
+      "mae": 11.33086094,
+      "bias": -11.33086094,
+      "normalized_rmse": 2.50627483
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "diameter_mm",
+      "method": "v3_physics",
+      "n": 2,
+      "rmse": 10.86940221,
+      "mae": 10.8629261,
+      "bias": -10.8629261,
+      "normalized_rmse": 2.40363331
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "diameter_mm",
+      "method": "v4_measured",
+      "n": 2,
+      "rmse": 10.82425612,
+      "mae": 10.65044581,
+      "bias": -10.65044581,
+      "normalized_rmse": 2.39364982
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "diameter_mm",
+      "method": "v4_thermal",
+      "n": 2,
+      "rmse": 11.07841583,
+      "mae": 10.90826142,
+      "bias": -10.90826142,
+      "normalized_rmse": 2.44985408
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "hardness_N",
+      "method": "assay_ridge",
+      "n": 2,
+      "rmse": 0.22621356,
+      "mae": 0.16897381,
+      "bias": 0.15040088,
+      "normalized_rmse": 0.37436156
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "hardness_N",
+      "method": "mean",
+      "n": 2,
+      "rmse": 0.25873669,
+      "mae": 0.22653846,
+      "bias": 0.22653846,
+      "normalized_rmse": 0.4281842
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "hardness_N",
+      "method": "recipe_ridge",
+      "n": 2,
+      "rmse": 0.21498678,
+      "mae": 0.18271197,
+      "bias": 0.18271197,
+      "normalized_rmse": 0.35578233
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "hardness_N",
+      "method": "v3_physics",
+      "n": 2,
+      "rmse": 0.18933586,
+      "mae": 0.1554325,
+      "bias": 0.1554325,
+      "normalized_rmse": 0.31333253
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "hardness_N",
+      "method": "v4_measured",
+      "n": 2,
+      "rmse": 0.24324055,
+      "mae": 0.22969687,
+      "bias": -0.08003319,
+      "normalized_rmse": 0.40253958
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "hardness_N",
+      "method": "v4_thermal",
+      "n": 2,
+      "rmse": 0.22149818,
+      "mae": 0.21993982,
+      "bias": -0.02622818,
+      "normalized_rmse": 0.36655806
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "springiness",
+      "method": "assay_ridge",
+      "n": 2,
+      "rmse": 0.05992065,
+      "mae": 0.05974774,
+      "bias": -0.05974774,
+      "normalized_rmse": 1.21982138
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "springiness",
+      "method": "mean",
+      "n": 2,
+      "rmse": 0.10454324,
+      "mae": 0.10346154,
+      "bias": -0.10346154,
+      "normalized_rmse": 2.12821606
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "springiness",
+      "method": "recipe_ridge",
+      "n": 2,
+      "rmse": 0.07952435,
+      "mae": 0.07907067,
+      "bias": -0.07907067,
+      "normalized_rmse": 1.61889944
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "springiness",
+      "method": "v3_physics",
+      "n": 2,
+      "rmse": 0.06906746,
+      "mae": 0.06877791,
+      "bias": -0.06877791,
+      "normalized_rmse": 1.40602567
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "springiness",
+      "method": "v4_measured",
+      "n": 2,
+      "rmse": 0.09564636,
+      "mae": 0.09414393,
+      "bias": -0.09414393,
+      "normalized_rmse": 1.9470997
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "springiness",
+      "method": "v4_thermal",
+      "n": 2,
+      "rmse": 0.10007518,
+      "mae": 0.09857519,
+      "bias": -0.09857519,
+      "normalized_rmse": 2.03725832
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "stack_height_mm",
+      "method": "assay_ridge",
+      "n": 2,
+      "rmse": 2.94506364,
+      "mae": 2.94311481,
+      "bias": 2.94311481,
+      "normalized_rmse": 0.46786592
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "stack_height_mm",
+      "method": "mean",
+      "n": 2,
+      "rmse": 11.16401093,
+      "mae": 11.07269231,
+      "bias": 11.07269231,
+      "normalized_rmse": 1.77356449
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "stack_height_mm",
+      "method": "raw_v3_physics",
+      "n": 2,
+      "rmse": 14.77907765,
+      "mae": 14.69871502,
+      "bias": -14.69871502,
+      "normalized_rmse": 2.34787008
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "stack_height_mm",
+      "method": "raw_v4_measured",
+      "n": 2,
+      "rmse": 15.48323903,
+      "mae": 15.34388278,
+      "bias": -15.34388278,
+      "normalized_rmse": 2.4597363
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "stack_height_mm",
+      "method": "raw_v4_thermal",
+      "n": 2,
+      "rmse": 16.77124148,
+      "mae": 16.65869719,
+      "bias": -16.65869719,
+      "normalized_rmse": 2.6643541
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "stack_height_mm",
+      "method": "recipe_ridge",
+      "n": 2,
+      "rmse": 7.91227045,
+      "mae": 7.8913555,
+      "bias": 7.8913555,
+      "normalized_rmse": 1.25697852
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "stack_height_mm",
+      "method": "v3_physics",
+      "n": 2,
+      "rmse": 7.18210534,
+      "mae": 7.17141441,
+      "bias": 7.17141441,
+      "normalized_rmse": 1.14098124
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "stack_height_mm",
+      "method": "v4_measured",
+      "n": 2,
+      "rmse": 5.98097692,
+      "mae": 5.97958165,
+      "bias": 5.97958165,
+      "normalized_rmse": 0.95016463
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "target": "stack_height_mm",
+      "method": "v4_thermal",
+      "n": 2,
+      "rmse": 6.19107527,
+      "mae": 6.19015417,
+      "bias": 6.19015417,
+      "normalized_rmse": 0.98354179
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "diameter_mm",
+      "method": "assay_ridge",
+      "n": 5,
+      "rmse": 1.50748022,
+      "mae": 1.34066547,
+      "bias": 0.1471279,
+      "normalized_rmse": 0.49618241
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "diameter_mm",
+      "method": "mean",
+      "n": 5,
+      "rmse": 3.66899441,
+      "mae": 3.404,
+      "bias": -0.412,
+      "normalized_rmse": 1.20763805
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "diameter_mm",
+      "method": "raw_v3_physics",
+      "n": 5,
+      "rmse": 34.60659992,
+      "mae": 34.54000516,
+      "bias": 34.54000516,
+      "normalized_rmse": 11.3906543
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "diameter_mm",
+      "method": "raw_v4_measured",
+      "n": 5,
+      "rmse": 33.43383559,
+      "mae": 33.28205708,
+      "bias": 33.28205708,
+      "normalized_rmse": 11.00464258
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "diameter_mm",
+      "method": "raw_v4_thermal",
+      "n": 5,
+      "rmse": 41.36002798,
+      "mae": 41.23695339,
+      "bias": 41.23695339,
+      "normalized_rmse": 13.61352406
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "diameter_mm",
+      "method": "recipe_ridge",
+      "n": 5,
+      "rmse": 1.62514773,
+      "mae": 1.53056888,
+      "bias": 0.03448686,
+      "normalized_rmse": 0.5349123
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "diameter_mm",
+      "method": "v3_physics",
+      "n": 5,
+      "rmse": 1.33919861,
+      "mae": 1.15868464,
+      "bias": 0.30221616,
+      "normalized_rmse": 0.44079304
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "diameter_mm",
+      "method": "v4_measured",
+      "n": 5,
+      "rmse": 1.8631963,
+      "mae": 1.6513444,
+      "bias": -0.06451213,
+      "normalized_rmse": 0.61326524
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "diameter_mm",
+      "method": "v4_thermal",
+      "n": 5,
+      "rmse": 1.75534446,
+      "mae": 1.56868692,
+      "bias": 0.00590746,
+      "normalized_rmse": 0.57776615
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "hardness_gf",
+      "method": "assay_ridge",
+      "n": 5,
+      "rmse": 418.59092375,
+      "mae": 256.30491888,
+      "bias": -112.6210653,
+      "normalized_rmse": 1.912955
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "hardness_gf",
+      "method": "mean",
+      "n": 5,
+      "rmse": 262.59012929,
+      "mae": 202.68,
+      "bias": 1.96,
+      "normalized_rmse": 1.20003343
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "hardness_gf",
+      "method": "recipe_ridge",
+      "n": 5,
+      "rmse": 405.57774263,
+      "mae": 250.15447366,
+      "bias": -104.69550369,
+      "normalized_rmse": 1.85348494
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "hardness_gf",
+      "method": "v3_physics",
+      "n": 5,
+      "rmse": 361.10952178,
+      "mae": 237.54694042,
+      "bias": -57.39125677,
+      "normalized_rmse": 1.65026575
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "hardness_gf",
+      "method": "v4_measured",
+      "n": 5,
+      "rmse": 345.60035,
+      "mae": 231.00140066,
+      "bias": -83.44447284,
+      "normalized_rmse": 1.57938904
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "hardness_gf",
+      "method": "v4_thermal",
+      "n": 5,
+      "rmse": 350.18785532,
+      "mae": 226.69812506,
+      "bias": -67.1144928,
+      "normalized_rmse": 1.60035388
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "specific_volume_ml_g",
+      "method": "assay_ridge",
+      "n": 5,
+      "rmse": 0.07468342,
+      "mae": 0.05607495,
+      "bias": 0.03484717,
+      "normalized_rmse": 2.68097867
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "specific_volume_ml_g",
+      "method": "mean",
+      "n": 5,
+      "rmse": 0.03538361,
+      "mae": 0.03,
+      "bias": 0.0116,
+      "normalized_rmse": 1.27019765
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "specific_volume_ml_g",
+      "method": "raw_v3_physics",
+      "n": 5,
+      "rmse": 0.0371796,
+      "mae": 0.02939655,
+      "bias": 0.0273536,
+      "normalized_rmse": 1.33466975
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "specific_volume_ml_g",
+      "method": "raw_v4_measured",
+      "n": 5,
+      "rmse": 0.04398268,
+      "mae": 0.03700982,
+      "bias": 0.03545351,
+      "normalized_rmse": 1.57888636
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "specific_volume_ml_g",
+      "method": "raw_v4_thermal",
+      "n": 5,
+      "rmse": 0.03232326,
+      "mae": 0.02629635,
+      "bias": -0.01928932,
+      "normalized_rmse": 1.16033742
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "specific_volume_ml_g",
+      "method": "recipe_ridge",
+      "n": 5,
+      "rmse": 0.07587818,
+      "mae": 0.05654726,
+      "bias": 0.03524765,
+      "normalized_rmse": 2.72386796
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "specific_volume_ml_g",
+      "method": "v3_physics",
+      "n": 5,
+      "rmse": 0.03418676,
+      "mae": 0.02673472,
+      "bias": 0.00597112,
+      "normalized_rmse": 1.2272332
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "specific_volume_ml_g",
+      "method": "v4_measured",
+      "n": 5,
+      "rmse": 0.06810156,
+      "mae": 0.0536029,
+      "bias": 0.02630459,
+      "normalized_rmse": 2.4447035
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "specific_volume_ml_g",
+      "method": "v4_thermal",
+      "n": 5,
+      "rmse": 0.07930514,
+      "mae": 0.05938454,
+      "bias": 0.03230392,
+      "normalized_rmse": 2.84688868
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_height_mm",
+      "method": "assay_ridge",
+      "n": 5,
+      "rmse": 2.78195539,
+      "mae": 2.30838598,
+      "bias": 0.19517807,
+      "normalized_rmse": 2.22849002
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_height_mm",
+      "method": "mean",
+      "n": 5,
+      "rmse": 1.62433987,
+      "mae": 1.404,
+      "bias": -0.628,
+      "normalized_rmse": 1.30118016
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_height_mm",
+      "method": "raw_v3_physics",
+      "n": 5,
+      "rmse": 25.97274214,
+      "mae": 25.93650053,
+      "bias": -25.93650053,
+      "normalized_rmse": 20.80550847
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_height_mm",
+      "method": "raw_v4_measured",
+      "n": 5,
+      "rmse": 25.41350595,
+      "mae": 25.3827082,
+      "bias": -25.3827082,
+      "normalized_rmse": 20.35753138
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_height_mm",
+      "method": "raw_v4_thermal",
+      "n": 5,
+      "rmse": 29.1213898,
+      "mae": 29.09456407,
+      "bias": -29.09456407,
+      "normalized_rmse": 23.32773794
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_height_mm",
+      "method": "recipe_ridge",
+      "n": 5,
+      "rmse": 2.65700459,
+      "mae": 2.23022999,
+      "bias": 0.13191207,
+      "normalized_rmse": 2.12839796
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_height_mm",
+      "method": "v3_physics",
+      "n": 5,
+      "rmse": 2.04704862,
+      "mae": 1.72199407,
+      "bias": -0.3963332,
+      "normalized_rmse": 1.63979171
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_height_mm",
+      "method": "v4_measured",
+      "n": 5,
+      "rmse": 2.37993356,
+      "mae": 1.95016013,
+      "bias": -0.08139289,
+      "normalized_rmse": 1.90644976
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_height_mm",
+      "method": "v4_thermal",
+      "n": 5,
+      "rmse": 2.57026268,
+      "mae": 2.09708862,
+      "bias": 0.06868465,
+      "normalized_rmse": 2.05891321
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_mass_g",
+      "method": "assay_ridge",
+      "n": 5,
+      "rmse": 1.02888067,
+      "mae": 0.92124607,
+      "bias": -0.57755101,
+      "normalized_rmse": 1.08938799
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_mass_g",
+      "method": "mean",
+      "n": 5,
+      "rmse": 1.15848177,
+      "mae": 0.96,
+      "bias": -0.24,
+      "normalized_rmse": 1.22661077
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_mass_g",
+      "method": "raw_v3_physics",
+      "n": 5,
+      "rmse": 12.15483436,
+      "mae": 12.13046001,
+      "bias": 12.13046001,
+      "normalized_rmse": 12.86964649
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_mass_g",
+      "method": "raw_v4_measured",
+      "n": 5,
+      "rmse": 12.33714298,
+      "mae": 12.30600494,
+      "bias": 12.30600494,
+      "normalized_rmse": 13.06267647
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_mass_g",
+      "method": "raw_v4_thermal",
+      "n": 5,
+      "rmse": 7.47495887,
+      "mae": 7.41305118,
+      "bias": 7.41305118,
+      "normalized_rmse": 7.91455279
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_mass_g",
+      "method": "recipe_ridge",
+      "n": 5,
+      "rmse": 1.03595256,
+      "mae": 0.92731916,
+      "bias": -0.58709478,
+      "normalized_rmse": 1.09687577
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_mass_g",
+      "method": "v3_physics",
+      "n": 5,
+      "rmse": 1.27697516,
+      "mae": 1.0573761,
+      "bias": -0.20798391,
+      "normalized_rmse": 1.35207263
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_mass_g",
+      "method": "v4_measured",
+      "n": 5,
+      "rmse": 1.12546662,
+      "mae": 0.98509968,
+      "bias": -0.21331341,
+      "normalized_rmse": 1.19165405
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "target": "stack_mass_g",
+      "method": "v4_thermal",
+      "n": 5,
+      "rmse": 1.01131869,
+      "mae": 0.85912824,
+      "bias": -0.32452624,
+      "normalized_rmse": 1.07079321
+    }
+  ],
+  "summary": [
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "method": "assay_ridge",
+      "mean_normalized_rmse": 1.14472333,
+      "targets": 5
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "method": "mean",
+      "mean_normalized_rmse": 1.08333333,
+      "targets": 5
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "method": "raw_v3_physics",
+      "mean_normalized_rmse": 9.17571274,
+      "targets": 2
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "method": "raw_v4_measured",
+      "mean_normalized_rmse": 9.18250296,
+      "targets": 2
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "method": "raw_v4_thermal",
+      "mean_normalized_rmse": 9.66012928,
+      "targets": 2
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "method": "recipe_ridge",
+      "mean_normalized_rmse": 1.16442925,
+      "targets": 5
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "method": "v3_physics",
+      "mean_normalized_rmse": 1.34557956,
+      "targets": 5
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "method": "v4_measured",
+      "mean_normalized_rmse": 1.03655214,
+      "targets": 5
+    },
+    {
+      "study": "cho",
+      "split": "cultivar",
+      "method": "v4_thermal",
+      "mean_normalized_rmse": 1.05611566,
+      "targets": 5
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "method": "assay_ridge",
+      "mean_normalized_rmse": 0.96788165,
+      "targets": 5
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "method": "mean",
+      "mean_normalized_rmse": 1.87635359,
+      "targets": 5
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "method": "raw_v3_physics",
+      "mean_normalized_rmse": 6.6691276,
+      "targets": 2
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "method": "raw_v4_measured",
+      "mean_normalized_rmse": 6.87667656,
+      "targets": 2
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "method": "raw_v4_thermal",
+      "mean_normalized_rmse": 7.34554708,
+      "targets": 2
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "method": "recipe_ridge",
+      "mean_normalized_rmse": 1.47885583,
+      "targets": 5
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "method": "v3_physics",
+      "mean_normalized_rmse": 1.34385966,
+      "targets": 5
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "method": "v4_measured",
+      "mean_normalized_rmse": 1.48825493,
+      "targets": 5
+    },
+    {
+      "study": "cho",
+      "split": "origin_transfer",
+      "method": "v4_thermal",
+      "mean_normalized_rmse": 1.53985935,
+      "targets": 5
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "method": "assay_ridge",
+      "mean_normalized_rmse": 1.68159882,
+      "targets": 5
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "method": "mean",
+      "mean_normalized_rmse": 1.24113201,
+      "targets": 5
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "method": "raw_v3_physics",
+      "mean_normalized_rmse": 11.60011975,
+      "targets": 4
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "method": "raw_v4_measured",
+      "mean_normalized_rmse": 11.5009342,
+      "targets": 4
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "method": "raw_v4_thermal",
+      "mean_normalized_rmse": 11.50403805,
+      "targets": 4
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "method": "recipe_ridge",
+      "mean_normalized_rmse": 1.66750779,
+      "targets": 5
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "method": "v3_physics",
+      "mean_normalized_rmse": 1.26203127,
+      "targets": 5
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "method": "v4_measured",
+      "mean_normalized_rmse": 1.54709232,
+      "targets": 5
+    },
+    {
+      "study": "pea",
+      "split": "level",
+      "method": "v4_thermal",
+      "mean_normalized_rmse": 1.63094302,
+      "targets": 5
+    }
+  ],
+  "thermal_checks": {
+    "cho:Baekjoong": {
+      "heat_input_J": 24181.55183425,
+      "water_exhaust_enthalpy_J": 15740.31027409,
+      "sensible_J": 8441.2415596,
+      "residual_J": 5.7e-07,
+      "water_loss_g": 6.29669575,
+      "final_C": 91.07553172
+    },
+    "cho:Goso": {
+      "heat_input_J": 24189.72108489,
+      "water_exhaust_enthalpy_J": 15802.68013111,
+      "sensible_J": 8387.04095388,
+      "residual_J": -1e-07,
+      "water_loss_g": 6.32430048,
+      "final_C": 90.7174695
+    },
+    "cho:Hojoong": {
+      "heat_input_J": 24324.32051781,
+      "water_exhaust_enthalpy_J": 15964.64459503,
+      "sensible_J": 8359.67592302,
+      "residual_J": -2.4e-07,
+      "water_loss_g": 6.38996292,
+      "final_C": 90.6336645
+    },
+    "cho:Joa": {
+      "heat_input_J": 24323.16790111,
+      "water_exhaust_enthalpy_J": 15954.3529607,
+      "sensible_J": 8368.81493983,
+      "residual_J": 5.8e-07,
+      "water_loss_g": 6.38579637,
+      "final_C": 90.66531036
+    },
+    "cho:Jojoong": {
+      "heat_input_J": 23466.05177899,
+      "water_exhaust_enthalpy_J": 14943.0352199,
+      "sensible_J": 8523.0165597,
+      "residual_J": -6.1e-07,
+      "water_loss_g": 5.97988963,
+      "final_C": 90.95896472
+    },
+    "cho:Jokyung": {
+      "heat_input_J": 24051.00251253,
+      "water_exhaust_enthalpy_J": 15614.20344854,
+      "sensible_J": 8436.79906359,
+      "residual_J": 3.9e-07,
+      "water_loss_g": 6.24771663,
+      "final_C": 90.92171282
+    },
+    "cho:Joongmo2008": {
+      "heat_input_J": 23147.87372028,
+      "water_exhaust_enthalpy_J": 14656.73461354,
+      "sensible_J": 8491.13910672,
+      "residual_J": 2e-08,
+      "water_loss_g": 5.87194561,
+      "final_C": 90.29299334
+    },
+    "cho:Joongmo2012": {
+      "heat_input_J": 24534.31065665,
+      "water_exhaust_enthalpy_J": 16160.40335187,
+      "sensible_J": 8373.90730386,
+      "residual_J": 9.2e-07,
+      "water_loss_g": 6.4663294,
+      "final_C": 90.87970584
+    },
+    "cho:Jopoom": {
+      "heat_input_J": 24161.32028573,
+      "water_exhaust_enthalpy_J": 15726.77151487,
+      "sensible_J": 8434.54877071,
+      "residual_J": 1.5e-07,
+      "water_loss_g": 6.29239835,
+      "final_C": 90.99432263
+    },
+    "cho:Keumkang": {
+      "heat_input_J": 24024.09894655,
+      "water_exhaust_enthalpy_J": 15611.39151038,
+      "sensible_J": 8412.70743653,
+      "residual_J": -3.5e-07,
+      "water_loss_g": 6.24898088,
+      "final_C": 90.68441658
+    },
+    "cho:Suan": {
+      "heat_input_J": 24054.47705079,
+      "water_exhaust_enthalpy_J": 15629.95685759,
+      "sensible_J": 8424.52019222,
+      "residual_J": 9.8e-07,
+      "water_loss_g": 6.25462434,
+      "final_C": 90.84344297
+    },
+    "cho:Uri": {
+      "heat_input_J": 23688.59299334,
+      "water_exhaust_enthalpy_J": 15295.65794078,
+      "sensible_J": 8392.93505238,
+      "residual_J": 1.8e-07,
+      "water_loss_g": 6.12415346,
+      "final_C": 90.39888831
+    },
+    "cho:Younbeak": {
+      "heat_input_J": 24048.96983206,
+      "water_exhaust_enthalpy_J": 15576.82110463,
+      "sensible_J": 8472.14872723,
+      "residual_J": 2e-07,
+      "water_loss_g": 6.23093918,
+      "final_C": 91.16127656
+    },
+    "cho:Tv8535": {
+      "heat_input_J": 24701.25461532,
+      "water_exhaust_enthalpy_J": 16360.06776721,
+      "sensible_J": 8341.18684809,
+      "residual_J": 2e-08,
+      "water_loss_g": 6.54609655,
+      "final_C": 90.86207456
+    },
+    "cho:Usg3612": {
+      "heat_input_J": 24258.62319202,
+      "water_exhaust_enthalpy_J": 15913.46953137,
+      "sensible_J": 8345.15366079,
+      "residual_J": -1.4e-07,
+      "water_loss_g": 6.36954693,
+      "final_C": 90.56287066
+    },
+    "pea:0": {
+      "heat_input_J": 20980.87946266,
+      "water_exhaust_enthalpy_J": 9517.41087186,
+      "sensible_J": 11463.46859113,
+      "residual_J": -3.3e-07,
+      "water_loss_g": 3.85174766,
+      "final_C": 86.33869539
+    },
+    "pea:1": {
+      "heat_input_J": 20983.33285664,
+      "water_exhaust_enthalpy_J": 9505.4244802,
+      "sensible_J": 11477.90837518,
+      "residual_J": 1.25e-06,
+      "water_loss_g": 3.84663733,
+      "final_C": 86.38881038
+    },
+    "pea:2": {
+      "heat_input_J": 21018.99222414,
+      "water_exhaust_enthalpy_J": 9521.92099284,
+      "sensible_J": 11497.07123019,
+      "residual_J": 1.11e-06,
+      "water_loss_g": 3.85286991,
+      "final_C": 86.45769674
+    },
+    "pea:5": {
+      "heat_input_J": 21030.82254384,
+      "water_exhaust_enthalpy_J": 9490.11003103,
+      "sensible_J": 11540.71251267,
+      "residual_J": 1.4e-07,
+      "water_loss_g": 3.83921746,
+      "final_C": 86.6069775
+    },
+    "pea:10": {
+      "heat_input_J": 20968.06128096,
+      "water_exhaust_enthalpy_J": 9366.74104155,
+      "sensible_J": 11601.32023891,
+      "residual_J": 5e-07,
+      "water_loss_g": 3.78851408,
+      "final_C": 86.80209264
+    },
+    "pea:20": {
+      "heat_input_J": 20667.14856772,
+      "water_exhaust_enthalpy_J": 8970.96621115,
+      "sensible_J": 11696.18235682,
+      "residual_J": -2.5e-07,
+      "water_loss_g": 3.6279605,
+      "final_C": 87.07224338
+    }
+  }
+}

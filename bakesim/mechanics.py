@@ -30,6 +30,19 @@ class Material:
     particle_um: float | None = None
     source: str = "v0.1 composition"
     assumed: tuple = ()
+    # Additional assays are opt-in; never silently substitute SRC for WHC.
+    dry_gluten: float | None = None
+    water_src_pct: float | None = None
+    sds_ml: float | None = None
+    mix_time_min: float | None = None
+    amylose_pct: float | None = None
+    rva_peak_rvu: float | None = None
+    rva_hold_rvu: float | None = None
+    rva_final_rvu: float | None = None
+    damaged_starch_pct: float | None = None
+    flour_wac: float | None = None
+    flour_foam: float | None = None
+    flour_mgc: float | None = None
 
     def __post_init__(self):
         fractions = [self.water, self.protein, self.fat, self.starch, self.fiber]
@@ -45,9 +58,32 @@ class Material:
             self.peak_C,
             self.mgc,
             self.particle_um,
+            self.dry_gluten,
+            self.water_src_pct,
+            self.sds_ml,
+            self.mix_time_min,
+            self.amylose_pct,
+            self.rva_peak_rvu,
+            self.rva_hold_rvu,
+            self.rva_final_rvu,
+            self.damaged_starch_pct,
+            self.flour_wac,
+            self.flour_foam,
+            self.flour_mgc,
         ):
             if v is not None and (not isfinite(v) or v < 0):
                 raise ValueError("Invalid ingredient assay")
+        for v in (
+            self.mix_time_min,
+            self.rva_peak_rvu,
+            self.rva_hold_rvu,
+            self.rva_final_rvu,
+            self.flour_mgc,
+        ):
+            if v is not None and v <= 0:
+                raise ValueError("Assay must be positive")
+        if self.dry_gluten is not None and not 0 <= self.dry_gluten <= 1:
+            raise ValueError("Dry gluten fraction out of range")
         if (self.mgc is not None and self.mgc <= 0) or (
             self.foam_stability is not None and self.foam_stability > 100
         ):
@@ -218,6 +254,7 @@ class Options:
     rheology: bool = True
     gas: bool = True
     generic_v2: bool = False
+    measured: bool = False
 
 
 FULL = Options()
@@ -264,6 +301,9 @@ def profile(grams, options=FULL, catalog=CATALOG):
     water = protein = fat = starch = fiber = uptake = gluten = other_protein = 0.0
     peak_sum = foam = stability = particle = mgc_power = heat_strength = powder = 0.0
     warnings = []
+    network_strength = mix_time = damage = rva_peak = rva_hold = rva_final = amylose = (
+        0.0
+    )
     for name, x in sorted(amounts.items()):
         m = catalog[name]
         water += x * m.water
@@ -276,7 +316,21 @@ def profile(grams, options=FULL, catalog=CATALOG):
             if m.kind == "wheat"
             else 0.0
         )
+        if options.measured and m.dry_gluten is not None and m.kind == "wheat":
+            # Dry washed gluten includes non-protein residues; cap by actual protein.
+            g = x * min(m.dry_gluten, m.protein)
         gluten += g
+        if options.measured:
+            # Relative, dimensionless transfer factors; not calibrated elastic moduli.
+            network_strength += g * (m.sds_ml / 35.0 if m.sds_ml is not None else 1.0)
+            mix_time += g * (
+                m.mix_time_min * 20 if m.mix_time_min is not None else 60.0
+            )
+            damage += x * (m.damaged_starch_pct or 0) / 100
+            rva_peak += x * m.starch * ((m.rva_peak_rvu or 250.0) / 250.0)
+            rva_hold += x * m.starch * ((m.rva_hold_rvu or 150.0) / 150.0)
+            rva_final += x * m.starch * ((m.rva_final_rvu or 280.0) / 280.0)
+            amylose += x * m.starch * ((m.amylose_pct or 28.0) / 28.0)
         other_protein += max(0.0, x * m.protein - g)
         props = (m.whc, m.peak_C, m.mgc, m.foam, m.foam_stability, m.particle_um)
         defaults = fallback(m, name)
@@ -305,12 +359,25 @@ def profile(grams, options=FULL, catalog=CATALOG):
                 warnings.append(
                     f"{name}: priors for " + ", ".join(missing + list(m.assumed))
                 )
+        if options.measured:
+            # SRC has a different protocol from WHC. Transfer a relative demand
+            # factor around 60% SRC, not the measured retained mass itself.
+            if m.water_src_pct is not None:
+                a *= m.water_src_pct / 60.0
+            if m.flour_wac is not None:
+                a = m.flour_wac  # protocol-specific proxy transfer, not water activity
+            if m.flour_foam is not None:
+                fc = m.flour_foam
         uptake += x * (0.3 * m.protein + m.fiber if options.generic_v2 else a)
         peak_sum += x * m.starch * t
         foam += x * m.protein * fc / 100
         stability += x * m.protein * fs / 100
         particle += x * (1 - m.water) * d
-        mgc_power += x * m.protein / (mg / 100)
+        mgc_power += (
+            x / (m.flour_mgc / 100)
+            if options.measured and m.flour_mgc is not None
+            else x * m.protein / (mg / 100)
+        )
         heat_strength += (
             x
             * m.protein
@@ -326,7 +393,19 @@ def profile(grams, options=FULL, catalog=CATALOG):
         powder += x if m.kind == "leavener" else 0.0
     if not 0 < water < 1:
         raise ValueError("Need both water and solids")
+    measured_props = {}
+    if options.measured:
+        measured_props = {
+            "network_strength": network_strength / gluten if gluten else 1.0,
+            "network_tau_s": mix_time / gluten if gluten else 60.0,
+            "damaged_starch": damage,
+            "rva_peak_ratio": rva_peak / starch if starch else 1.0,
+            "rva_hold_ratio": rva_hold / starch if starch else 1.0,
+            "rva_final_ratio": rva_final / starch if starch else 1.0,
+            "amylose_ratio": amylose / starch if starch else 1.0,
+        }
     return {
+        **measured_props,
         "water": water,
         "protein": protein,
         "fat": fat,
@@ -381,7 +460,17 @@ def rheology(
         )
     bound = hydration(water, 0.35 * p["uptake"] + 0.3 * p["starch"] * starch_set)
     effective = min(0.98, (1 - p["water"] + bound) / max(1e-12, 1 - p["water"] + water))
-    structure = p["starch"] * starch_set + p["heat_strength"] * protein_set + network
+    if options.measured:
+        # RVA peak and holding strength modify starch's structure contribution.
+        # Blend in the breakdown regime as the hot set fraction develops.
+        paste = (1 - starch_set) * p["rva_peak_ratio"] + starch_set * p[
+            "rva_hold_ratio"
+        ]
+    else:
+        paste = 1.0
+    structure = (
+        p["starch"] * starch_set * paste + p["heat_strength"] * protein_set + network
+    )
     n = max(0.25, min(0.95, 1 - 0.8 * effective)) if options.rheology else 1.0
     eta_ref = exp(7 * effective - 3 + (5 * structure if options.rheology else 0.0))
     if options.rheology:
@@ -402,7 +491,9 @@ def rheology(
     }
 
 
-def simulate(grams, process=DEFAULT, options=FULL, *, step_s=2.0, catalog=CATALOG):
+def simulate(
+    grams, process=DEFAULT, options=FULL, *, step_s=2.0, catalog=CATALOG, thermal=None
+):
     """Simulate hydration, shear, network formation, gas balance and geometry.
 
     State masses are normalized to initial batter mass. Absolute G'/G'' and
@@ -413,13 +504,18 @@ def simulate(grams, process=DEFAULT, options=FULL, *, step_s=2.0, catalog=CATALO
     p = profile(grams, options, catalog)
     w = p["water"]
     available = w - hydration(w, 0.35 * p["uptake"])
+    tau = p.get("network_tau_s", 60.0)
     gluten = (
         p["gluten"]
-        * (1 - exp(-process.mixing_s / 60.0))
+        * (1 - exp(-process.mixing_s / tau))
         * available
         / (available + 0.5 * p["gluten"] + 1e-12)
     )
     gluten /= 1 + 5 * p["other_protein"]
+    if options.measured:
+        # Effective network strength, not extra gluten mass. Lower development
+        # rate and greater potential stiffness are separate characteristics.
+        gluten *= p["network_strength"]
     if not options.gluten:
         gluten = 0.0
     # Initial entrained air: intentionally conservative class/assay prior.
@@ -456,11 +552,18 @@ def simulate(grams, process=DEFAULT, options=FULL, *, step_s=2.0, catalog=CATALO
     trace = []
     num = int(np.ceil(process.duration_s / step_s))
     dt = process.duration_s / num
+    heat = None
+    if thermal is not None:
+        from .thermal_v4 import HeatState
+
+        heat = HeatState.from_recipe(grams, catalog, mass, process.initial_C)
     for i in range(num + 1):
         time = i * dt
         temp = process.initial_C + (process.wet_peak_C - process.initial_C) * (
             1 - exp(-time / process.heating_tau_s)
         )
+        if heat is not None:
+            temp = heat.temperature_C
         water = max(0.0, w - lost)
         r = rheology(p, water, a, b, gluten, temp, options=options)
         set_fraction = min(
@@ -493,6 +596,8 @@ def simulate(grams, process=DEFAULT, options=FULL, *, step_s=2.0, catalog=CATALO
                 "G_storage_proxy_Pa": r["G_storage"],
             }
         )
+        if heat is not None:
+            trace[-1]["heat_balance_J"] = heat.residual_J
         if i == num:
             break
         hyd = (water - r["bound"]) / max(water, 1e-12)
@@ -530,7 +635,13 @@ def simulate(grams, process=DEFAULT, options=FULL, *, step_s=2.0, catalog=CATALO
         evaporation = (
             0.0002 * area * _sigmoid((temp - 70) / 9) * hyd * (water / w) * dt / mass
         )
-        lost += min(water, max(0.0, evaporation))
+        if heat is None:
+            lost += min(water, max(0.0, evaporation))
+        else:
+            heat.advance(
+                thermal, area_cm2=area, height_mm=height, free_water_fraction=hyd, dt=dt
+            )
+            lost = heat.lost_kg * 1000 / mass
     final = trace[-1]
     r = rheology(p, w - lost, a, b, gluten, final["temp_C"], options=options)
     pore = max(
@@ -539,6 +650,15 @@ def simulate(grams, process=DEFAULT, options=FULL, *, step_s=2.0, catalog=CATALO
     )
     # A porous material's apparent stiffness falls with void fraction.
     hardness = max(0.001, r["G_storage"] * (1 - pore) ** 2)
+    if options.measured:
+        # Relative cooling/setback proxy: measured amylose and final RVA
+        # viscosity scale the starch component, not the protein network.
+        starch_share = p["starch"] / max(
+            1e-12, p["starch"] + p["heat_strength"] + gluten
+        )
+        hardness *= (1 - starch_share) + starch_share * p["amylose_ratio"] * p[
+            "rva_final_ratio"
+        ]
     return {
         "profile": p,
         "initial_density_g_ml": density,
@@ -563,13 +683,27 @@ def simulate(grams, process=DEFAULT, options=FULL, *, step_s=2.0, catalog=CATALO
         "max_co2_mol": max_co2,
         "warnings": [
             (
-                "Prescribed temperature, approximate kinetics, geometry and rheology; "
+                (
+                    "Prescribed temperature, "
+                    if heat is None
+                    else "Lumped wet-core temperature, "
+                )
+                + "approximate kinetics, geometry and rheology; "
                 "not validated quantitative texture or food-safety predictions."
             ),
             "WHC is protocol-dependent; missing measurements use explicit class priors.",
         ]
         + p["warnings"],
-    }
+    } | (
+        {
+            "thermal": heat.summary(),
+            "thermal_warning": (
+                "Lumped wet-core energy balance; contact and mass transfer are assumed, not measured."
+            ),
+        }
+        if heat is not None
+        else {}
+    )
 
 
 def rheology_curve(

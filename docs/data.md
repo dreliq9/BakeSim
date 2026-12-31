@@ -110,3 +110,76 @@ study does not supply a moisture row in Table 1; assume the smaller of 5%
 and available residual. Unknown fat/fiber/starch are marked as priors;
 no unmeasured values are passed off as research. Temperature history,
 gas yield and mixing/gel kinetics are engineering assumptions, not assays.
+
+## v0.4 independently characterized flour lots and fresh bake endpoints
+
+* **C19** — Cho et al., [Influence of physicochemical characteristics of
+  flour on pancake quality attributes](https://doi.org/10.1007/s13197-019-03607-x)
+  (2019; [full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC6423256/)).
+  `flour_assays_v4.csv`: Table 1–2 means (15 cultivars); ash, damaged starch,
+  solvent retention capacities (AACCI 56-11.01, water, 5% lactic acid,
+  5% sodium carbonate, 50% sucrose), protein, SDS sedimentation (mL),
+  washed dry gluten %, Mixograph absorption, development time, tolerance,
+  amylose, RVA peak/holding/final/breakdown/setback (RVU; 4 g flour at
+  14% moisture + 25 mL water, 50→95→50°C, 160 rpm). Table 1's printed
+  SRC column headings differ in order from the prose ranges; preserve the
+  table headings and do not use the two ambiguous nonwater SRC values in
+  the simulator (both are supplied to the direct assay-regression arm).
+  `cho_endpoints_v4.csv`: Table 3 mean/SD diameter, stack height (Fig. 1),
+  hardness, springiness, cohesiveness. The very large printed specific
+  volume numbers are archived but not scored. Raw height predicted as
+  four single-pancake heights. Flour moisture standardized to 14%;
+  fat/fiber assumed, starch inferred from residual solids; protein and
+  dry gluten taken as printed on assumed recipe basis. Dextrose grouped
+  with sucrose for mechanics. Acid/base neutralization gives theoretical
+  maximum CO2 from bicarbonate; release kinetics remain assumptions.
+  Wet mix 20 seconds; 2 minute rest not separately modeled; 44 mL pour,
+  190°C griddle, 90 seconds each side. No use of the paper's fitted
+  pancake regression coefficients. Prior versions cited the method only.
+* **P20** — Paladugula, [Application of Yellow Pea (Pisum Sativum) Flour
+  into Baked Goods](https://objects.lib.uidaho.edu/etd/pdf/Paladugula_idaho_0089N_11897.pdf),
+  University of Idaho MS thesis, August 2020. Chapter 2, Table 2.1
+  (last column printed 80%, but 160 g wheat + 40 g pea and text specify
+  20%) and Figs. 2.1–2.5. Extract only untreated pea flour control and
+  five levels, ignoring sodium metabisulfite-treated recipes.
+  `tools/extract_pea_v4.py` extracts vector bars from PDF, calibrates
+  against labeled axes, and records rounded approximate means in
+  `pea_endpoints_v4.csv`. Published text anchors 20% diameter = 13.06 cm
+  (digitized 130.6 mm); control values 244.73 g stack mass, 49.7 mm
+  height, 2.22 mL/g volume differ slightly from graph digitization
+  (245.6 g, 50.3 mm, 2.19). Use consistently digitized values, not a
+  blend of table/text values. No invented SDs for plots. Study uses
+  water optimized to measured batter viscosity, so those water weights
+  are legitimate process inputs but not evidence that BakeSim predicts
+  the required water or viscosity. 120 s mixing, 60 mL pour, 190°C,
+  75 s/side. Hardness is printed in gf from a three-pancake compression
+  test and is not interchangeable with C19 hardness. No same-lot
+  independent composition; cake wheat and pea proximate assumptions
+  listed in the material catalog.
+* **E24** — Eze, Ekaette and Ngadi, [Impact of ultracentrifugal milling
+  on the thermo-rheological, functional, and physicochemical properties
+  of yellow and green pea flour](https://doi.org/10.1016/j.lwt.2024.115959)
+  (2024), Tables 1–2. `pea_assays_v4.csv`: water absorption capacity
+  (g/g), foaming capacity (%) and first tested concentration that gelled
+  (whole flour %, not pure protein %) for each of six milling lots.
+  Screen aperture is **not** particle size; no D50 fabricated. The
+  P20 material uses arithmetic mean of three yellow-flour lots as a
+  cross-lot proxy. WAC and SRC are not equivalent to WHC, free water,
+  or water activity; their model transfer functions are explicit.
+  Pea composition is a prior (not the actual E24 lot proximate means).
+  Use separate ingredient names to prevent substitution of one measured
+  milling lot for another without notice.
+* **CO86** — Choi & Okos, Effects of temperature and composition on
+  thermal properties of foods, in *Food Engineering and Process
+  Applications: Unit Operations* (1986), pp. 93–101. SI correlations
+  reproduced in [ASHRAE Handbook, Ch. 19, Table 1](https://handbook.ashrae.org/Handbooks/R18/SI/r18_ch19/r18_ch19_si.aspx).
+  Use nonfrozen specific heat and conductivity coefficients over the
+  wet cooking range. Mass cp mixing and volume-fraction conductivity
+  bounds are implemented. Room-temperature constituent densities are
+  fixed proxies; unresolved solids assigned to carbohydrate except
+  salt/leavener. No measured griddle contact conductance or actual
+  product temperature histories were supplied by C19/P20.
+
+Dataset files record numerical measurements and identifiers, not copied
+study prose, figures, or recordings. Source-specific endpoint values
+are not used in ingredient definitions.

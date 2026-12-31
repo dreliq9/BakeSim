@@ -8,7 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
-from . import benchmark_v3, development, mechanics, starch
+from . import benchmark_v3, benchmark_v4, development, mechanics, starch
 from .benchmark import benchmark, data
 from .fit import features, identify, transfer
 from .formulations import Case
@@ -68,6 +68,13 @@ def main():
     d.add_argument("--out", default="results/v02")
     b3 = sub.add_parser("benchmark-v03")
     b3.add_argument("--out", default="results/v03")
+    b4 = sub.add_parser("benchmark-v04")
+    b4.add_argument("--out", default="results/v04")
+    sub.add_parser("materials-v4")
+    m4 = sub.add_parser("simulate-v4")
+    m4.add_argument("recipe", type=Path)
+    m4.add_argument("--thermal", action="store_true")
+    m4.add_argument("--trace", action="store_true")
     m3 = sub.add_parser("simulate-v3")
     m3.add_argument("recipe", type=Path)
     m3.add_argument("--trace", action="store_true")
@@ -115,6 +122,36 @@ def main():
         development.benchmark(args.out)
     elif args.command == "benchmark-v03":
         benchmark_v3.benchmark(args.out)
+    elif args.command == "benchmark-v04":
+        benchmark_v4.benchmark(args.out)
+    elif args.command == "materials-v4":
+        from dataclasses import asdict
+
+        from .materials_v4 import CATALOG_V4
+
+        print(json.dumps({k: asdict(v) for k, v in CATALOG_V4.items()}, indent=2))
+    elif args.command == "simulate-v4":
+        from .materials_v4 import CATALOG_V4
+        from .thermal_v4 import Boundary
+
+        recipe = json.loads(args.recipe.read_text())
+        if set(recipe) - {"grams", "process", "boundary"} or (
+            "boundary" in recipe and not args.thermal
+        ):
+            parser.error(
+                "v4 requires grams; process optional; boundary requires --thermal"
+            )
+        proc = mechanics.Process(**recipe.get("process", {}))
+        s = mechanics.simulate(
+            recipe["grams"],
+            proc,
+            benchmark_v4.MEASURED,
+            catalog=CATALOG_V4,
+            thermal=Boundary(**recipe.get("boundary", {})) if args.thermal else None,
+        )
+        if not args.trace:
+            s.pop("trace")
+        print(json.dumps(s, indent=2, allow_nan=False))
     elif args.command == "materials-v3":
         from dataclasses import asdict
 
