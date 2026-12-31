@@ -31,7 +31,7 @@ visible while sourcing published tables, this is retrospective unseen
 formulations, not a blind prospective study.
 
 Resolution diagnostic (not used for selection): compare v7 baseline settings
-against max step 2 s and half each tolerance for legume Con and millet
+against max step 2 s and half the relative tolerance (the fixed 0.5°C temperature gate is unchanged) for legume Con and millet
 Control; compare endpoints, accepted/rejected steps and conservation.
 Report limitations including missing lot-specific chemistry, geometry
 assumptions and lack of spatial-grid convergence.

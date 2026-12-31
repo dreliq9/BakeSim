@@ -21,6 +21,27 @@ python -m unittest discover -s tests -v
 
 The sweep replaces a percentage of the original wheat weight. A 10% swap changes 26.77 g wheat to 24.093 g wheat and 2.677 g whey concentrate. All other weights stay fixed. The engine rescales each formula to the specified pour mass. Protein is reported on the wet batter basis. The flags column warns when a mixture is outside the study. See [a blended recipe](examples/blend.json) and the [model guide](docs/model.md) for inputs and assumptions.
 
+## Experimental development (v0.7)
+
+Conservative dissolved CO2/steam partitioning and escape, ingredient-specific
+DSC/protein gelation, starch granule hydration and swelling, and adaptive
+step-doubling integration. On 20 new published formulations (four independent
+study groups), absolute endpoint MAPE improves from 31.02% to 27.65% versus
+v6, with 18/20 case wins. However, substitution-transfer error worsens from
+15.06% to 16.03%; a no-change control reaches 9.99%. Multiphase accounting
+is the strongest absolute improvement; other modules have mixed results.
+v7 is opt-in and is not a validated replacement for earlier solvers.
+
+```sh
+python -m bakesim materials-v7
+python -m bakesim simulate-v7 examples/multiphase-batter-v7.json --trace
+python -m bakesim simulate-v7 examples/multiphase-batter-v7.json --disable multiphase
+python -m bakesim benchmark-v07 --out results/v07 --workers 5
+```
+
+[Results, ablations and numerical diagnostics](docs/development-v07.md) ·
+[Protocol](docs/protocol-v07.md) · [Data provenance](docs/data-v07.md)
+
 ## Experimental development (v0.6)
 
 Vented gas populations preserve open pores after setting. The oven solver

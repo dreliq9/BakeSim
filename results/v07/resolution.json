@@ -1,0 +1,168 @@
+{
+  "legume:Con": {
+    "benchmark": {
+      "prediction": {
+        "height_mm": 29.507125067322292,
+        "diameter_cm": 5.5,
+        "specific_volume_ml_g": 1.250800610548026,
+        "loss_pct": 6.587967259091193,
+        "moisture_pct": 30.126085612249238,
+        "density_g_ml": 1.1117813529995098,
+        "K_Pa_sn": 42.56263003452261,
+        "n": 0.4256125561766915,
+        "pore_area_pct": 34.706032722391136,
+        "volume_ml": 70.10389655091656,
+        "loss_g": 3.952780355454716
+      },
+      "numerics": {
+        "accepted": 375,
+        "rejected": 0,
+        "floor_hits": 0,
+        "min_step_s": 4.0,
+        "adaptive": true,
+        "tolerance": 0.025
+      },
+      "thermal_residual_J": -3.456079866737127e-11,
+      "gas_balance": {
+        "co2_residual_mol": -8.673617379884035e-18,
+        "air_residual_mol": 2.439454888092385e-19,
+        "liquid_water_g": 16.8805948108453,
+        "retained_steam_g": 0.004238562555787257,
+        "external_water_loss_g": 3.8528895822937743,
+        "surface_and_boiling_loss_g": 3.839853335037363,
+        "escaped_bubble_steam_g": 0.013036247256411415,
+        "water_residual_g": 2.4424906541753444e-14
+      }
+    },
+    "refined": {
+      "prediction": {
+        "height_mm": 29.529425410990935,
+        "diameter_cm": 5.5,
+        "specific_volume_ml_g": 1.2518173260819014,
+        "loss_pct": 6.593295866354525,
+        "moisture_pct": 30.1221673417087,
+        "density_g_ml": 1.1117813529995098,
+        "K_Pa_sn": 42.56263003452261,
+        "n": 0.4256125561766915,
+        "pore_area_pct": 34.75984444699749,
+        "volume_ml": 70.15687836402202,
+        "loss_g": 3.9559775198127154
+      },
+      "numerics": {
+        "accepted": 750,
+        "rejected": 0,
+        "floor_hits": 0,
+        "min_step_s": 2.0,
+        "adaptive": true,
+        "tolerance": 0.0125
+      },
+      "thermal_residual_J": 3.637978807091713e-12,
+      "gas_balance": {
+        "co2_residual_mol": -5.204170427930421e-18,
+        "air_residual_mol": 5.421010862427522e-20,
+        "liquid_water_g": 16.877441387339513,
+        "retained_steam_g": 0.004232849167345879,
+        "external_water_loss_g": 3.8560487191879065,
+        "surface_and_boiling_loss_g": 3.842975422044918,
+        "escaped_bubble_steam_g": 0.013073297142988256,
+        "water_residual_g": 1.199040866595169e-13
+      }
+    },
+    "relative_change_pct": {
+      "height_mm": 0.07557613158775625,
+      "diameter_cm": 0.0,
+      "specific_volume_ml_g": 0.08128518049171128,
+      "loss_pct": 0.08088393663431148,
+      "moisture_pct": -0.013006238483717562,
+      "density_g_ml": 0.0,
+      "K_Pa_sn": 0.0,
+      "n": 0.0,
+      "pore_area_pct": 0.1550500601344662,
+      "volume_ml": 0.07557613158775042,
+      "loss_g": 0.08088393663430699
+    }
+  },
+  "millet:Control": {
+    "benchmark": {
+      "prediction": {
+        "height_mm": 9.869573586638957,
+        "diameter_cm": 10.423170119142783,
+        "specific_volume_ml_g": 1.7626554377784935,
+        "loss_pct": 4.4456432067066,
+        "moisture_pct": 50.77983442705304,
+        "density_g_ml": 1.133062159403407,
+        "K_Pa_sn": 6.345687803068088,
+        "n": 0.5719040818847461,
+        "pore_area_pct": 52.5718914649717,
+        "volume_ml": 84.21470330256247,
+        "loss_g": 2.2228216033533
+      },
+      "numerics": {
+        "accepted": 62,
+        "rejected": 9,
+        "floor_hits": 0,
+        "min_step_s": 0.10788276600611557,
+        "adaptive": true,
+        "tolerance": 0.025
+      },
+      "thermal_residual_J": -2.7284841053187847e-12,
+      "gas_balance": {
+        "co2_residual_mol": 1.3010426069826053e-18,
+        "air_residual_mol": -2.710505431213761e-20,
+        "liquid_water_g": 24.25684463346314,
+        "retained_steam_g": 0.004327450271806973,
+        "external_water_loss_g": 2.184330564116386,
+        "surface_and_boiling_loss_g": 2.1772979691186793,
+        "escaped_bubble_steam_g": 0.007032594997707081,
+        "water_residual_g": -2.220446049250313e-14
+      }
+    },
+    "refined": {
+      "prediction": {
+        "height_mm": 9.860879485431374,
+        "diameter_cm": 10.408347049658683,
+        "specific_volume_ml_g": 1.7575768915840744,
+        "loss_pct": 4.5260867701875895,
+        "moisture_pct": 50.73775754404513,
+        "density_g_ml": 1.133062159403407,
+        "K_Pa_sn": 6.345687803068088,
+        "n": 0.5719040818847461,
+        "pore_area_pct": 52.442911410845575,
+        "volume_ml": 83.90137182091067,
+        "loss_g": 2.2630433850937948
+      },
+      "numerics": {
+        "accepted": 98,
+        "rejected": 5,
+        "floor_hits": 1,
+        "min_step_s": 0.07628463541608588,
+        "adaptive": true,
+        "tolerance": 0.0125
+      },
+      "thermal_residual_J": 6.366462912410498e-12,
+      "gas_balance": {
+        "co2_residual_mol": -1.0842021724855044e-19,
+        "air_residual_mol": -6.776263578034403e-20,
+        "liquid_water_g": 24.216392001051332,
+        "retained_steam_g": 0.004269305125795433,
+        "external_water_loss_g": 2.224841341674192,
+        "surface_and_boiling_loss_g": 2.217983824650924,
+        "escaped_bubble_steam_g": 0.0068575170232682125,
+        "water_residual_g": -1.021405182655144e-14
+      }
+    },
+    "relative_change_pct": {
+      "height_mm": -0.0880899375364372,
+      "diameter_cm": -0.1422126792008949,
+      "specific_volume_ml_g": -0.28811905523746306,
+      "loss_pct": 1.8094921193773332,
+      "moisture_pct": -0.08286140252850416,
+      "density_g_ml": 0.0,
+      "K_Pa_sn": 0.0,
+      "n": 0.0,
+      "pore_area_pct": -0.24534033403014022,
+      "volume_ml": -0.3720626795134323,
+      "loss_g": 1.8094921193773332
+    }
+  }
+}
