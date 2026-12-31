@@ -72,6 +72,19 @@ def main():
     b4.add_argument("--out", default="results/v04")
     b5 = sub.add_parser("benchmark-v05")
     b5.add_argument("--out", default="results/v05")
+    b7 = sub.add_parser("benchmark-v07")
+    b7.add_argument("--out", default="results/v07")
+    b7.add_argument("--workers", type=int, default=1)
+    sub.add_parser("materials-v7")
+    m7 = sub.add_parser("simulate-v7")
+    m7.add_argument("recipe", type=Path)
+    m7.add_argument("--trace", action="store_true")
+    m7.add_argument(
+        "--disable",
+        nargs="*",
+        choices=["multiphase", "gelation", "microstructure", "adaptive"],
+        default=[],
+    )
     b6 = sub.add_parser("benchmark-v06")
     b6.add_argument("--out", default="results/v06")
     sub.add_parser("materials-v6")
@@ -147,6 +160,79 @@ def main():
         from .benchmark_v5 import run
 
         run(args.out)
+    elif args.command == "benchmark-v07":
+        from .benchmark_v7 import run
+
+        run(args.out, args.workers)
+    elif args.command == "materials-v7":
+        from dataclasses import asdict
+
+        from .formulations_v7 import BLEND_ASSAYS, CATALOG_V7
+        from .gel_v7 import PROTEIN_ASSAYS, STARCH_ASSAYS
+
+        print(
+            json.dumps(
+                {
+                    "ingredients": {k: asdict(v) for k, v in CATALOG_V7.items()},
+                    "starch_assays": {
+                        k: asdict(v) for k, v in (STARCH_ASSAYS | BLEND_ASSAYS).items()
+                    },
+                    "protein_gel_onset_C_and_final_Gp_Pa": PROTEIN_ASSAYS,
+                },
+                indent=2,
+            )
+        )
+    elif args.command == "simulate-v7":
+        from dataclasses import replace
+
+        from .closures_v6 import BatterAssays
+        from .formulations_v7 import BLEND_ASSAYS, CATALOG_V7
+        from .gel_v7 import StarchAssay
+        from .physics_v7 import ALL_V7, simulate_v7
+        from .thermal_v4 import Boundary
+
+        recipe = json.loads(args.recipe.read_text())
+        if set(recipe) - {
+            "grams",
+            "process",
+            "boundary",
+            "flip_s",
+            "whip_s",
+            "assays",
+            "cold_reaction_fraction",
+            "starch_assays",
+            "step_s",
+            "cells",
+            "tolerance",
+            "min_step_s",
+        }:
+            parser.error("Unknown v7 recipe fields")
+        s = simulate_v7(
+            recipe["grams"],
+            mechanics.Process(**recipe.get("process", {})),
+            boundary=Boundary(**recipe.get("boundary", {})),
+            modules=replace(ALL_V7, **{k: False for k in args.disable}),
+            assays=BatterAssays(**recipe.get("assays", {})),
+            catalog=CATALOG_V7,
+            starch_assays=BLEND_ASSAYS
+            | {k: StarchAssay(**v) for k, v in recipe.get("starch_assays", {}).items()},
+            **{
+                k: recipe[k]
+                for k in (
+                    "flip_s",
+                    "whip_s",
+                    "cold_reaction_fraction",
+                    "step_s",
+                    "cells",
+                    "tolerance",
+                    "min_step_s",
+                )
+                if k in recipe
+            },
+        )
+        if not args.trace:
+            s.pop("trace")
+        print(json.dumps(s, indent=2, allow_nan=False))
     elif args.command == "benchmark-v06":
         from .benchmark_v6 import run
 
